@@ -1,0 +1,1790 @@
+{
+  "1": {
+    "id": 1,
+    "audioFileName": "voice1.wav",
+    "durationSeconds": 15.944,
+    "narration": "Halo, saya Novinaldi. Pada aplikasi SIAKAD ini, kami menghadirkan modul terbaru yaitu CBT dan Virtual Coding Lab. Dari menu dosen, semua dikelola terpusat mulai dari Bank Soal hingga Riwayat Ujian.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Halo,",
+        "startMs": 240,
+        "endMs": 780
+      },
+      {
+        "index": 1,
+        "word": "saya",
+        "startMs": 780,
+        "endMs": 1149
+      },
+      {
+        "index": 2,
+        "word": "Novinaldi.",
+        "startMs": 1149,
+        "endMs": 2260
+      },
+      {
+        "index": 3,
+        "word": "Pada",
+        "startMs": 2260,
+        "endMs": 2628
+      },
+      {
+        "index": 4,
+        "word": "aplikasi",
+        "startMs": 2628,
+        "endMs": 3364
+      },
+      {
+        "index": 5,
+        "word": "SIAKAD",
+        "startMs": 3364,
+        "endMs": 3917
+      },
+      {
+        "index": 6,
+        "word": "ini,",
+        "startMs": 3917,
+        "endMs": 4427
+      },
+      {
+        "index": 7,
+        "word": "kami",
+        "startMs": 4427,
+        "endMs": 4795
+      },
+      {
+        "index": 8,
+        "word": "menghadirkan",
+        "startMs": 4795,
+        "endMs": 5652
+      },
+      {
+        "index": 9,
+        "word": "modul",
+        "startMs": 5652,
+        "endMs": 6051
+      },
+      {
+        "index": 10,
+        "word": "terbaru",
+        "startMs": 6051,
+        "endMs": 6633
+      },
+      {
+        "index": 11,
+        "word": "yaitu",
+        "startMs": 6633,
+        "endMs": 7155
+      },
+      {
+        "index": 12,
+        "word": "CBT",
+        "startMs": 7155,
+        "endMs": 7392
+      },
+      {
+        "index": 13,
+        "word": "dan",
+        "startMs": 7392,
+        "endMs": 7629
+      },
+      {
+        "index": 14,
+        "word": "Virtual",
+        "startMs": 7629,
+        "endMs": 8211
+      },
+      {
+        "index": 15,
+        "word": "Coding",
+        "startMs": 8211,
+        "endMs": 8640
+      },
+      {
+        "index": 16,
+        "word": "Lab.",
+        "startMs": 8640,
+        "endMs": 9221
+      },
+      {
+        "index": 17,
+        "word": "Dari",
+        "startMs": 9221,
+        "endMs": 9589
+      },
+      {
+        "index": 18,
+        "word": "menu",
+        "startMs": 9589,
+        "endMs": 9958
+      },
+      {
+        "index": 19,
+        "word": "dosen,",
+        "startMs": 9958,
+        "endMs": 10528
+      },
+      {
+        "index": 20,
+        "word": "semua",
+        "startMs": 10528,
+        "endMs": 11050
+      },
+      {
+        "index": 21,
+        "word": "dikelola",
+        "startMs": 11050,
+        "endMs": 11787
+      },
+      {
+        "index": 22,
+        "word": "terpusat",
+        "startMs": 11787,
+        "endMs": 12399
+      },
+      {
+        "index": 23,
+        "word": "mulai",
+        "startMs": 12399,
+        "endMs": 12922
+      },
+      {
+        "index": 24,
+        "word": "dari",
+        "startMs": 12922,
+        "endMs": 13290
+      },
+      {
+        "index": 25,
+        "word": "Bank",
+        "startMs": 13290,
+        "endMs": 13534
+      },
+      {
+        "index": 26,
+        "word": "Soal",
+        "startMs": 13534,
+        "endMs": 13902
+      },
+      {
+        "index": 27,
+        "word": "hingga",
+        "startMs": 13902,
+        "endMs": 14331
+      },
+      {
+        "index": 28,
+        "word": "Riwayat",
+        "startMs": 14331,
+        "endMs": 14913
+      },
+      {
+        "index": 29,
+        "word": "Ujian.",
+        "startMs": 14913,
+        "endMs": 15780
+      }
+    ]
+  },
+  "2": {
+    "id": 2,
+    "audioFileName": "voice2.wav",
+    "durationSeconds": 10.14,
+    "narration": "Pertama, dosen dapat menyusun kamus Bank Soal baru dan menghubungkannya langsung ke mata kuliah yang diampu, termasuk mendukung kelas gabungan multi-prodi.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Pertama,",
+        "startMs": 210,
+        "endMs": 885
+      },
+      {
+        "index": 1,
+        "word": "dosen",
+        "startMs": 885,
+        "endMs": 1241
+      },
+      {
+        "index": 2,
+        "word": "dapat",
+        "startMs": 1241,
+        "endMs": 1598
+      },
+      {
+        "index": 3,
+        "word": "menyusun",
+        "startMs": 1598,
+        "endMs": 2146
+      },
+      {
+        "index": 4,
+        "word": "kamus",
+        "startMs": 2146,
+        "endMs": 2502
+      },
+      {
+        "index": 5,
+        "word": "Bank",
+        "startMs": 2502,
+        "endMs": 2720
+      },
+      {
+        "index": 6,
+        "word": "Soal",
+        "startMs": 2720,
+        "endMs": 3050
+      },
+      {
+        "index": 7,
+        "word": "baru",
+        "startMs": 3050,
+        "endMs": 3379
+      },
+      {
+        "index": 8,
+        "word": "dan",
+        "startMs": 3379,
+        "endMs": 3591
+      },
+      {
+        "index": 9,
+        "word": "menghubungkannya",
+        "startMs": 3591,
+        "endMs": 4576
+      },
+      {
+        "index": 10,
+        "word": "langsung",
+        "startMs": 4576,
+        "endMs": 5013
+      },
+      {
+        "index": 11,
+        "word": "ke",
+        "startMs": 5013,
+        "endMs": 5225
+      },
+      {
+        "index": 12,
+        "word": "mata",
+        "startMs": 5225,
+        "endMs": 5555
+      },
+      {
+        "index": 13,
+        "word": "kuliah",
+        "startMs": 5555,
+        "endMs": 6049
+      },
+      {
+        "index": 14,
+        "word": "yang",
+        "startMs": 6049,
+        "endMs": 6267
+      },
+      {
+        "index": 15,
+        "word": "diampu,",
+        "startMs": 6267,
+        "endMs": 6915
+      },
+      {
+        "index": 16,
+        "word": "termasuk",
+        "startMs": 6915,
+        "endMs": 7463
+      },
+      {
+        "index": 17,
+        "word": "mendukung",
+        "startMs": 7463,
+        "endMs": 8038
+      },
+      {
+        "index": 18,
+        "word": "kelas",
+        "startMs": 8038,
+        "endMs": 8394
+      },
+      {
+        "index": 19,
+        "word": "gabungan",
+        "startMs": 8394,
+        "endMs": 8942
+      },
+      {
+        "index": 20,
+        "word": "multi-prodi.",
+        "startMs": 8942,
+        "endMs": 9990
+      }
+    ]
+  },
+  "3": {
+    "id": 3,
+    "audioFileName": "voice3.wav",
+    "durationSeconds": 10.724,
+    "narration": "Di dalam Bank Soal, tersedia fitur canggih seperti mode Simulasi Mahasiswa untuk uji coba mandiri, pengelompokan bobot poin, hingga ekspor dan impor massal.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Di",
+        "startMs": 120,
+        "endMs": 333
+      },
+      {
+        "index": 1,
+        "word": "dalam",
+        "startMs": 333,
+        "endMs": 691
+      },
+      {
+        "index": 2,
+        "word": "Bank",
+        "startMs": 691,
+        "endMs": 911
+      },
+      {
+        "index": 3,
+        "word": "Soal,",
+        "startMs": 911,
+        "endMs": 1397
+      },
+      {
+        "index": 4,
+        "word": "tersedia",
+        "startMs": 1397,
+        "endMs": 2059
+      },
+      {
+        "index": 5,
+        "word": "fitur",
+        "startMs": 2059,
+        "endMs": 2418
+      },
+      {
+        "index": 6,
+        "word": "canggih",
+        "startMs": 2418,
+        "endMs": 2830
+      },
+      {
+        "index": 7,
+        "word": "seperti",
+        "startMs": 2830,
+        "endMs": 3354
+      },
+      {
+        "index": 8,
+        "word": "mode",
+        "startMs": 3354,
+        "endMs": 3685
+      },
+      {
+        "index": 9,
+        "word": "Simulasi",
+        "startMs": 3685,
+        "endMs": 4348
+      },
+      {
+        "index": 10,
+        "word": "Mahasiswa",
+        "startMs": 4348,
+        "endMs": 5037
+      },
+      {
+        "index": 11,
+        "word": "untuk",
+        "startMs": 5037,
+        "endMs": 5395
+      },
+      {
+        "index": 12,
+        "word": "uji",
+        "startMs": 5395,
+        "endMs": 5699
+      },
+      {
+        "index": 13,
+        "word": "coba",
+        "startMs": 5699,
+        "endMs": 6030
+      },
+      {
+        "index": 14,
+        "word": "mandiri,",
+        "startMs": 6030,
+        "endMs": 6709
+      },
+      {
+        "index": 15,
+        "word": "pengelompokan",
+        "startMs": 6709,
+        "endMs": 7618
+      },
+      {
+        "index": 16,
+        "word": "bobot",
+        "startMs": 7618,
+        "endMs": 7977
+      },
+      {
+        "index": 17,
+        "word": "poin,",
+        "startMs": 7977,
+        "endMs": 8463
+      },
+      {
+        "index": 18,
+        "word": "hingga",
+        "startMs": 8463,
+        "endMs": 8848
+      },
+      {
+        "index": 19,
+        "word": "ekspor",
+        "startMs": 8848,
+        "endMs": 9233
+      },
+      {
+        "index": 20,
+        "word": "dan",
+        "startMs": 9233,
+        "endMs": 9447
+      },
+      {
+        "index": 21,
+        "word": "impor",
+        "startMs": 9447,
+        "endMs": 9805
+      },
+      {
+        "index": 22,
+        "word": "massal.",
+        "startMs": 9805,
+        "endMs": 10500
+      }
+    ]
+  },
+  "4": {
+    "id": 4,
+    "audioFileName": "voice4.wav",
+    "durationSeconds": 10.295,
+    "narration": "Sistem mendukung tiga tipe pertanyaan sekaligus dalam satu platform: Pilihan Ganda dengan lima opsi, Soal Essay analisis, serta soal praktik Virtual Coding.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Sistem",
+        "startMs": 150,
+        "endMs": 525
+      },
+      {
+        "index": 1,
+        "word": "mendukung",
+        "startMs": 525,
+        "endMs": 1088
+      },
+      {
+        "index": 2,
+        "word": "tiga",
+        "startMs": 1088,
+        "endMs": 1411
+      },
+      {
+        "index": 3,
+        "word": "tipe",
+        "startMs": 1411,
+        "endMs": 1733
+      },
+      {
+        "index": 4,
+        "word": "pertanyaan",
+        "startMs": 1733,
+        "endMs": 2431
+      },
+      {
+        "index": 5,
+        "word": "sekaligus",
+        "startMs": 2431,
+        "endMs": 3102
+      },
+      {
+        "index": 6,
+        "word": "dalam",
+        "startMs": 3102,
+        "endMs": 3451
+      },
+      {
+        "index": 7,
+        "word": "satu",
+        "startMs": 3451,
+        "endMs": 3774
+      },
+      {
+        "index": 8,
+        "word": "platform:",
+        "startMs": 3774,
+        "endMs": 4353
+      },
+      {
+        "index": 9,
+        "word": "Pilihan",
+        "startMs": 4353,
+        "endMs": 4863
+      },
+      {
+        "index": 10,
+        "word": "Ganda",
+        "startMs": 4863,
+        "endMs": 5212
+      },
+      {
+        "index": 11,
+        "word": "dengan",
+        "startMs": 5212,
+        "endMs": 5587
+      },
+      {
+        "index": 12,
+        "word": "lima",
+        "startMs": 5587,
+        "endMs": 5909
+      },
+      {
+        "index": 13,
+        "word": "opsi,",
+        "startMs": 5909,
+        "endMs": 6383
+      },
+      {
+        "index": 14,
+        "word": "Soal",
+        "startMs": 6383,
+        "endMs": 6705
+      },
+      {
+        "index": 15,
+        "word": "Essay",
+        "startMs": 6705,
+        "endMs": 7054
+      },
+      {
+        "index": 16,
+        "word": "analisis,",
+        "startMs": 7054,
+        "endMs": 7850
+      },
+      {
+        "index": 17,
+        "word": "serta",
+        "startMs": 7850,
+        "endMs": 8199
+      },
+      {
+        "index": 18,
+        "word": "soal",
+        "startMs": 8199,
+        "endMs": 8521
+      },
+      {
+        "index": 19,
+        "word": "praktik",
+        "startMs": 8521,
+        "endMs": 8923
+      },
+      {
+        "index": 20,
+        "word": "Virtual",
+        "startMs": 8923,
+        "endMs": 9433
+      },
+      {
+        "index": 21,
+        "word": "Coding.",
+        "startMs": 9433,
+        "endMs": 10110
+      }
+    ]
+  },
+  "5": {
+    "id": 5,
+    "audioFileName": "voice5.wav",
+    "durationSeconds": 11.269,
+    "narration": "Tidak perlu input manual satu per satu! Dosen cukup mengunggah file Word, Excel, atau Quick Paste dari AI Prompt, lalu sistem mengekstrak seluruh soal secara otomatis.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Tidak",
+        "startMs": 270,
+        "endMs": 617
+      },
+      {
+        "index": 1,
+        "word": "perlu",
+        "startMs": 617,
+        "endMs": 963
+      },
+      {
+        "index": 2,
+        "word": "input",
+        "startMs": 963,
+        "endMs": 1310
+      },
+      {
+        "index": 3,
+        "word": "manual",
+        "startMs": 1310,
+        "endMs": 1790
+      },
+      {
+        "index": 4,
+        "word": "satu",
+        "startMs": 1790,
+        "endMs": 2110
+      },
+      {
+        "index": 5,
+        "word": "per",
+        "startMs": 2110,
+        "endMs": 2316
+      },
+      {
+        "index": 6,
+        "word": "satu!",
+        "startMs": 2316,
+        "endMs": 2936
+      },
+      {
+        "index": 7,
+        "word": "Dosen",
+        "startMs": 2936,
+        "endMs": 3283
+      },
+      {
+        "index": 8,
+        "word": "cukup",
+        "startMs": 3283,
+        "endMs": 3629
+      },
+      {
+        "index": 9,
+        "word": "mengunggah",
+        "startMs": 3629,
+        "endMs": 4215
+      },
+      {
+        "index": 10,
+        "word": "file",
+        "startMs": 4215,
+        "endMs": 4535
+      },
+      {
+        "index": 11,
+        "word": "Word,",
+        "startMs": 4535,
+        "endMs": 4897
+      },
+      {
+        "index": 12,
+        "word": "Excel,",
+        "startMs": 4897,
+        "endMs": 5394
+      },
+      {
+        "index": 13,
+        "word": "atau",
+        "startMs": 5394,
+        "endMs": 5822
+      },
+      {
+        "index": 14,
+        "word": "Quick",
+        "startMs": 5822,
+        "endMs": 6168
+      },
+      {
+        "index": 15,
+        "word": "Paste",
+        "startMs": 6168,
+        "endMs": 6515
+      },
+      {
+        "index": 16,
+        "word": "dari",
+        "startMs": 6515,
+        "endMs": 6835
+      },
+      {
+        "index": 17,
+        "word": "AI",
+        "startMs": 6835,
+        "endMs": 7103
+      },
+      {
+        "index": 18,
+        "word": "Prompt,",
+        "startMs": 7103,
+        "endMs": 7518
+      },
+      {
+        "index": 19,
+        "word": "lalu",
+        "startMs": 7518,
+        "endMs": 7838
+      },
+      {
+        "index": 20,
+        "word": "sistem",
+        "startMs": 7838,
+        "endMs": 8211
+      },
+      {
+        "index": 21,
+        "word": "mengekstrak",
+        "startMs": 8211,
+        "endMs": 8822
+      },
+      {
+        "index": 22,
+        "word": "seluruh",
+        "startMs": 8822,
+        "endMs": 9329
+      },
+      {
+        "index": 23,
+        "word": "soal",
+        "startMs": 9329,
+        "endMs": 9649
+      },
+      {
+        "index": 24,
+        "word": "secara",
+        "startMs": 9649,
+        "endMs": 10130
+      },
+      {
+        "index": 25,
+        "word": "otomatis.",
+        "startMs": 10130,
+        "endMs": 11070
+      }
+    ]
+  },
+  "6": {
+    "id": 6,
+    "audioFileName": "voice6.wav",
+    "durationSeconds": 12.243,
+    "narration": "Selanjutnya di halaman Sesi Ujian dan Tugas Lab, dosen dapat memantau seluruh sesi praktikum, kuis, UTS, hingga UAS secara real-time dalam tampilan kartu maupun tabel.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Selanjutnya",
+        "startMs": 120,
+        "endMs": 904
+      },
+      {
+        "index": 1,
+        "word": "di",
+        "startMs": 904,
+        "endMs": 1129
+      },
+      {
+        "index": 2,
+        "word": "halaman",
+        "startMs": 1129,
+        "endMs": 1681
+      },
+      {
+        "index": 3,
+        "word": "Sesi",
+        "startMs": 1681,
+        "endMs": 2031
+      },
+      {
+        "index": 4,
+        "word": "Ujian",
+        "startMs": 2031,
+        "endMs": 2526
+      },
+      {
+        "index": 5,
+        "word": "dan",
+        "startMs": 2526,
+        "endMs": 2751
+      },
+      {
+        "index": 6,
+        "word": "Tugas",
+        "startMs": 2751,
+        "endMs": 3129
+      },
+      {
+        "index": 7,
+        "word": "Lab,",
+        "startMs": 3129,
+        "endMs": 3517
+      },
+      {
+        "index": 8,
+        "word": "dosen",
+        "startMs": 3517,
+        "endMs": 3895
+      },
+      {
+        "index": 9,
+        "word": "dapat",
+        "startMs": 3895,
+        "endMs": 4272
+      },
+      {
+        "index": 10,
+        "word": "memantau",
+        "startMs": 4272,
+        "endMs": 4971
+      },
+      {
+        "index": 11,
+        "word": "seluruh",
+        "startMs": 4971,
+        "endMs": 5523
+      },
+      {
+        "index": 12,
+        "word": "sesi",
+        "startMs": 5523,
+        "endMs": 5873
+      },
+      {
+        "index": 13,
+        "word": "praktikum,",
+        "startMs": 5873,
+        "endMs": 6646
+      },
+      {
+        "index": 14,
+        "word": "kuis,",
+        "startMs": 6646,
+        "endMs": 7158
+      },
+      {
+        "index": 15,
+        "word": "UTS,",
+        "startMs": 7158,
+        "endMs": 7546
+      },
+      {
+        "index": 16,
+        "word": "hingga",
+        "startMs": 7546,
+        "endMs": 7953
+      },
+      {
+        "index": 17,
+        "word": "UAS",
+        "startMs": 7953,
+        "endMs": 8274
+      },
+      {
+        "index": 18,
+        "word": "secara",
+        "startMs": 8274,
+        "endMs": 8798
+      },
+      {
+        "index": 19,
+        "word": "real-time",
+        "startMs": 8798,
+        "endMs": 9525
+      },
+      {
+        "index": 20,
+        "word": "dalam",
+        "startMs": 9525,
+        "endMs": 9902
+      },
+      {
+        "index": 21,
+        "word": "tampilan",
+        "startMs": 9902,
+        "endMs": 10484
+      },
+      {
+        "index": 22,
+        "word": "kartu",
+        "startMs": 10484,
+        "endMs": 10861
+      },
+      {
+        "index": 23,
+        "word": "maupun",
+        "startMs": 10861,
+        "endMs": 11385
+      },
+      {
+        "index": 24,
+        "word": "tabel.",
+        "startMs": 11385,
+        "endMs": 12090
+      }
+    ]
+  },
+  "7": {
+    "id": 7,
+    "audioFileName": "voice7.wav",
+    "durationSeconds": 11.075,
+    "narration": "Saat membuat sesi baru, jadwal akses dan durasi ujian diatur presisi dengan validasi waktu otomatis, serta mendukung penuh kelas gabungan antar-institusi.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Saat",
+        "startMs": 210,
+        "endMs": 550
+      },
+      {
+        "index": 1,
+        "word": "membuat",
+        "startMs": 550,
+        "endMs": 1088
+      },
+      {
+        "index": 2,
+        "word": "sesi",
+        "startMs": 1088,
+        "endMs": 1428
+      },
+      {
+        "index": 3,
+        "word": "baru,",
+        "startMs": 1428,
+        "endMs": 1928
+      },
+      {
+        "index": 4,
+        "word": "jadwal",
+        "startMs": 1928,
+        "endMs": 2323
+      },
+      {
+        "index": 5,
+        "word": "akses",
+        "startMs": 2323,
+        "endMs": 2691
+      },
+      {
+        "index": 6,
+        "word": "dan",
+        "startMs": 2691,
+        "endMs": 2910
+      },
+      {
+        "index": 7,
+        "word": "durasi",
+        "startMs": 2910,
+        "endMs": 3420
+      },
+      {
+        "index": 8,
+        "word": "ujian",
+        "startMs": 3420,
+        "endMs": 3903
+      },
+      {
+        "index": 9,
+        "word": "diatur",
+        "startMs": 3903,
+        "endMs": 4413
+      },
+      {
+        "index": 10,
+        "word": "presisi",
+        "startMs": 4413,
+        "endMs": 4951
+      },
+      {
+        "index": 11,
+        "word": "dengan",
+        "startMs": 4951,
+        "endMs": 5347
+      },
+      {
+        "index": 12,
+        "word": "validasi",
+        "startMs": 5347,
+        "endMs": 6027
+      },
+      {
+        "index": 13,
+        "word": "waktu",
+        "startMs": 6027,
+        "endMs": 6395
+      },
+      {
+        "index": 14,
+        "word": "otomatis,",
+        "startMs": 6395,
+        "endMs": 7234
+      },
+      {
+        "index": 15,
+        "word": "serta",
+        "startMs": 7234,
+        "endMs": 7602
+      },
+      {
+        "index": 16,
+        "word": "mendukung",
+        "startMs": 7602,
+        "endMs": 8196
+      },
+      {
+        "index": 17,
+        "word": "penuh",
+        "startMs": 8196,
+        "endMs": 8564
+      },
+      {
+        "index": 18,
+        "word": "kelas",
+        "startMs": 8564,
+        "endMs": 8932
+      },
+      {
+        "index": 19,
+        "word": "gabungan",
+        "startMs": 8932,
+        "endMs": 9498
+      },
+      {
+        "index": 20,
+        "word": "antar-institusi.",
+        "startMs": 9498,
+        "endMs": 10920
+      }
+    ]
+  },
+  "8": {
+    "id": 8,
+    "audioFileName": "voice8.wav",
+    "durationSeconds": 9.75,
+    "narration": "Setiap sesi dilindungi Token OTP dinamis, fitur acak soal dan opsi, serta sistem proctoring ketat yang mendeteksi pindah tab maupun keluar layar penuh.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Setiap",
+        "startMs": 180,
+        "endMs": 659
+      },
+      {
+        "index": 1,
+        "word": "sesi",
+        "startMs": 659,
+        "endMs": 978
+      },
+      {
+        "index": 2,
+        "word": "dilindungi",
+        "startMs": 978,
+        "endMs": 1668
+      },
+      {
+        "index": 3,
+        "word": "Token",
+        "startMs": 1668,
+        "endMs": 2013
+      },
+      {
+        "index": 4,
+        "word": "OTP",
+        "startMs": 2013,
+        "endMs": 2219
+      },
+      {
+        "index": 5,
+        "word": "dinamis,",
+        "startMs": 2219,
+        "endMs": 2873
+      },
+      {
+        "index": 6,
+        "word": "fitur",
+        "startMs": 2873,
+        "endMs": 3218
+      },
+      {
+        "index": 7,
+        "word": "acak",
+        "startMs": 3218,
+        "endMs": 3537
+      },
+      {
+        "index": 8,
+        "word": "soal",
+        "startMs": 3537,
+        "endMs": 3856
+      },
+      {
+        "index": 9,
+        "word": "dan",
+        "startMs": 3856,
+        "endMs": 4061
+      },
+      {
+        "index": 10,
+        "word": "opsi,",
+        "startMs": 4061,
+        "endMs": 4530
+      },
+      {
+        "index": 11,
+        "word": "serta",
+        "startMs": 4530,
+        "endMs": 4875
+      },
+      {
+        "index": 12,
+        "word": "sistem",
+        "startMs": 4875,
+        "endMs": 5246
+      },
+      {
+        "index": 13,
+        "word": "proctoring",
+        "startMs": 5246,
+        "endMs": 5830
+      },
+      {
+        "index": 14,
+        "word": "ketat",
+        "startMs": 5830,
+        "endMs": 6175
+      },
+      {
+        "index": 15,
+        "word": "yang",
+        "startMs": 6175,
+        "endMs": 6387
+      },
+      {
+        "index": 16,
+        "word": "mendeteksi",
+        "startMs": 6387,
+        "endMs": 7077
+      },
+      {
+        "index": 17,
+        "word": "pindah",
+        "startMs": 7077,
+        "endMs": 7448
+      },
+      {
+        "index": 18,
+        "word": "tab",
+        "startMs": 7448,
+        "endMs": 7654
+      },
+      {
+        "index": 19,
+        "word": "maupun",
+        "startMs": 7654,
+        "endMs": 8132
+      },
+      {
+        "index": 20,
+        "word": "keluar",
+        "startMs": 8132,
+        "endMs": 8611
+      },
+      {
+        "index": 21,
+        "word": "layar",
+        "startMs": 8611,
+        "endMs": 8956
+      },
+      {
+        "index": 22,
+        "word": "penuh.",
+        "startMs": 8956,
+        "endMs": 9600
+      }
+    ]
+  },
+  "9": {
+    "id": 9,
+    "audioFileName": "voice9.wav",
+    "durationSeconds": 11.075,
+    "narration": "Di sisi mahasiswa, aplikasi langsung mendeteksi sesi ujian yang sedang berlangsung secara otomatis lengkap dengan status live dan tombol persiapan masuk.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Di",
+        "startMs": 240,
+        "endMs": 467
+      },
+      {
+        "index": 1,
+        "word": "sisi",
+        "startMs": 467,
+        "endMs": 820
+      },
+      {
+        "index": 2,
+        "word": "mahasiswa,",
+        "startMs": 820,
+        "endMs": 1721
+      },
+      {
+        "index": 3,
+        "word": "aplikasi",
+        "startMs": 1721,
+        "endMs": 2427
+      },
+      {
+        "index": 4,
+        "word": "langsung",
+        "startMs": 2427,
+        "endMs": 2896
+      },
+      {
+        "index": 5,
+        "word": "mendeteksi",
+        "startMs": 2896,
+        "endMs": 3660
+      },
+      {
+        "index": 6,
+        "word": "sesi",
+        "startMs": 3660,
+        "endMs": 4013
+      },
+      {
+        "index": 7,
+        "word": "ujian",
+        "startMs": 4013,
+        "endMs": 4514
+      },
+      {
+        "index": 8,
+        "word": "yang",
+        "startMs": 4514,
+        "endMs": 4748
+      },
+      {
+        "index": 9,
+        "word": "sedang",
+        "startMs": 4748,
+        "endMs": 5159
+      },
+      {
+        "index": 10,
+        "word": "berlangsung",
+        "startMs": 5159,
+        "endMs": 5833
+      },
+      {
+        "index": 11,
+        "word": "secara",
+        "startMs": 5833,
+        "endMs": 6363
+      },
+      {
+        "index": 12,
+        "word": "otomatis",
+        "startMs": 6363,
+        "endMs": 7069
+      },
+      {
+        "index": 13,
+        "word": "lengkap",
+        "startMs": 7069,
+        "endMs": 7509
+      },
+      {
+        "index": 14,
+        "word": "dengan",
+        "startMs": 7509,
+        "endMs": 7920
+      },
+      {
+        "index": 15,
+        "word": "status",
+        "startMs": 7920,
+        "endMs": 8331
+      },
+      {
+        "index": 16,
+        "word": "live",
+        "startMs": 8331,
+        "endMs": 8684
+      },
+      {
+        "index": 17,
+        "word": "dan",
+        "startMs": 8684,
+        "endMs": 8911
+      },
+      {
+        "index": 18,
+        "word": "tombol",
+        "startMs": 8911,
+        "endMs": 9322
+      },
+      {
+        "index": 19,
+        "word": "persiapan",
+        "startMs": 9322,
+        "endMs": 10058
+      },
+      {
+        "index": 20,
+        "word": "masuk.",
+        "startMs": 10058,
+        "endMs": 10770
+      }
+    ]
+  },
+  "10": {
+    "id": 10,
+    "audioFileName": "voice10.wav",
+    "durationSeconds": 9.75,
+    "narration": "Mahasiswa mengerjakan soal praktik langsung di Virtual Code Editor profesional, lengkap dengan template kode awal, simpan otomatis, dan penghitung waktu mundur.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Mahasiswa",
+        "startMs": 240,
+        "endMs": 861
+      },
+      {
+        "index": 1,
+        "word": "mengerjakan",
+        "startMs": 861,
+        "endMs": 1530
+      },
+      {
+        "index": 2,
+        "word": "soal",
+        "startMs": 1530,
+        "endMs": 1828
+      },
+      {
+        "index": 3,
+        "word": "praktik",
+        "startMs": 1828,
+        "endMs": 2199
+      },
+      {
+        "index": 4,
+        "word": "langsung",
+        "startMs": 2199,
+        "endMs": 2595
+      },
+      {
+        "index": 5,
+        "word": "di",
+        "startMs": 2595,
+        "endMs": 2787
+      },
+      {
+        "index": 6,
+        "word": "Virtual",
+        "startMs": 2787,
+        "endMs": 3258
+      },
+      {
+        "index": 7,
+        "word": "Code",
+        "startMs": 3258,
+        "endMs": 3557
+      },
+      {
+        "index": 8,
+        "word": "Editor",
+        "startMs": 3557,
+        "endMs": 4004
+      },
+      {
+        "index": 9,
+        "word": "profesional,",
+        "startMs": 4004,
+        "endMs": 4913
+      },
+      {
+        "index": 10,
+        "word": "lengkap",
+        "startMs": 4913,
+        "endMs": 5284
+      },
+      {
+        "index": 11,
+        "word": "dengan",
+        "startMs": 5284,
+        "endMs": 5631
+      },
+      {
+        "index": 12,
+        "word": "template",
+        "startMs": 5631,
+        "endMs": 6127
+      },
+      {
+        "index": 13,
+        "word": "kode",
+        "startMs": 6127,
+        "endMs": 6425
+      },
+      {
+        "index": 14,
+        "word": "awal,",
+        "startMs": 6425,
+        "endMs": 6863
+      },
+      {
+        "index": 15,
+        "word": "simpan",
+        "startMs": 6863,
+        "endMs": 7210
+      },
+      {
+        "index": 16,
+        "word": "otomatis,",
+        "startMs": 7210,
+        "endMs": 7945
+      },
+      {
+        "index": 17,
+        "word": "dan",
+        "startMs": 7945,
+        "endMs": 8137
+      },
+      {
+        "index": 18,
+        "word": "penghitung",
+        "startMs": 8137,
+        "endMs": 8682
+      },
+      {
+        "index": 19,
+        "word": "waktu",
+        "startMs": 8682,
+        "endMs": 9004
+      },
+      {
+        "index": 20,
+        "word": "mundur.",
+        "startMs": 9004,
+        "endMs": 9630
+      }
+    ]
+  },
+  "11": {
+    "id": 11,
+    "audioFileName": "voice11.wav",
+    "durationSeconds": 12.711,
+    "narration": "Jika mahasiswa nekat keluar dari layar penuh atau berpindah tab melebihi batas toleransi, sistem langsung menghentikan dan mengumpulkan ujian secara otomatis demi menjaga integritas.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Jika",
+        "startMs": 270,
+        "endMs": 604
+      },
+      {
+        "index": 1,
+        "word": "mahasiswa",
+        "startMs": 604,
+        "endMs": 1299
+      },
+      {
+        "index": 2,
+        "word": "nekat",
+        "startMs": 1299,
+        "endMs": 1660
+      },
+      {
+        "index": 3,
+        "word": "keluar",
+        "startMs": 1660,
+        "endMs": 2161
+      },
+      {
+        "index": 4,
+        "word": "dari",
+        "startMs": 2161,
+        "endMs": 2495
+      },
+      {
+        "index": 5,
+        "word": "layar",
+        "startMs": 2495,
+        "endMs": 2856
+      },
+      {
+        "index": 6,
+        "word": "penuh",
+        "startMs": 2856,
+        "endMs": 3217
+      },
+      {
+        "index": 7,
+        "word": "atau",
+        "startMs": 3217,
+        "endMs": 3663
+      },
+      {
+        "index": 8,
+        "word": "berpindah",
+        "startMs": 3663,
+        "endMs": 4246
+      },
+      {
+        "index": 9,
+        "word": "tab",
+        "startMs": 4246,
+        "endMs": 4461
+      },
+      {
+        "index": 10,
+        "word": "melebihi",
+        "startMs": 4461,
+        "endMs": 5128
+      },
+      {
+        "index": 11,
+        "word": "batas",
+        "startMs": 5128,
+        "endMs": 5490
+      },
+      {
+        "index": 12,
+        "word": "toleransi,",
+        "startMs": 5490,
+        "endMs": 6341
+      },
+      {
+        "index": 13,
+        "word": "sistem",
+        "startMs": 6341,
+        "endMs": 6729
+      },
+      {
+        "index": 14,
+        "word": "langsung",
+        "startMs": 6729,
+        "endMs": 7173
+      },
+      {
+        "index": 15,
+        "word": "menghentikan",
+        "startMs": 7173,
+        "endMs": 7950
+      },
+      {
+        "index": 16,
+        "word": "dan",
+        "startMs": 7950,
+        "endMs": 8164
+      },
+      {
+        "index": 17,
+        "word": "mengumpulkan",
+        "startMs": 8164,
+        "endMs": 8941
+      },
+      {
+        "index": 18,
+        "word": "ujian",
+        "startMs": 8941,
+        "endMs": 9415
+      },
+      {
+        "index": 19,
+        "word": "secara",
+        "startMs": 9415,
+        "endMs": 9916
+      },
+      {
+        "index": 20,
+        "word": "otomatis",
+        "startMs": 9916,
+        "endMs": 10583
+      },
+      {
+        "index": 21,
+        "word": "demi",
+        "startMs": 10583,
+        "endMs": 10917
+      },
+      {
+        "index": 22,
+        "word": "menjaga",
+        "startMs": 10917,
+        "endMs": 11445
+      },
+      {
+        "index": 23,
+        "word": "integritas.",
+        "startMs": 11445,
+        "endMs": 12480
+      }
+    ]
+  },
+  "12": {
+    "id": 12,
+    "audioFileName": "voice12.wav",
+    "durationSeconds": 15.86,
+    "narration": "Dengan fitur CBT dan Virtual Coding SIAKAD ini, evaluasi akademik menjadi lebih modern, aman, objektif, dan efisien. Mari wujudkan transformasi digital kampus bersama SIAKAD Terpadu!",
+    "words": [
+      {
+        "index": 0,
+        "word": "Dengan",
+        "startMs": 330,
+        "endMs": 750
+      },
+      {
+        "index": 1,
+        "word": "fitur",
+        "startMs": 750,
+        "endMs": 1141
+      },
+      {
+        "index": 2,
+        "word": "CBT",
+        "startMs": 1141,
+        "endMs": 1373
+      },
+      {
+        "index": 3,
+        "word": "dan",
+        "startMs": 1373,
+        "endMs": 1605
+      },
+      {
+        "index": 4,
+        "word": "Virtual",
+        "startMs": 1605,
+        "endMs": 2176
+      },
+      {
+        "index": 5,
+        "word": "Coding",
+        "startMs": 2176,
+        "endMs": 2596
+      },
+      {
+        "index": 6,
+        "word": "SIAKAD",
+        "startMs": 2596,
+        "endMs": 3138
+      },
+      {
+        "index": 7,
+        "word": "ini,",
+        "startMs": 3138,
+        "endMs": 3638
+      },
+      {
+        "index": 8,
+        "word": "evaluasi",
+        "startMs": 3638,
+        "endMs": 4481
+      },
+      {
+        "index": 9,
+        "word": "akademik",
+        "startMs": 4481,
+        "endMs": 5203
+      },
+      {
+        "index": 10,
+        "word": "menjadi",
+        "startMs": 5203,
+        "endMs": 5774
+      },
+      {
+        "index": 11,
+        "word": "lebih",
+        "startMs": 5774,
+        "endMs": 6165
+      },
+      {
+        "index": 12,
+        "word": "modern,",
+        "startMs": 6165,
+        "endMs": 6754
+      },
+      {
+        "index": 13,
+        "word": "aman,",
+        "startMs": 6754,
+        "endMs": 7284
+      },
+      {
+        "index": 14,
+        "word": "objektif,",
+        "startMs": 7284,
+        "endMs": 8053
+      },
+      {
+        "index": 15,
+        "word": "dan",
+        "startMs": 8053,
+        "endMs": 8286
+      },
+      {
+        "index": 16,
+        "word": "efisien.",
+        "startMs": 8286,
+        "endMs": 9316
+      },
+      {
+        "index": 17,
+        "word": "Mari",
+        "startMs": 9316,
+        "endMs": 9677
+      },
+      {
+        "index": 18,
+        "word": "wujudkan",
+        "startMs": 9677,
+        "endMs": 10277
+      },
+      {
+        "index": 19,
+        "word": "transformasi",
+        "startMs": 10277,
+        "endMs": 11118
+      },
+      {
+        "index": 20,
+        "word": "digital",
+        "startMs": 11118,
+        "endMs": 11689
+      },
+      {
+        "index": 21,
+        "word": "kampus",
+        "startMs": 11689,
+        "endMs": 12109
+      },
+      {
+        "index": 22,
+        "word": "bersama",
+        "startMs": 12109,
+        "endMs": 12680
+      },
+      {
+        "index": 23,
+        "word": "SIAKAD",
+        "startMs": 12680,
+        "endMs": 13221
+      },
+      {
+        "index": 24,
+        "word": "Terpadu!",
+        "startMs": 13221,
+        "endMs": 14130
+      }
+    ]
+  }
+}

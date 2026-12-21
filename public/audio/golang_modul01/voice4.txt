@@ -1,0 +1,7 @@
+Kita masuk ke panduan instalasi mandiri Go di Windows. Langkah pertama, buka browser dan kunjungi situs resmi go.dev/dl. Sebelum memilih file unduhan, cek dulu tipe sistem komputer melalui menu Windows Settings, pilih System, lalu masuk ke About dan lihat bagian System type.
+
+Pada halaman unduhan resmi, pilih rilis stabil terbaru seri Go 1.27 berformat .msi untuk Windows, misalnya go1.27.5.windows-amd64.msi bagi perangkat Intel atau AMD 64-bit. Pastikan selalu memilih versi stabil, bukan versi beta atau release candidate.
+
+Langkah kedua, jalankan file installer .msi yang baru selesai diunduh. Klik Next, setujui perjanjian lisensi, dan biarkan lokasi pemasangan default berada di C:\Program Files\Go\. Tekan Install hingga proses selesai lalu klik Finish. Installer resmi ini akan otomatis mendaftarkan jalur Go ke dalam Windows PATH.
+
+Langkah ketiga adalah verifikasi. Tutup terminal lama jika masih terbuka, lalu buka jendela PowerShell yang baru agar variabel PATH terbaru langsung terbaca. Ketikkan perintah go version dan lanjutkan dengan go env GOPATH GOROOT. Jika instalasi sukses, layar menampilkan versi seperti go version go1.27.5 windows/amd64 beserta lokasi folder lingkungan Go. Bila perintah belum dikenali, berhenti sejenak untuk memeriksa kembali instalasi dan PATH sebelum melangkah lebih jauh.

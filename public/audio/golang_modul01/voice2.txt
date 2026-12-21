@@ -1,0 +1,9 @@
+Jika teman-teman sudah terbiasa membangun aplikasi dengan PHP dan Laravel, sebenarnya kalian sudah memiliki modal besar. Kita sudah paham alur HTTP Request dan Response, Routing, Middleware, ORM, MVC, serta konsep OOP. Belajar Go berarti menambah pilihan alat di backend, bukan membuang keahlian lama.
+
+Go hadir melengkapi keahlian itu lewat empat keunggulan utama. Pertama, dikompilasi ke binary tunggal .exe di Windows atau binary Linux tanpa perlu PHP-FPM, Apache, atau Nginx hanya untuk menjalankannya. Kedua, bertipe statis sehingga error tipe data langsung ketahuan saat kompilasi. Ketiga, memiliki Goroutine yang super ringan untuk menangani ribuan koneksi bersamaan. Keempat, tersedia framework Goravel yang mengadopsi arsitektur Laravel sehingga terasa seperti pulang ke rumah.
+
+Mari lihat perbandingannya secara langsung. Dari sisi eksekusi, PHP atau Laravel berjalan secara interpreted per request, sedangkan Go dikompilasi menjadi native binary yang tetap hidup di memori. Dari manajemen paket, PHP memakai Composer dengan composer.json dan folder vendor, sedangkan Go memakai Go Modules lewat file go.mod dan go.sum.
+
+Berikutnya dari tipe data, PHP bersifat dinamis dengan optional type-hinting, sedangkan Go menerapkan static typing yang ketat. Untuk merapikan gaya kode, PHP mengandalkan standar PSR-12 atau Laravel Pint eksternal, sementara Go sudah membawa alat resmi gofmt sebagai satu standar global.
+
+Terakhir, dari sisi web server, PHP membutuhkan Nginx atau Apache bersama PHP-FPM atau Laravel Octane. Di sisi lain, Go sudah menyediakan HTTP server bawaan pada paket standar net/http yang siap dipakai untuk produksi.

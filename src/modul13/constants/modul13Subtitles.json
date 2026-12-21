@@ -1,0 +1,1514 @@
+{
+  "1": {
+    "id": 1,
+    "hasAudio": true,
+    "audioFileName": "audio/modul13/voice1_clean.wav",
+    "durationSeconds": 18.731,
+    "narration": "Halo, saya Novinaldi! Di Modul 13 Praktikum Aplikasi Mobile 2 ini, kita tinggalkan data dummy dan bangun fitur manajemen produk nyata: empat tabel MySQL ternormalisasi di Laravel 13, stok terpisah, hingga gambar WebP super ringan di Expo.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Halo,",
+        "startMs": 240,
+        "endMs": 805
+      },
+      {
+        "index": 1,
+        "word": "saya",
+        "startMs": 805,
+        "endMs": 1198
+      },
+      {
+        "index": 2,
+        "word": "Novinaldi!",
+        "startMs": 1198,
+        "endMs": 2361
+      },
+      {
+        "index": 3,
+        "word": "Di",
+        "startMs": 2361,
+        "endMs": 2591
+      },
+      {
+        "index": 4,
+        "word": "Modul",
+        "startMs": 2591,
+        "endMs": 3016
+      },
+      {
+        "index": 5,
+        "word": "13",
+        "startMs": 3016,
+        "endMs": 3246
+      },
+      {
+        "index": 6,
+        "word": "Praktikum",
+        "startMs": 3246,
+        "endMs": 3931
+      },
+      {
+        "index": 7,
+        "word": "Aplikasi",
+        "startMs": 3931,
+        "endMs": 4717
+      },
+      {
+        "index": 8,
+        "word": "Mobile",
+        "startMs": 4717,
+        "endMs": 5307
+      },
+      {
+        "index": 9,
+        "word": "2",
+        "startMs": 5307,
+        "endMs": 5537
+      },
+      {
+        "index": 10,
+        "word": "ini,",
+        "startMs": 5537,
+        "endMs": 6070
+      },
+      {
+        "index": 11,
+        "word": "kita",
+        "startMs": 6070,
+        "endMs": 6463
+      },
+      {
+        "index": 12,
+        "word": "tinggalkan",
+        "startMs": 6463,
+        "endMs": 7181
+      },
+      {
+        "index": 13,
+        "word": "data",
+        "startMs": 7181,
+        "endMs": 7574
+      },
+      {
+        "index": 14,
+        "word": "dummy",
+        "startMs": 7574,
+        "endMs": 7867
+      },
+      {
+        "index": 15,
+        "word": "dan",
+        "startMs": 7867,
+        "endMs": 8096
+      },
+      {
+        "index": 16,
+        "word": "bangun",
+        "startMs": 8096,
+        "endMs": 8554
+      },
+      {
+        "index": 17,
+        "word": "fitur",
+        "startMs": 8554,
+        "endMs": 8979
+      },
+      {
+        "index": 18,
+        "word": "manajemen",
+        "startMs": 8979,
+        "endMs": 9797
+      },
+      {
+        "index": 19,
+        "word": "produk",
+        "startMs": 9797,
+        "endMs": 10254
+      },
+      {
+        "index": 20,
+        "word": "nyata:",
+        "startMs": 10254,
+        "endMs": 10851
+      },
+      {
+        "index": 21,
+        "word": "empat",
+        "startMs": 10851,
+        "endMs": 11277
+      },
+      {
+        "index": 22,
+        "word": "tabel",
+        "startMs": 11277,
+        "endMs": 11702
+      },
+      {
+        "index": 23,
+        "word": "MySQL",
+        "startMs": 11702,
+        "endMs": 11931
+      },
+      {
+        "index": 24,
+        "word": "ternormalisasi",
+        "startMs": 11931,
+        "endMs": 13175
+      },
+      {
+        "index": 25,
+        "word": "di",
+        "startMs": 13175,
+        "endMs": 13404
+      },
+      {
+        "index": 26,
+        "word": "Laravel",
+        "startMs": 13404,
+        "endMs": 14026
+      },
+      {
+        "index": 27,
+        "word": "13,",
+        "startMs": 14026,
+        "endMs": 14428
+      },
+      {
+        "index": 28,
+        "word": "stok",
+        "startMs": 14428,
+        "endMs": 14689
+      },
+      {
+        "index": 29,
+        "word": "terpisah,",
+        "startMs": 14689,
+        "endMs": 15515
+      },
+      {
+        "index": 30,
+        "word": "hingga",
+        "startMs": 15515,
+        "endMs": 15972
+      },
+      {
+        "index": 31,
+        "word": "gambar",
+        "startMs": 15972,
+        "endMs": 16429
+      },
+      {
+        "index": 32,
+        "word": "WebP",
+        "startMs": 16429,
+        "endMs": 16690
+      },
+      {
+        "index": 33,
+        "word": "super",
+        "startMs": 16690,
+        "endMs": 17115
+      },
+      {
+        "index": 34,
+        "word": "ringan",
+        "startMs": 17115,
+        "endMs": 17573
+      },
+      {
+        "index": 35,
+        "word": "di",
+        "startMs": 17573,
+        "endMs": 17802
+      },
+      {
+        "index": 36,
+        "word": "Expo.",
+        "startMs": 17802,
+        "endMs": 18540
+      }
+    ]
+  },
+  "2": {
+    "id": 2,
+    "hasAudio": true,
+    "audioFileName": "audio/modul13/voice2_clean.wav",
+    "durationSeconds": 18.731,
+    "narration": "Arsitektur datanya dibagi menjadi empat tabel berbahasa Indonesia: kategori, satuan, produk sebagai master, dan stok produk berelasi satu banding satu. Kita pakai restrictOnDelete agar referensi aman, dan wajib menulis protected table di setiap Model Eloquent.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Arsitektur",
+        "startMs": 420,
+        "endMs": 1157
+      },
+      {
+        "index": 1,
+        "word": "datanya",
+        "startMs": 1157,
+        "endMs": 1696
+      },
+      {
+        "index": 2,
+        "word": "dibagi",
+        "startMs": 1696,
+        "endMs": 2207
+      },
+      {
+        "index": 3,
+        "word": "menjadi",
+        "startMs": 2207,
+        "endMs": 2746
+      },
+      {
+        "index": 4,
+        "word": "empat",
+        "startMs": 2746,
+        "endMs": 3114
+      },
+      {
+        "index": 5,
+        "word": "tabel",
+        "startMs": 3114,
+        "endMs": 3483
+      },
+      {
+        "index": 6,
+        "word": "berbahasa",
+        "startMs": 3483,
+        "endMs": 4192
+      },
+      {
+        "index": 7,
+        "word": "Indonesia:",
+        "startMs": 4192,
+        "endMs": 5165
+      },
+      {
+        "index": 8,
+        "word": "kategori,",
+        "startMs": 5165,
+        "endMs": 5996
+      },
+      {
+        "index": 9,
+        "word": "satuan,",
+        "startMs": 5996,
+        "endMs": 6657
+      },
+      {
+        "index": 10,
+        "word": "produk",
+        "startMs": 6657,
+        "endMs": 7053
+      },
+      {
+        "index": 11,
+        "word": "sebagai",
+        "startMs": 7053,
+        "endMs": 7707
+      },
+      {
+        "index": 12,
+        "word": "master,",
+        "startMs": 7707,
+        "endMs": 8252
+      },
+      {
+        "index": 13,
+        "word": "dan",
+        "startMs": 8252,
+        "endMs": 8452
+      },
+      {
+        "index": 14,
+        "word": "stok",
+        "startMs": 8452,
+        "endMs": 8678
+      },
+      {
+        "index": 15,
+        "word": "produk",
+        "startMs": 8678,
+        "endMs": 9074
+      },
+      {
+        "index": 16,
+        "word": "berelasi",
+        "startMs": 9074,
+        "endMs": 9755
+      },
+      {
+        "index": 17,
+        "word": "satu",
+        "startMs": 9755,
+        "endMs": 10096
+      },
+      {
+        "index": 18,
+        "word": "banding",
+        "startMs": 10096,
+        "endMs": 10521
+      },
+      {
+        "index": 19,
+        "word": "satu.",
+        "startMs": 10521,
+        "endMs": 11160
+      },
+      {
+        "index": 20,
+        "word": "Kita",
+        "startMs": 11640,
+        "endMs": 11947
+      },
+      {
+        "index": 21,
+        "word": "pakai",
+        "startMs": 11947,
+        "endMs": 12382
+      },
+      {
+        "index": 22,
+        "word": "restrictOnDelete",
+        "startMs": 12382,
+        "endMs": 13403
+      },
+      {
+        "index": 23,
+        "word": "agar",
+        "startMs": 13403,
+        "endMs": 13710
+      },
+      {
+        "index": 24,
+        "word": "referensi",
+        "startMs": 13710,
+        "endMs": 14349
+      },
+      {
+        "index": 25,
+        "word": "aman,",
+        "startMs": 14349,
+        "endMs": 14791
+      },
+      {
+        "index": 26,
+        "word": "dan",
+        "startMs": 14791,
+        "endMs": 14970
+      },
+      {
+        "index": 27,
+        "word": "wajib",
+        "startMs": 14970,
+        "endMs": 15302
+      },
+      {
+        "index": 28,
+        "word": "menulis",
+        "startMs": 15302,
+        "endMs": 15787
+      },
+      {
+        "index": 29,
+        "word": "protected",
+        "startMs": 15787,
+        "endMs": 16323
+      },
+      {
+        "index": 30,
+        "word": "table",
+        "startMs": 16323,
+        "endMs": 16655
+      },
+      {
+        "index": 31,
+        "word": "di",
+        "startMs": 16655,
+        "endMs": 16835
+      },
+      {
+        "index": 32,
+        "word": "setiap",
+        "startMs": 16835,
+        "endMs": 17295
+      },
+      {
+        "index": 33,
+        "word": "Model",
+        "startMs": 17295,
+        "endMs": 17627
+      },
+      {
+        "index": 34,
+        "word": "Eloquent.",
+        "startMs": 17627,
+        "endMs": 18510
+      }
+    ]
+  },
+  "3": {
+    "id": 3,
+    "hasAudio": true,
+    "audioFileName": "audio/modul13/voice3_clean.wav",
+    "durationSeconds": 19.491,
+    "narration": "Di backend Laravel, GambarProdukService otomatis mengecilkan foto kamera ke enam ratus piksel dan mengonversinya jadi WebP puluhan kilobyte. Rute produk referensi wajib di atas parameter ID, dan saat edit gambar lewat FormData, kita kirim POST dengan field underscore method PUT.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Di",
+        "startMs": 240,
+        "endMs": 436
+      },
+      {
+        "index": 1,
+        "word": "backend",
+        "startMs": 436,
+        "endMs": 852
+      },
+      {
+        "index": 2,
+        "word": "Laravel,",
+        "startMs": 852,
+        "endMs": 1528
+      },
+      {
+        "index": 3,
+        "word": "GambarProdukService",
+        "startMs": 1528,
+        "endMs": 2836
+      },
+      {
+        "index": 4,
+        "word": "otomatis",
+        "startMs": 2836,
+        "endMs": 3505
+      },
+      {
+        "index": 5,
+        "word": "mengecilkan",
+        "startMs": 3505,
+        "endMs": 4256
+      },
+      {
+        "index": 6,
+        "word": "foto",
+        "startMs": 4256,
+        "endMs": 4590
+      },
+      {
+        "index": 7,
+        "word": "kamera",
+        "startMs": 4590,
+        "endMs": 5092
+      },
+      {
+        "index": 8,
+        "word": "ke",
+        "startMs": 5092,
+        "endMs": 5288
+      },
+      {
+        "index": 9,
+        "word": "enam",
+        "startMs": 5288,
+        "endMs": 5622
+      },
+      {
+        "index": 10,
+        "word": "ratus",
+        "startMs": 5622,
+        "endMs": 5984
+      },
+      {
+        "index": 11,
+        "word": "piksel",
+        "startMs": 5984,
+        "endMs": 6373
+      },
+      {
+        "index": 12,
+        "word": "dan",
+        "startMs": 6373,
+        "endMs": 6569
+      },
+      {
+        "index": 13,
+        "word": "mengonversinya",
+        "startMs": 6569,
+        "endMs": 7515
+      },
+      {
+        "index": 14,
+        "word": "jadi",
+        "startMs": 7515,
+        "endMs": 7849
+      },
+      {
+        "index": 15,
+        "word": "WebP",
+        "startMs": 7849,
+        "endMs": 8071
+      },
+      {
+        "index": 16,
+        "word": "puluhan",
+        "startMs": 8071,
+        "endMs": 8600
+      },
+      {
+        "index": 17,
+        "word": "kilobyte.",
+        "startMs": 8600,
+        "endMs": 9450
+      },
+      {
+        "index": 18,
+        "word": "Rute",
+        "startMs": 9960,
+        "endMs": 10305
+      },
+      {
+        "index": 19,
+        "word": "produk",
+        "startMs": 10305,
+        "endMs": 10706
+      },
+      {
+        "index": 20,
+        "word": "referensi",
+        "startMs": 10706,
+        "endMs": 11423
+      },
+      {
+        "index": 21,
+        "word": "wajib",
+        "startMs": 11423,
+        "endMs": 11796
+      },
+      {
+        "index": 22,
+        "word": "di",
+        "startMs": 11796,
+        "endMs": 11997
+      },
+      {
+        "index": 23,
+        "word": "atas",
+        "startMs": 11997,
+        "endMs": 12342
+      },
+      {
+        "index": 24,
+        "word": "parameter",
+        "startMs": 12342,
+        "endMs": 13059
+      },
+      {
+        "index": 25,
+        "word": "ID,",
+        "startMs": 13059,
+        "endMs": 13411
+      },
+      {
+        "index": 26,
+        "word": "dan",
+        "startMs": 13411,
+        "endMs": 13613
+      },
+      {
+        "index": 27,
+        "word": "saat",
+        "startMs": 13613,
+        "endMs": 13958
+      },
+      {
+        "index": 28,
+        "word": "edit",
+        "startMs": 13958,
+        "endMs": 14302
+      },
+      {
+        "index": 29,
+        "word": "gambar",
+        "startMs": 14302,
+        "endMs": 14703
+      },
+      {
+        "index": 30,
+        "word": "lewat",
+        "startMs": 14703,
+        "endMs": 15076
+      },
+      {
+        "index": 31,
+        "word": "FormData,",
+        "startMs": 15076,
+        "endMs": 15800
+      },
+      {
+        "index": 32,
+        "word": "kita",
+        "startMs": 15800,
+        "endMs": 16145
+      },
+      {
+        "index": 33,
+        "word": "kirim",
+        "startMs": 16145,
+        "endMs": 16517
+      },
+      {
+        "index": 34,
+        "word": "POST",
+        "startMs": 16517,
+        "endMs": 16746
+      },
+      {
+        "index": 35,
+        "word": "dengan",
+        "startMs": 16746,
+        "endMs": 17147
+      },
+      {
+        "index": 36,
+        "word": "field",
+        "startMs": 17147,
+        "endMs": 17520
+      },
+      {
+        "index": 37,
+        "word": "underscore",
+        "startMs": 17520,
+        "endMs": 18265
+      },
+      {
+        "index": 38,
+        "word": "method",
+        "startMs": 18265,
+        "endMs": 18666
+      },
+      {
+        "index": 39,
+        "word": "PUT.",
+        "startMs": 18666,
+        "endMs": 19170
+      }
+    ]
+  },
+  "4": {
+    "id": 4,
+    "hasAudio": true,
+    "audioFileName": "audio/modul13/voice4_clean.wav",
+    "durationSeconds": 18.891,
+    "narration": "Masuk ke React Native Expo, layer produkService memakai kelas File dari expo-file-system agar upload stabil di SDK terbaru. Layar katalog produk langsung hidup dengan kartu KPI, search bar real-time, chip filter kategori, badge stok dinamis, dan tombol tambah melayang.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Masuk",
+        "startMs": 270,
+        "endMs": 646
+      },
+      {
+        "index": 1,
+        "word": "ke",
+        "startMs": 646,
+        "endMs": 849
+      },
+      {
+        "index": 2,
+        "word": "React",
+        "startMs": 849,
+        "endMs": 1224
+      },
+      {
+        "index": 3,
+        "word": "Native",
+        "startMs": 1224,
+        "endMs": 1745
+      },
+      {
+        "index": 4,
+        "word": "Expo,",
+        "startMs": 1745,
+        "endMs": 2245
+      },
+      {
+        "index": 5,
+        "word": "layer",
+        "startMs": 2245,
+        "endMs": 2620
+      },
+      {
+        "index": 6,
+        "word": "produkService",
+        "startMs": 2620,
+        "endMs": 3573
+      },
+      {
+        "index": 7,
+        "word": "memakai",
+        "startMs": 3573,
+        "endMs": 4239
+      },
+      {
+        "index": 8,
+        "word": "kelas",
+        "startMs": 4239,
+        "endMs": 4615
+      },
+      {
+        "index": 9,
+        "word": "File",
+        "startMs": 4615,
+        "endMs": 4962
+      },
+      {
+        "index": 10,
+        "word": "dari",
+        "startMs": 4962,
+        "endMs": 5310
+      },
+      {
+        "index": 11,
+        "word": "expo-file-system",
+        "startMs": 5310,
+        "endMs": 6348
+      },
+      {
+        "index": 12,
+        "word": "agar",
+        "startMs": 6348,
+        "endMs": 6695
+      },
+      {
+        "index": 13,
+        "word": "upload",
+        "startMs": 6695,
+        "endMs": 7216
+      },
+      {
+        "index": 14,
+        "word": "stabil",
+        "startMs": 7216,
+        "endMs": 7620
+      },
+      {
+        "index": 15,
+        "word": "di",
+        "startMs": 7620,
+        "endMs": 7823
+      },
+      {
+        "index": 16,
+        "word": "SDK",
+        "startMs": 7823,
+        "endMs": 8026
+      },
+      {
+        "index": 17,
+        "word": "terbaru.",
+        "startMs": 8026,
+        "endMs": 8880
+      },
+      {
+        "index": 18,
+        "word": "Layar",
+        "startMs": 9480,
+        "endMs": 9849
+      },
+      {
+        "index": 19,
+        "word": "katalog",
+        "startMs": 9849,
+        "endMs": 10389
+      },
+      {
+        "index": 20,
+        "word": "produk",
+        "startMs": 10389,
+        "endMs": 10786
+      },
+      {
+        "index": 21,
+        "word": "langsung",
+        "startMs": 10786,
+        "endMs": 11239
+      },
+      {
+        "index": 22,
+        "word": "hidup",
+        "startMs": 11239,
+        "endMs": 11608
+      },
+      {
+        "index": 23,
+        "word": "dengan",
+        "startMs": 11608,
+        "endMs": 12005
+      },
+      {
+        "index": 24,
+        "word": "kartu",
+        "startMs": 12005,
+        "endMs": 12374
+      },
+      {
+        "index": 25,
+        "word": "KPI,",
+        "startMs": 12374,
+        "endMs": 12723
+      },
+      {
+        "index": 26,
+        "word": "search",
+        "startMs": 12723,
+        "endMs": 13120
+      },
+      {
+        "index": 27,
+        "word": "bar",
+        "startMs": 13120,
+        "endMs": 13320
+      },
+      {
+        "index": 28,
+        "word": "real-time,",
+        "startMs": 13320,
+        "endMs": 14179
+      },
+      {
+        "index": 29,
+        "word": "chip",
+        "startMs": 14179,
+        "endMs": 14406
+      },
+      {
+        "index": 30,
+        "word": "filter",
+        "startMs": 14406,
+        "endMs": 14803
+      },
+      {
+        "index": 31,
+        "word": "kategori,",
+        "startMs": 14803,
+        "endMs": 15635
+      },
+      {
+        "index": 32,
+        "word": "badge",
+        "startMs": 15635,
+        "endMs": 16004
+      },
+      {
+        "index": 33,
+        "word": "stok",
+        "startMs": 16004,
+        "endMs": 16230
+      },
+      {
+        "index": 34,
+        "word": "dinamis,",
+        "startMs": 16230,
+        "endMs": 16920
+      },
+      {
+        "index": 35,
+        "word": "dan",
+        "startMs": 16920,
+        "endMs": 17119
+      },
+      {
+        "index": 36,
+        "word": "tombol",
+        "startMs": 17119,
+        "endMs": 17516
+      },
+      {
+        "index": 37,
+        "word": "tambah",
+        "startMs": 17516,
+        "endMs": 17913
+      },
+      {
+        "index": 38,
+        "word": "melayang.",
+        "startMs": 17913,
+        "endMs": 18780
+      }
+    ]
+  },
+  "5": {
+    "id": 5,
+    "hasAudio": true,
+    "audioFileName": "audio/modul13/voice5_clean.wav",
+    "durationSeconds": 18.731,
+    "narration": "Satu layar produk form menangani dua mode cerdas. Saat tambah baru, input stok awal otomatis mengisi stok sekarang, ditambah popup Quick-Add kategori dan satuan langsung di tempat. Saat mode edit, data stok tampil terkunci read-only demi menjaga akurasi riwayat transaksi.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Satu",
+        "startMs": 540,
+        "endMs": 863
+      },
+      {
+        "index": 1,
+        "word": "layar",
+        "startMs": 863,
+        "endMs": 1212
+      },
+      {
+        "index": 2,
+        "word": "produk",
+        "startMs": 1212,
+        "endMs": 1587
+      },
+      {
+        "index": 3,
+        "word": "form",
+        "startMs": 1587,
+        "endMs": 1801
+      },
+      {
+        "index": 4,
+        "word": "menangani",
+        "startMs": 1801,
+        "endMs": 2473
+      },
+      {
+        "index": 5,
+        "word": "dua",
+        "startMs": 2473,
+        "endMs": 2769
+      },
+      {
+        "index": 6,
+        "word": "mode",
+        "startMs": 2769,
+        "endMs": 3092
+      },
+      {
+        "index": 7,
+        "word": "cerdas.",
+        "startMs": 3092,
+        "endMs": 3750
+      },
+      {
+        "index": 8,
+        "word": "Saat",
+        "startMs": 4170,
+        "endMs": 4474
+      },
+      {
+        "index": 9,
+        "word": "tambah",
+        "startMs": 4474,
+        "endMs": 4829
+      },
+      {
+        "index": 10,
+        "word": "baru,",
+        "startMs": 4829,
+        "endMs": 5267
+      },
+      {
+        "index": 11,
+        "word": "input",
+        "startMs": 5267,
+        "endMs": 5596
+      },
+      {
+        "index": 12,
+        "word": "stok",
+        "startMs": 5596,
+        "endMs": 5798
+      },
+      {
+        "index": 13,
+        "word": "awal",
+        "startMs": 5798,
+        "endMs": 6103
+      },
+      {
+        "index": 14,
+        "word": "otomatis",
+        "startMs": 6103,
+        "endMs": 6712
+      },
+      {
+        "index": 15,
+        "word": "mengisi",
+        "startMs": 6712,
+        "endMs": 7193
+      },
+      {
+        "index": 16,
+        "word": "stok",
+        "startMs": 7193,
+        "endMs": 7395
+      },
+      {
+        "index": 17,
+        "word": "sekarang,",
+        "startMs": 7395,
+        "endMs": 8035
+      },
+      {
+        "index": 18,
+        "word": "ditambah",
+        "startMs": 8035,
+        "endMs": 8542
+      },
+      {
+        "index": 19,
+        "word": "popup",
+        "startMs": 8542,
+        "endMs": 8871
+      },
+      {
+        "index": 20,
+        "word": "Quick-Add",
+        "startMs": 8871,
+        "endMs": 9403
+      },
+      {
+        "index": 21,
+        "word": "kategori",
+        "startMs": 9403,
+        "endMs": 10012
+      },
+      {
+        "index": 22,
+        "word": "dan",
+        "startMs": 10012,
+        "endMs": 10190
+      },
+      {
+        "index": 23,
+        "word": "satuan",
+        "startMs": 10190,
+        "endMs": 10646
+      },
+      {
+        "index": 24,
+        "word": "langsung",
+        "startMs": 10646,
+        "endMs": 11051
+      },
+      {
+        "index": 25,
+        "word": "di",
+        "startMs": 11051,
+        "endMs": 11229
+      },
+      {
+        "index": 26,
+        "word": "tempat.",
+        "startMs": 11229,
+        "endMs": 11850
+      },
+      {
+        "index": 27,
+        "word": "Saat",
+        "startMs": 12480,
+        "endMs": 12808
+      },
+      {
+        "index": 28,
+        "word": "mode",
+        "startMs": 12808,
+        "endMs": 13136
+      },
+      {
+        "index": 29,
+        "word": "edit,",
+        "startMs": 13136,
+        "endMs": 13608
+      },
+      {
+        "index": 30,
+        "word": "data",
+        "startMs": 13608,
+        "endMs": 13936
+      },
+      {
+        "index": 31,
+        "word": "stok",
+        "startMs": 13936,
+        "endMs": 14154
+      },
+      {
+        "index": 32,
+        "word": "tampil",
+        "startMs": 14154,
+        "endMs": 14536
+      },
+      {
+        "index": 33,
+        "word": "terkunci",
+        "startMs": 14536,
+        "endMs": 15082
+      },
+      {
+        "index": 34,
+        "word": "read-only",
+        "startMs": 15082,
+        "endMs": 15654
+      },
+      {
+        "index": 35,
+        "word": "demi",
+        "startMs": 15654,
+        "endMs": 15982
+      },
+      {
+        "index": 36,
+        "word": "menjaga",
+        "startMs": 15982,
+        "endMs": 16501
+      },
+      {
+        "index": 37,
+        "word": "akurasi",
+        "startMs": 16501,
+        "endMs": 17131
+      },
+      {
+        "index": 38,
+        "word": "riwayat",
+        "startMs": 17131,
+        "endMs": 17650
+      },
+      {
+        "index": 39,
+        "word": "transaksi.",
+        "startMs": 17650,
+        "endMs": 18510
+      }
+    ]
+  },
+  "6": {
+    "id": 6,
+    "hasAudio": true,
+    "audioFileName": "audio/modul13/voice6_clean.wav",
+    "durationSeconds": 23.291,
+    "narration": "Setelah uji end-to-end dan pastikan nol error di TypeScript maupun Expo Lint, lanjutkan tantangan tugas mandiri: bangun master data pelanggan dan supplier beserta pintasan di Beranda. Nah, kalau teman-teman ingin modul lengkapnya, yuk silakan di-download — linknya sudah saya cantumkan di caption video ini. Selamat berkarya, dan sampai jumpa di modul berikutnya!",
+    "words": [
+      {
+        "index": 0,
+        "word": "Setelah",
+        "startMs": 240,
+        "endMs": 578
+      },
+      {
+        "index": 1,
+        "word": "uji",
+        "startMs": 578,
+        "endMs": 774
+      },
+      {
+        "index": 2,
+        "word": "end-to-end",
+        "startMs": 774,
+        "endMs": 1164
+      },
+      {
+        "index": 3,
+        "word": "dan",
+        "startMs": 1164,
+        "endMs": 1289
+      },
+      {
+        "index": 4,
+        "word": "pastikan",
+        "startMs": 1289,
+        "endMs": 1645
+      },
+      {
+        "index": 5,
+        "word": "nol",
+        "startMs": 1645,
+        "endMs": 1770
+      },
+      {
+        "index": 6,
+        "word": "error",
+        "startMs": 1770,
+        "endMs": 2001
+      },
+      {
+        "index": 7,
+        "word": "di",
+        "startMs": 2001,
+        "endMs": 2126
+      },
+      {
+        "index": 8,
+        "word": "TypeScript",
+        "startMs": 2126,
+        "endMs": 2444
+      },
+      {
+        "index": 9,
+        "word": "maupun",
+        "startMs": 2444,
+        "endMs": 2765
+      },
+      {
+        "index": 10,
+        "word": "Expo",
+        "startMs": 2765,
+        "endMs": 2978
+      },
+      {
+        "index": 11,
+        "word": "Lint,",
+        "startMs": 2978,
+        "endMs": 3214
+      },
+      {
+        "index": 12,
+        "word": "lanjutkan",
+        "startMs": 3214,
+        "endMs": 3587
+      },
+      {
+        "index": 13,
+        "word": "tantangan",
+        "startMs": 3587,
+        "endMs": 3960
+      },
+      {
+        "index": 14,
+        "word": "tugas",
+        "startMs": 3960,
+        "endMs": 4191
+      },
+      {
+        "index": 15,
+        "word": "mandiri:",
+        "startMs": 4191,
+        "endMs": 4622
+      },
+      {
+        "index": 16,
+        "word": "bangun",
+        "startMs": 4622,
+        "endMs": 4871
+      },
+      {
+        "index": 17,
+        "word": "master",
+        "startMs": 4871,
+        "endMs": 5120
+      },
+      {
+        "index": 18,
+        "word": "data",
+        "startMs": 5120,
+        "endMs": 5333
+      },
+      {
+        "index": 19,
+        "word": "pelanggan",
+        "startMs": 5333,
+        "endMs": 5706
+      },
+      {
+        "index": 20,
+        "word": "dan",
+        "startMs": 5706,
+        "endMs": 5831
+      },
+      {
+        "index": 21,
+        "word": "supplier",
+        "startMs": 5831,
+        "endMs": 6186
+      },
+      {
+        "index": 22,
+        "word": "beserta",
+        "startMs": 6186,
+        "endMs": 6524
+      },
+      {
+        "index": 23,
+        "word": "pintasan",
+        "startMs": 6524,
+        "endMs": 6880
+      },
+      {
+        "index": 24,
+        "word": "di",
+        "startMs": 6880,
+        "endMs": 7005
+      },
+      {
+        "index": 25,
+        "word": "Beranda.",
+        "startMs": 7005,
+        "endMs": 7530
+      },
+      {
+        "index": 26,
+        "word": "Nah,",
+        "startMs": 7920,
+        "endMs": 8398
+      },
+      {
+        "index": 27,
+        "word": "kalau",
+        "startMs": 8398,
+        "endMs": 9061
+      },
+      {
+        "index": 28,
+        "word": "teman-teman",
+        "startMs": 9061,
+        "endMs": 10110
+      },
+      {
+        "index": 29,
+        "word": "ingin",
+        "startMs": 10110,
+        "endMs": 10616
+      },
+      {
+        "index": 30,
+        "word": "modul",
+        "startMs": 10616,
+        "endMs": 11121
+      },
+      {
+        "index": 31,
+        "word": "lengkapnya,",
+        "startMs": 11121,
+        "endMs": 12180
+      },
+      {
+        "index": 32,
+        "word": "yuk",
+        "startMs": 12180,
+        "endMs": 12453
+      },
+      {
+        "index": 33,
+        "word": "silakan",
+        "startMs": 12453,
+        "endMs": 13192
+      },
+      {
+        "index": 34,
+        "word": "di-download",
+        "startMs": 13192,
+        "endMs": 14242
+      },
+      {
+        "index": 35,
+        "word": "—",
+        "startMs": 14242,
+        "endMs": 14406
+      },
+      {
+        "index": 36,
+        "word": "linknya",
+        "startMs": 14406,
+        "endMs": 14988
+      },
+      {
+        "index": 37,
+        "word": "sudah",
+        "startMs": 14988,
+        "endMs": 15493
+      },
+      {
+        "index": 38,
+        "word": "saya",
+        "startMs": 15493,
+        "endMs": 15960
+      },
+      {
+        "index": 39,
+        "word": "cantumkan",
+        "startMs": 15960,
+        "endMs": 16776
+      },
+      {
+        "index": 40,
+        "word": "di",
+        "startMs": 16776,
+        "endMs": 17049
+      },
+      {
+        "index": 41,
+        "word": "caption",
+        "startMs": 17049,
+        "endMs": 17788
+      },
+      {
+        "index": 42,
+        "word": "video",
+        "startMs": 17788,
+        "endMs": 18451
+      },
+      {
+        "index": 43,
+        "word": "ini.",
+        "startMs": 18451,
+        "endMs": 19290
+      },
+      {
+        "index": 44,
+        "word": "Selamat",
+        "startMs": 19710,
+        "endMs": 20186
+      },
+      {
+        "index": 45,
+        "word": "berkarya,",
+        "startMs": 20186,
+        "endMs": 20819
+      },
+      {
+        "index": 46,
+        "word": "dan",
+        "startMs": 20819,
+        "endMs": 20995
+      },
+      {
+        "index": 47,
+        "word": "sampai",
+        "startMs": 20995,
+        "endMs": 21447
+      },
+      {
+        "index": 48,
+        "word": "jumpa",
+        "startMs": 21447,
+        "endMs": 21773
+      },
+      {
+        "index": 49,
+        "word": "di",
+        "startMs": 21773,
+        "endMs": 21949
+      },
+      {
+        "index": 50,
+        "word": "modul",
+        "startMs": 21949,
+        "endMs": 22274
+      },
+      {
+        "index": 51,
+        "word": "berikutnya!",
+        "startMs": 22274,
+        "endMs": 23190
+      }
+    ]
+  }
+}

@@ -1,0 +1,1844 @@
+{
+  "1": {
+    "id": 1,
+    "hasAudio": true,
+    "audioFileName": "voice1.wav",
+    "durationSeconds": 17.531,
+    "narration": "Halo, saya Novinaldi, kita belajar kembali di Praktikum Aplikasi Mobile 2! Di Modul 11 ini, kita akan mengubah form login yang tadinya cuma tampilan statis, menjadi aplikasi beneran yang terhubung ke backend Laravel 13 dan database MySQL.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Halo,",
+        "startMs": 280,
+        "endMs": 792
+      },
+      {
+        "index": 1,
+        "word": "saya",
+        "startMs": 792,
+        "endMs": 1147
+      },
+      {
+        "index": 2,
+        "word": "Novinaldi,",
+        "startMs": 1147,
+        "endMs": 2044
+      },
+      {
+        "index": 3,
+        "word": "kita",
+        "startMs": 2044,
+        "endMs": 2399
+      },
+      {
+        "index": 4,
+        "word": "belajar",
+        "startMs": 2399,
+        "endMs": 2962
+      },
+      {
+        "index": 5,
+        "word": "kembali",
+        "startMs": 2962,
+        "endMs": 3524
+      },
+      {
+        "index": 6,
+        "word": "di",
+        "startMs": 3524,
+        "endMs": 3753
+      },
+      {
+        "index": 7,
+        "word": "Praktikum",
+        "startMs": 3753,
+        "endMs": 4374
+      },
+      {
+        "index": 8,
+        "word": "Aplikasi",
+        "startMs": 4374,
+        "endMs": 5085
+      },
+      {
+        "index": 9,
+        "word": "Mobile",
+        "startMs": 5085,
+        "endMs": 5618
+      },
+      {
+        "index": 10,
+        "word": "2!",
+        "startMs": 5618,
+        "endMs": 6159
+      },
+      {
+        "index": 11,
+        "word": "Di",
+        "startMs": 6159,
+        "endMs": 6388
+      },
+      {
+        "index": 12,
+        "word": "Modul",
+        "startMs": 6388,
+        "endMs": 6773
+      },
+      {
+        "index": 13,
+        "word": "11",
+        "startMs": 6773,
+        "endMs": 7001
+      },
+      {
+        "index": 14,
+        "word": "ini,",
+        "startMs": 7001,
+        "endMs": 7484
+      },
+      {
+        "index": 15,
+        "word": "kita",
+        "startMs": 7484,
+        "endMs": 7839
+      },
+      {
+        "index": 16,
+        "word": "akan",
+        "startMs": 7839,
+        "endMs": 8195
+      },
+      {
+        "index": 17,
+        "word": "mengubah",
+        "startMs": 8195,
+        "endMs": 8787
+      },
+      {
+        "index": 18,
+        "word": "form",
+        "startMs": 8787,
+        "endMs": 9023
+      },
+      {
+        "index": 19,
+        "word": "login",
+        "startMs": 9023,
+        "endMs": 9407
+      },
+      {
+        "index": 20,
+        "word": "yang",
+        "startMs": 9407,
+        "endMs": 9644
+      },
+      {
+        "index": 21,
+        "word": "tadinya",
+        "startMs": 9644,
+        "endMs": 10206
+      },
+      {
+        "index": 22,
+        "word": "cuma",
+        "startMs": 10206,
+        "endMs": 10562
+      },
+      {
+        "index": 23,
+        "word": "tampilan",
+        "startMs": 10562,
+        "endMs": 11153
+      },
+      {
+        "index": 24,
+        "word": "statis,",
+        "startMs": 11153,
+        "endMs": 11723
+      },
+      {
+        "index": 25,
+        "word": "menjadi",
+        "startMs": 11723,
+        "endMs": 12286
+      },
+      {
+        "index": 26,
+        "word": "aplikasi",
+        "startMs": 12286,
+        "endMs": 12997
+      },
+      {
+        "index": 27,
+        "word": "beneran",
+        "startMs": 12997,
+        "endMs": 13559
+      },
+      {
+        "index": 28,
+        "word": "yang",
+        "startMs": 13559,
+        "endMs": 13796
+      },
+      {
+        "index": 29,
+        "word": "terhubung",
+        "startMs": 13796,
+        "endMs": 14416
+      },
+      {
+        "index": 30,
+        "word": "ke",
+        "startMs": 14416,
+        "endMs": 14645
+      },
+      {
+        "index": 31,
+        "word": "backend",
+        "startMs": 14645,
+        "endMs": 15088
+      },
+      {
+        "index": 32,
+        "word": "Laravel",
+        "startMs": 15088,
+        "endMs": 15651
+      },
+      {
+        "index": 33,
+        "word": "13",
+        "startMs": 15651,
+        "endMs": 15879
+      },
+      {
+        "index": 34,
+        "word": "dan",
+        "startMs": 15879,
+        "endMs": 16108
+      },
+      {
+        "index": 35,
+        "word": "database",
+        "startMs": 16108,
+        "endMs": 16819
+      },
+      {
+        "index": 36,
+        "word": "MySQL.",
+        "startMs": 16819,
+        "endMs": 17360
+      }
+    ]
+  },
+  "2": {
+    "id": 2,
+    "hasAudio": true,
+    "audioFileName": "voice2.wav",
+    "durationSeconds": 16.331,
+    "narration": "Pertama, proyek mobile Expo dan backend Laravel 13 kita pisahkan sejajar agar paket Node dan PHP tidak bertabrakan. Alurnya rapi: layar UI memanggil layer API terpisah, dikirim lewat fetch ke Laravel Sanctum, lalu divalidasi ke MySQL.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Pertama,",
+        "startMs": 240,
+        "endMs": 930
+      },
+      {
+        "index": 1,
+        "word": "proyek",
+        "startMs": 930,
+        "endMs": 1327
+      },
+      {
+        "index": 2,
+        "word": "mobile",
+        "startMs": 1327,
+        "endMs": 1840
+      },
+      {
+        "index": 3,
+        "word": "Expo",
+        "startMs": 1840,
+        "endMs": 2181
+      },
+      {
+        "index": 4,
+        "word": "dan",
+        "startMs": 2181,
+        "endMs": 2401
+      },
+      {
+        "index": 5,
+        "word": "backend",
+        "startMs": 2401,
+        "endMs": 2826
+      },
+      {
+        "index": 6,
+        "word": "Laravel",
+        "startMs": 2826,
+        "endMs": 3366
+      },
+      {
+        "index": 7,
+        "word": "13",
+        "startMs": 3366,
+        "endMs": 3586
+      },
+      {
+        "index": 8,
+        "word": "kita",
+        "startMs": 3586,
+        "endMs": 3927
+      },
+      {
+        "index": 9,
+        "word": "pisahkan",
+        "startMs": 3927,
+        "endMs": 4496
+      },
+      {
+        "index": 10,
+        "word": "sejajar",
+        "startMs": 4496,
+        "endMs": 5036
+      },
+      {
+        "index": 11,
+        "word": "agar",
+        "startMs": 5036,
+        "endMs": 5377
+      },
+      {
+        "index": 12,
+        "word": "paket",
+        "startMs": 5377,
+        "endMs": 5747
+      },
+      {
+        "index": 13,
+        "word": "Node",
+        "startMs": 5747,
+        "endMs": 6088
+      },
+      {
+        "index": 14,
+        "word": "dan",
+        "startMs": 6088,
+        "endMs": 6308
+      },
+      {
+        "index": 15,
+        "word": "PHP",
+        "startMs": 6308,
+        "endMs": 6527
+      },
+      {
+        "index": 16,
+        "word": "tidak",
+        "startMs": 6527,
+        "endMs": 6897
+      },
+      {
+        "index": 17,
+        "word": "bertabrakan.",
+        "startMs": 6897,
+        "endMs": 7963
+      },
+      {
+        "index": 18,
+        "word": "Alurnya",
+        "startMs": 7963,
+        "endMs": 8503
+      },
+      {
+        "index": 19,
+        "word": "rapi:",
+        "startMs": 8503,
+        "endMs": 8995
+      },
+      {
+        "index": 20,
+        "word": "layar",
+        "startMs": 8995,
+        "endMs": 9364
+      },
+      {
+        "index": 21,
+        "word": "UI",
+        "startMs": 9364,
+        "endMs": 9650
+      },
+      {
+        "index": 22,
+        "word": "memanggil",
+        "startMs": 9650,
+        "endMs": 10246
+      },
+      {
+        "index": 23,
+        "word": "layer",
+        "startMs": 10246,
+        "endMs": 10615
+      },
+      {
+        "index": 24,
+        "word": "API",
+        "startMs": 10615,
+        "endMs": 10929
+      },
+      {
+        "index": 25,
+        "word": "terpisah,",
+        "startMs": 10929,
+        "endMs": 11647
+      },
+      {
+        "index": 26,
+        "word": "dikirim",
+        "startMs": 11647,
+        "endMs": 12187
+      },
+      {
+        "index": 27,
+        "word": "lewat",
+        "startMs": 12187,
+        "endMs": 12556
+      },
+      {
+        "index": 28,
+        "word": "fetch",
+        "startMs": 12556,
+        "endMs": 12811
+      },
+      {
+        "index": 29,
+        "word": "ke",
+        "startMs": 12811,
+        "endMs": 13031
+      },
+      {
+        "index": 30,
+        "word": "Laravel",
+        "startMs": 13031,
+        "endMs": 13571
+      },
+      {
+        "index": 31,
+        "word": "Sanctum,",
+        "startMs": 13571,
+        "endMs": 14146
+      },
+      {
+        "index": 32,
+        "word": "lalu",
+        "startMs": 14146,
+        "endMs": 14487
+      },
+      {
+        "index": 33,
+        "word": "divalidasi",
+        "startMs": 14487,
+        "endMs": 15341
+      },
+      {
+        "index": 34,
+        "word": "ke",
+        "startMs": 15341,
+        "endMs": 15561
+      },
+      {
+        "index": 35,
+        "word": "MySQL.",
+        "startMs": 15561,
+        "endMs": 16080
+      }
+    ]
+  },
+  "3": {
+    "id": 3,
+    "hasAudio": true,
+    "audioFileName": "voice3.wav",
+    "durationSeconds": 17.291,
+    "narration": "Di sisi backend, kita instal Laravel 13 dengan PHP 8.3 ke atas. Sebelum migrasi, tambahkan kolom nomor HP dan foto pada tabel users, daftarkan di atribut Fillable pada Model User, lalu arahkan file env ke database MySQL.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Di",
+        "startMs": 280,
+        "endMs": 528
+      },
+      {
+        "index": 1,
+        "word": "sisi",
+        "startMs": 528,
+        "endMs": 913
+      },
+      {
+        "index": 2,
+        "word": "backend,",
+        "startMs": 913,
+        "endMs": 1561
+      },
+      {
+        "index": 3,
+        "word": "kita",
+        "startMs": 1561,
+        "endMs": 1946
+      },
+      {
+        "index": 4,
+        "word": "instal",
+        "startMs": 1946,
+        "endMs": 2394
+      },
+      {
+        "index": 5,
+        "word": "Laravel",
+        "startMs": 2394,
+        "endMs": 3003
+      },
+      {
+        "index": 6,
+        "word": "13",
+        "startMs": 3003,
+        "endMs": 3251
+      },
+      {
+        "index": 7,
+        "word": "dengan",
+        "startMs": 3251,
+        "endMs": 3699
+      },
+      {
+        "index": 8,
+        "word": "PHP",
+        "startMs": 3699,
+        "endMs": 3947
+      },
+      {
+        "index": 9,
+        "word": "8.3",
+        "startMs": 3947,
+        "endMs": 4195
+      },
+      {
+        "index": 10,
+        "word": "ke",
+        "startMs": 4195,
+        "endMs": 4442
+      },
+      {
+        "index": 11,
+        "word": "atas.",
+        "startMs": 4442,
+        "endMs": 5165
+      },
+      {
+        "index": 12,
+        "word": "Sebelum",
+        "startMs": 5165,
+        "endMs": 5774
+      },
+      {
+        "index": 13,
+        "word": "migrasi,",
+        "startMs": 5774,
+        "endMs": 6552
+      },
+      {
+        "index": 14,
+        "word": "tambahkan",
+        "startMs": 6552,
+        "endMs": 7224
+      },
+      {
+        "index": 15,
+        "word": "kolom",
+        "startMs": 7224,
+        "endMs": 7641
+      },
+      {
+        "index": 16,
+        "word": "nomor",
+        "startMs": 7641,
+        "endMs": 8057
+      },
+      {
+        "index": 17,
+        "word": "HP",
+        "startMs": 8057,
+        "endMs": 8305
+      },
+      {
+        "index": 18,
+        "word": "dan",
+        "startMs": 8305,
+        "endMs": 8553
+      },
+      {
+        "index": 19,
+        "word": "foto",
+        "startMs": 8553,
+        "endMs": 8938
+      },
+      {
+        "index": 20,
+        "word": "pada",
+        "startMs": 8938,
+        "endMs": 9323
+      },
+      {
+        "index": 21,
+        "word": "tabel",
+        "startMs": 9323,
+        "endMs": 9739
+      },
+      {
+        "index": 22,
+        "word": "users,",
+        "startMs": 9739,
+        "endMs": 10325
+      },
+      {
+        "index": 23,
+        "word": "daftarkan",
+        "startMs": 10325,
+        "endMs": 10997
+      },
+      {
+        "index": 24,
+        "word": "di",
+        "startMs": 10997,
+        "endMs": 11245
+      },
+      {
+        "index": 25,
+        "word": "atribut",
+        "startMs": 11245,
+        "endMs": 11854
+      },
+      {
+        "index": 26,
+        "word": "Fillable",
+        "startMs": 11854,
+        "endMs": 12494
+      },
+      {
+        "index": 27,
+        "word": "pada",
+        "startMs": 12494,
+        "endMs": 12879
+      },
+      {
+        "index": 28,
+        "word": "Model",
+        "startMs": 12879,
+        "endMs": 13296
+      },
+      {
+        "index": 29,
+        "word": "User,",
+        "startMs": 13296,
+        "endMs": 13850
+      },
+      {
+        "index": 30,
+        "word": "lalu",
+        "startMs": 13850,
+        "endMs": 14235
+      },
+      {
+        "index": 31,
+        "word": "arahkan",
+        "startMs": 14235,
+        "endMs": 14844
+      },
+      {
+        "index": 32,
+        "word": "file",
+        "startMs": 14844,
+        "endMs": 15229
+      },
+      {
+        "index": 33,
+        "word": "env",
+        "startMs": 15229,
+        "endMs": 15477
+      },
+      {
+        "index": 34,
+        "word": "ke",
+        "startMs": 15477,
+        "endMs": 15724
+      },
+      {
+        "index": 35,
+        "word": "database",
+        "startMs": 15724,
+        "endMs": 16495
+      },
+      {
+        "index": 36,
+        "word": "MySQL.",
+        "startMs": 16495,
+        "endMs": 17080
+      }
+    ]
+  },
+  "4": {
+    "id": 4,
+    "hasAudio": true,
+    "audioFileName": "voice4.wav",
+    "durationSeconds": 22.211,
+    "narration": "Karena aplikasi mobile tidak memakai session cookie browser, kita pasang Laravel Sanctum lewat php artisan install api untuk menerbitkan Bearer Token. Buat AuthController, atur rute terproteksi, dan nyalakan server dengan host 0.0.0.0 agar bisa diakses HP lewat Wi-Fi.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Karena",
+        "startMs": 440,
+        "endMs": 1056
+      },
+      {
+        "index": 1,
+        "word": "aplikasi",
+        "startMs": 1056,
+        "endMs": 1877
+      },
+      {
+        "index": 2,
+        "word": "mobile",
+        "startMs": 1877,
+        "endMs": 2493
+      },
+      {
+        "index": 3,
+        "word": "tidak",
+        "startMs": 2493,
+        "endMs": 2937
+      },
+      {
+        "index": 4,
+        "word": "memakai",
+        "startMs": 2937,
+        "endMs": 3725
+      },
+      {
+        "index": 5,
+        "word": "session",
+        "startMs": 3725,
+        "endMs": 4374
+      },
+      {
+        "index": 6,
+        "word": "cookie",
+        "startMs": 4374,
+        "endMs": 5128
+      },
+      {
+        "index": 7,
+        "word": "browser,",
+        "startMs": 5128,
+        "endMs": 5820
+      },
+      {
+        "index": 8,
+        "word": "kita",
+        "startMs": 5820,
+        "endMs": 6230
+      },
+      {
+        "index": 9,
+        "word": "pasang",
+        "startMs": 6230,
+        "endMs": 6708
+      },
+      {
+        "index": 10,
+        "word": "Laravel",
+        "startMs": 6708,
+        "endMs": 7358
+      },
+      {
+        "index": 11,
+        "word": "Sanctum",
+        "startMs": 7358,
+        "endMs": 7869
+      },
+      {
+        "index": 12,
+        "word": "lewat",
+        "startMs": 7869,
+        "endMs": 8313
+      },
+      {
+        "index": 13,
+        "word": "php",
+        "startMs": 8313,
+        "endMs": 8578
+      },
+      {
+        "index": 14,
+        "word": "artisan",
+        "startMs": 8578,
+        "endMs": 9227
+      },
+      {
+        "index": 15,
+        "word": "install",
+        "startMs": 9227,
+        "endMs": 9738
+      },
+      {
+        "index": 16,
+        "word": "api",
+        "startMs": 9738,
+        "endMs": 10115
+      },
+      {
+        "index": 17,
+        "word": "untuk",
+        "startMs": 10115,
+        "endMs": 10560
+      },
+      {
+        "index": 18,
+        "word": "menerbitkan",
+        "startMs": 10560,
+        "endMs": 11482
+      },
+      {
+        "index": 19,
+        "word": "Bearer",
+        "startMs": 11482,
+        "endMs": 12098
+      },
+      {
+        "index": 20,
+        "word": "Token.",
+        "startMs": 12098,
+        "endMs": 12902
+      },
+      {
+        "index": 21,
+        "word": "Buat",
+        "startMs": 12902,
+        "endMs": 13313
+      },
+      {
+        "index": 22,
+        "word": "AuthController,",
+        "startMs": 13313,
+        "endMs": 14654
+      },
+      {
+        "index": 23,
+        "word": "atur",
+        "startMs": 14654,
+        "endMs": 15064
+      },
+      {
+        "index": 24,
+        "word": "rute",
+        "startMs": 15064,
+        "endMs": 15475
+      },
+      {
+        "index": 25,
+        "word": "terproteksi,",
+        "startMs": 15475,
+        "endMs": 16577
+      },
+      {
+        "index": 26,
+        "word": "dan",
+        "startMs": 16577,
+        "endMs": 16841
+      },
+      {
+        "index": 27,
+        "word": "nyalakan",
+        "startMs": 16841,
+        "endMs": 17524
+      },
+      {
+        "index": 28,
+        "word": "server",
+        "startMs": 17524,
+        "endMs": 18002
+      },
+      {
+        "index": 29,
+        "word": "dengan",
+        "startMs": 18002,
+        "endMs": 18480
+      },
+      {
+        "index": 30,
+        "word": "host",
+        "startMs": 18480,
+        "endMs": 18752
+      },
+      {
+        "index": 31,
+        "word": "0.0.0.0",
+        "startMs": 18752,
+        "endMs": 19017
+      },
+      {
+        "index": 32,
+        "word": "agar",
+        "startMs": 19017,
+        "endMs": 19427
+      },
+      {
+        "index": 33,
+        "word": "bisa",
+        "startMs": 19427,
+        "endMs": 19838
+      },
+      {
+        "index": 34,
+        "word": "diakses",
+        "startMs": 19838,
+        "endMs": 20487
+      },
+      {
+        "index": 35,
+        "word": "HP",
+        "startMs": 20487,
+        "endMs": 20751
+      },
+      {
+        "index": 36,
+        "word": "lewat",
+        "startMs": 20751,
+        "endMs": 21196
+      },
+      {
+        "index": 37,
+        "word": "Wi-Fi.",
+        "startMs": 21196,
+        "endMs": 22000
+      }
+    ]
+  },
+  "5": {
+    "id": 5,
+    "hasAudio": true,
+    "audioFileName": "voice5.wav",
+    "durationSeconds": 17.371,
+    "narration": "Di sisi React Native Expo, kita tidak perlu menginstal Axios karena cukup memakai fetch bawaan Hermes yang super ringan. Pusat alamat IP kita taruh di config api, perintah fetch di authService, dan token login disimpan permanen memakai AsyncStorage.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Di",
+        "startMs": 200,
+        "endMs": 420
+      },
+      {
+        "index": 1,
+        "word": "sisi",
+        "startMs": 420,
+        "endMs": 762
+      },
+      {
+        "index": 2,
+        "word": "React",
+        "startMs": 762,
+        "endMs": 1132
+      },
+      {
+        "index": 3,
+        "word": "Native",
+        "startMs": 1132,
+        "endMs": 1646
+      },
+      {
+        "index": 4,
+        "word": "Expo,",
+        "startMs": 1646,
+        "endMs": 2138
+      },
+      {
+        "index": 5,
+        "word": "kita",
+        "startMs": 2138,
+        "endMs": 2480
+      },
+      {
+        "index": 6,
+        "word": "tidak",
+        "startMs": 2480,
+        "endMs": 2850
+      },
+      {
+        "index": 7,
+        "word": "perlu",
+        "startMs": 2850,
+        "endMs": 3220
+      },
+      {
+        "index": 8,
+        "word": "menginstal",
+        "startMs": 3220,
+        "endMs": 3846
+      },
+      {
+        "index": 9,
+        "word": "Axios",
+        "startMs": 3846,
+        "endMs": 4331
+      },
+      {
+        "index": 10,
+        "word": "karena",
+        "startMs": 4331,
+        "endMs": 4844
+      },
+      {
+        "index": 11,
+        "word": "cukup",
+        "startMs": 4844,
+        "endMs": 5214
+      },
+      {
+        "index": 12,
+        "word": "memakai",
+        "startMs": 5214,
+        "endMs": 5870
+      },
+      {
+        "index": 13,
+        "word": "fetch",
+        "startMs": 5870,
+        "endMs": 6125
+      },
+      {
+        "index": 14,
+        "word": "bawaan",
+        "startMs": 6125,
+        "endMs": 6639
+      },
+      {
+        "index": 15,
+        "word": "Hermes",
+        "startMs": 6639,
+        "endMs": 7037
+      },
+      {
+        "index": 16,
+        "word": "yang",
+        "startMs": 7037,
+        "endMs": 7264
+      },
+      {
+        "index": 17,
+        "word": "super",
+        "startMs": 7264,
+        "endMs": 7634
+      },
+      {
+        "index": 18,
+        "word": "ringan.",
+        "startMs": 7634,
+        "endMs": 8332
+      },
+      {
+        "index": 19,
+        "word": "Pusat",
+        "startMs": 8332,
+        "endMs": 8703
+      },
+      {
+        "index": 20,
+        "word": "alamat",
+        "startMs": 8703,
+        "endMs": 9216
+      },
+      {
+        "index": 21,
+        "word": "IP",
+        "startMs": 9216,
+        "endMs": 9436
+      },
+      {
+        "index": 22,
+        "word": "kita",
+        "startMs": 9436,
+        "endMs": 9778
+      },
+      {
+        "index": 23,
+        "word": "taruh",
+        "startMs": 9778,
+        "endMs": 10148
+      },
+      {
+        "index": 24,
+        "word": "di",
+        "startMs": 10148,
+        "endMs": 10368
+      },
+      {
+        "index": 25,
+        "word": "config",
+        "startMs": 10368,
+        "endMs": 10766
+      },
+      {
+        "index": 26,
+        "word": "api,",
+        "startMs": 10766,
+        "endMs": 11231
+      },
+      {
+        "index": 27,
+        "word": "perintah",
+        "startMs": 11231,
+        "endMs": 11800
+      },
+      {
+        "index": 28,
+        "word": "fetch",
+        "startMs": 11800,
+        "endMs": 12055
+      },
+      {
+        "index": 29,
+        "word": "di",
+        "startMs": 12055,
+        "endMs": 12275
+      },
+      {
+        "index": 30,
+        "word": "authService,",
+        "startMs": 12275,
+        "endMs": 13308
+      },
+      {
+        "index": 31,
+        "word": "dan",
+        "startMs": 13308,
+        "endMs": 13529
+      },
+      {
+        "index": 32,
+        "word": "token",
+        "startMs": 13529,
+        "endMs": 13899
+      },
+      {
+        "index": 33,
+        "word": "login",
+        "startMs": 13899,
+        "endMs": 14269
+      },
+      {
+        "index": 34,
+        "word": "disimpan",
+        "startMs": 14269,
+        "endMs": 14838
+      },
+      {
+        "index": 35,
+        "word": "permanen",
+        "startMs": 14838,
+        "endMs": 15407
+      },
+      {
+        "index": 36,
+        "word": "memakai",
+        "startMs": 15407,
+        "endMs": 16064
+      },
+      {
+        "index": 37,
+        "word": "AsyncStorage.",
+        "startMs": 16064,
+        "endMs": 17160
+      }
+    ]
+  },
+  "6": {
+    "id": 6,
+    "hasAudio": true,
+    "audioFileName": "voice6.wav",
+    "durationSeconds": 16.451,
+    "narration": "Sekarang kita lihat alur aplikasinya saat berjalan. Saat mahasiswa mengisi nama, email, nomor HP, dan kata sandi lalu menekan Daftar Akun, aplikasi mengirim payload JSON ke Laravel, dan data langsung tersimpan ke tabel users di MySQL.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Sekarang",
+        "startMs": 160,
+        "endMs": 724
+      },
+      {
+        "index": 1,
+        "word": "kita",
+        "startMs": 724,
+        "endMs": 1064
+      },
+      {
+        "index": 2,
+        "word": "lihat",
+        "startMs": 1064,
+        "endMs": 1431
+      },
+      {
+        "index": 3,
+        "word": "alur",
+        "startMs": 1431,
+        "endMs": 1770
+      },
+      {
+        "index": 4,
+        "word": "aplikasinya",
+        "startMs": 1770,
+        "endMs": 2646
+      },
+      {
+        "index": 5,
+        "word": "saat",
+        "startMs": 2646,
+        "endMs": 2985
+      },
+      {
+        "index": 6,
+        "word": "berjalan.",
+        "startMs": 2985,
+        "endMs": 3847
+      },
+      {
+        "index": 7,
+        "word": "Saat",
+        "startMs": 3847,
+        "endMs": 4187
+      },
+      {
+        "index": 8,
+        "word": "mahasiswa",
+        "startMs": 4187,
+        "endMs": 4893
+      },
+      {
+        "index": 9,
+        "word": "mengisi",
+        "startMs": 4893,
+        "endMs": 5430
+      },
+      {
+        "index": 10,
+        "word": "nama,",
+        "startMs": 5430,
+        "endMs": 5918
+      },
+      {
+        "index": 11,
+        "word": "email,",
+        "startMs": 5918,
+        "endMs": 6548
+      },
+      {
+        "index": 12,
+        "word": "nomor",
+        "startMs": 6548,
+        "endMs": 6915
+      },
+      {
+        "index": 13,
+        "word": "HP,",
+        "startMs": 6915,
+        "endMs": 7282
+      },
+      {
+        "index": 14,
+        "word": "dan",
+        "startMs": 7282,
+        "endMs": 7500
+      },
+      {
+        "index": 15,
+        "word": "kata",
+        "startMs": 7500,
+        "endMs": 7839
+      },
+      {
+        "index": 16,
+        "word": "sandi",
+        "startMs": 7839,
+        "endMs": 8206
+      },
+      {
+        "index": 17,
+        "word": "lalu",
+        "startMs": 8206,
+        "endMs": 8545
+      },
+      {
+        "index": 18,
+        "word": "menekan",
+        "startMs": 8545,
+        "endMs": 9082
+      },
+      {
+        "index": 19,
+        "word": "Daftar",
+        "startMs": 9082,
+        "endMs": 9477
+      },
+      {
+        "index": 20,
+        "word": "Akun,",
+        "startMs": 9477,
+        "endMs": 9965
+      },
+      {
+        "index": 21,
+        "word": "aplikasi",
+        "startMs": 9965,
+        "endMs": 10643
+      },
+      {
+        "index": 22,
+        "word": "mengirim",
+        "startMs": 10643,
+        "endMs": 11208
+      },
+      {
+        "index": 23,
+        "word": "payload",
+        "startMs": 11208,
+        "endMs": 11745
+      },
+      {
+        "index": 24,
+        "word": "JSON",
+        "startMs": 11745,
+        "endMs": 11970
+      },
+      {
+        "index": 25,
+        "word": "ke",
+        "startMs": 11970,
+        "endMs": 12188
+      },
+      {
+        "index": 26,
+        "word": "Laravel,",
+        "startMs": 12188,
+        "endMs": 12873
+      },
+      {
+        "index": 27,
+        "word": "dan",
+        "startMs": 12873,
+        "endMs": 13092
+      },
+      {
+        "index": 28,
+        "word": "data",
+        "startMs": 13092,
+        "endMs": 13431
+      },
+      {
+        "index": 29,
+        "word": "langsung",
+        "startMs": 13431,
+        "endMs": 13881
+      },
+      {
+        "index": 30,
+        "word": "tersimpan",
+        "startMs": 13881,
+        "endMs": 14474
+      },
+      {
+        "index": 31,
+        "word": "ke",
+        "startMs": 14474,
+        "endMs": 14692
+      },
+      {
+        "index": 32,
+        "word": "tabel",
+        "startMs": 14692,
+        "endMs": 15059
+      },
+      {
+        "index": 33,
+        "word": "users",
+        "startMs": 15059,
+        "endMs": 15426
+      },
+      {
+        "index": 34,
+        "word": "di",
+        "startMs": 15426,
+        "endMs": 15644
+      },
+      {
+        "index": 35,
+        "word": "MySQL.",
+        "startMs": 15644,
+        "endMs": 16160
+      }
+    ]
+  },
+  "7": {
+    "id": 7,
+    "hasAudio": true,
+    "audioFileName": "voice7.wav",
+    "durationSeconds": 17.491,
+    "narration": "Berikutnya saat Login, Laravel Sanctum memverifikasi akun dan menerbitkan token baru yang langsung disimpan ke AsyncStorage. Hasilnya, nama dan email tampil di Beranda, dan jika aplikasi ditutup lalu dibuka kembali, pengguna otomatis masuk tanpa login ulang.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Berikutnya",
+        "startMs": 280,
+        "endMs": 994
+      },
+      {
+        "index": 1,
+        "word": "saat",
+        "startMs": 994,
+        "endMs": 1323
+      },
+      {
+        "index": 2,
+        "word": "Login,",
+        "startMs": 1323,
+        "endMs": 1825
+      },
+      {
+        "index": 3,
+        "word": "Laravel",
+        "startMs": 1825,
+        "endMs": 2346
+      },
+      {
+        "index": 4,
+        "word": "Sanctum",
+        "startMs": 2346,
+        "endMs": 2757
+      },
+      {
+        "index": 5,
+        "word": "memverifikasi",
+        "startMs": 2757,
+        "endMs": 3773
+      },
+      {
+        "index": 6,
+        "word": "akun",
+        "startMs": 3773,
+        "endMs": 4103
+      },
+      {
+        "index": 7,
+        "word": "dan",
+        "startMs": 4103,
+        "endMs": 4315
+      },
+      {
+        "index": 8,
+        "word": "menerbitkan",
+        "startMs": 4315,
+        "endMs": 5056
+      },
+      {
+        "index": 9,
+        "word": "token",
+        "startMs": 5056,
+        "endMs": 5413
+      },
+      {
+        "index": 10,
+        "word": "baru",
+        "startMs": 5413,
+        "endMs": 5742
+      },
+      {
+        "index": 11,
+        "word": "yang",
+        "startMs": 5742,
+        "endMs": 5961
+      },
+      {
+        "index": 12,
+        "word": "langsung",
+        "startMs": 5961,
+        "endMs": 6399
+      },
+      {
+        "index": 13,
+        "word": "disimpan",
+        "startMs": 6399,
+        "endMs": 6948
+      },
+      {
+        "index": 14,
+        "word": "ke",
+        "startMs": 6948,
+        "endMs": 7160
+      },
+      {
+        "index": 15,
+        "word": "AsyncStorage.",
+        "startMs": 7160,
+        "endMs": 8217
+      },
+      {
+        "index": 16,
+        "word": "Hasilnya,",
+        "startMs": 8217,
+        "endMs": 8910
+      },
+      {
+        "index": 17,
+        "word": "nama",
+        "startMs": 8910,
+        "endMs": 9240
+      },
+      {
+        "index": 18,
+        "word": "dan",
+        "startMs": 9240,
+        "endMs": 9452
+      },
+      {
+        "index": 19,
+        "word": "email",
+        "startMs": 9452,
+        "endMs": 9919
+      },
+      {
+        "index": 20,
+        "word": "tampil",
+        "startMs": 9919,
+        "endMs": 10303
+      },
+      {
+        "index": 21,
+        "word": "di",
+        "startMs": 10303,
+        "endMs": 10515
+      },
+      {
+        "index": 22,
+        "word": "Beranda,",
+        "startMs": 10515,
+        "endMs": 11182
+      },
+      {
+        "index": 23,
+        "word": "dan",
+        "startMs": 11182,
+        "endMs": 11394
+      },
+      {
+        "index": 24,
+        "word": "jika",
+        "startMs": 11394,
+        "endMs": 11724
+      },
+      {
+        "index": 25,
+        "word": "aplikasi",
+        "startMs": 11724,
+        "endMs": 12383
+      },
+      {
+        "index": 26,
+        "word": "ditutup",
+        "startMs": 12383,
+        "endMs": 12905
+      },
+      {
+        "index": 27,
+        "word": "lalu",
+        "startMs": 12905,
+        "endMs": 13235
+      },
+      {
+        "index": 28,
+        "word": "dibuka",
+        "startMs": 13235,
+        "endMs": 13729
+      },
+      {
+        "index": 29,
+        "word": "kembali,",
+        "startMs": 13729,
+        "endMs": 14395
+      },
+      {
+        "index": 30,
+        "word": "pengguna",
+        "startMs": 14395,
+        "endMs": 14944
+      },
+      {
+        "index": 31,
+        "word": "otomatis",
+        "startMs": 14944,
+        "endMs": 15604
+      },
+      {
+        "index": 32,
+        "word": "masuk",
+        "startMs": 15604,
+        "endMs": 15960
+      },
+      {
+        "index": 33,
+        "word": "tanpa",
+        "startMs": 15960,
+        "endMs": 16317
+      },
+      {
+        "index": 34,
+        "word": "login",
+        "startMs": 16317,
+        "endMs": 16674
+      },
+      {
+        "index": 35,
+        "word": "ulang.",
+        "startMs": 16674,
+        "endMs": 17320
+      }
+    ]
+  },
+  "8": {
+    "id": 8,
+    "hasAudio": true,
+    "audioFileName": "voice8.wav",
+    "durationSeconds": 17.451,
+    "narration": "Terakhir, di tab Profil pengguna bisa melihat data lengkap lalu menekan Keluar dari Akun agar token otomatis terhapus di server dan di HP. Ingat selalu cek IP Wi-Fi dan atribut Fillable saat mencoba. Selamat mempraktikkan Modul 11!",
+    "words": [
+      {
+        "index": 0,
+        "word": "Terakhir,",
+        "startMs": 280,
+        "endMs": 1052
+      },
+      {
+        "index": 1,
+        "word": "di",
+        "startMs": 1052,
+        "endMs": 1289
+      },
+      {
+        "index": 2,
+        "word": "tab",
+        "startMs": 1289,
+        "endMs": 1525
+      },
+      {
+        "index": 3,
+        "word": "Profil",
+        "startMs": 1525,
+        "endMs": 1953
+      },
+      {
+        "index": 4,
+        "word": "pengguna",
+        "startMs": 1953,
+        "endMs": 2564
+      },
+      {
+        "index": 5,
+        "word": "bisa",
+        "startMs": 2564,
+        "endMs": 2931
+      },
+      {
+        "index": 6,
+        "word": "melihat",
+        "startMs": 2931,
+        "endMs": 3513
+      },
+      {
+        "index": 7,
+        "word": "data",
+        "startMs": 3513,
+        "endMs": 3880
+      },
+      {
+        "index": 8,
+        "word": "lengkap",
+        "startMs": 3880,
+        "endMs": 4338
+      },
+      {
+        "index": 9,
+        "word": "lalu",
+        "startMs": 4338,
+        "endMs": 4705
+      },
+      {
+        "index": 10,
+        "word": "menekan",
+        "startMs": 4705,
+        "endMs": 5286
+      },
+      {
+        "index": 11,
+        "word": "Keluar",
+        "startMs": 5286,
+        "endMs": 5838
+      },
+      {
+        "index": 12,
+        "word": "dari",
+        "startMs": 5838,
+        "endMs": 6205
+      },
+      {
+        "index": 13,
+        "word": "Akun",
+        "startMs": 6205,
+        "endMs": 6572
+      },
+      {
+        "index": 14,
+        "word": "agar",
+        "startMs": 6572,
+        "endMs": 6940
+      },
+      {
+        "index": 15,
+        "word": "token",
+        "startMs": 6940,
+        "endMs": 7337
+      },
+      {
+        "index": 16,
+        "word": "otomatis",
+        "startMs": 7337,
+        "endMs": 8072
+      },
+      {
+        "index": 17,
+        "word": "terhapus",
+        "startMs": 8072,
+        "endMs": 8683
+      },
+      {
+        "index": 18,
+        "word": "di",
+        "startMs": 8683,
+        "endMs": 8920
+      },
+      {
+        "index": 19,
+        "word": "server",
+        "startMs": 8920,
+        "endMs": 9347
+      },
+      {
+        "index": 20,
+        "word": "dan",
+        "startMs": 9347,
+        "endMs": 9584
+      },
+      {
+        "index": 21,
+        "word": "di",
+        "startMs": 9584,
+        "endMs": 9820
+      },
+      {
+        "index": 22,
+        "word": "HP.",
+        "startMs": 9820,
+        "endMs": 10379
+      },
+      {
+        "index": 23,
+        "word": "Ingat",
+        "startMs": 10379,
+        "endMs": 10776
+      },
+      {
+        "index": 24,
+        "word": "selalu",
+        "startMs": 10776,
+        "endMs": 11327
+      },
+      {
+        "index": 25,
+        "word": "cek",
+        "startMs": 11327,
+        "endMs": 11564
+      },
+      {
+        "index": 26,
+        "word": "IP",
+        "startMs": 11564,
+        "endMs": 11800
+      },
+      {
+        "index": 27,
+        "word": "Wi-Fi",
+        "startMs": 11800,
+        "endMs": 12198
+      },
+      {
+        "index": 28,
+        "word": "dan",
+        "startMs": 12198,
+        "endMs": 12434
+      },
+      {
+        "index": 29,
+        "word": "atribut",
+        "startMs": 12434,
+        "endMs": 13015
+      },
+      {
+        "index": 30,
+        "word": "Fillable",
+        "startMs": 13015,
+        "endMs": 13626
+      },
+      {
+        "index": 31,
+        "word": "saat",
+        "startMs": 13626,
+        "endMs": 13994
+      },
+      {
+        "index": 32,
+        "word": "mencoba.",
+        "startMs": 13994,
+        "endMs": 14897
+      },
+      {
+        "index": 33,
+        "word": "Selamat",
+        "startMs": 14897,
+        "endMs": 15479
+      },
+      {
+        "index": 34,
+        "word": "mempraktikkan",
+        "startMs": 15479,
+        "endMs": 16364
+      },
+      {
+        "index": 35,
+        "word": "Modul",
+        "startMs": 16364,
+        "endMs": 16761
+      },
+      {
+        "index": 36,
+        "word": "11!",
+        "startMs": 16761,
+        "endMs": 17320
+      }
+    ]
+  }
+}

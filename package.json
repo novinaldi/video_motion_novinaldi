@@ -1,0 +1,52 @@
+{
+  "name": "cyber-security-storytelling-video",
+  "version": "1.0.0",
+  "description": "Video Animasi Edukasi & Storytelling Keamanan Jaringan - Novinaldi",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render SeniorDevStory out/senior-dev-story.mp4",
+    "render:senior-dev": "remotion render SeniorDevStory out/senior-dev-story.mp4",
+    "render:modul11": "remotion render Modul11LaravelAuth out/modul11-laravel-sanctum-auth.mp4",
+    "render:modul12": "remotion render Modul12ProfilWebP out/modul12-profil-webp.mp4",
+    "render:modul13": "remotion render Modul13CrudProduk3D out/modul13-crud-produk-algrafika-3d.mp4",
+    "render:neofeeder": "remotion render NeoFeederPatchStory out/neofeeder-v4-story.mp4",
+    "render:starla": "remotion render StarlaLaravelStory out/starla-laravel-3d-papercut.mp4",
+    "render:siakad-9x16": "remotion render SiakadSecurityStory9x16 out/siakad-security-9x16.mp4",
+    "render:siakad-16x9": "remotion render SiakadSecurityStory16x9 out/siakad-security-16x9.mp4",
+    "typecheck": "tsc --noEmit",
+    "check:golang-audio": "node scripts/check_golang_audio.cjs",
+    "prepare:golang-audio": "python scripts/prepare_golang_modul01_audio.py",
+    "dev:golang-modul01": "remotion studio src/golangModul01/index.tsx",
+    "render:golang-modul01": "npm run check:golang-audio && remotion render src/golangModul01/index.tsx GolangModul01Tutorial out/golang-modul01.mp4",
+    "still:golang-modul01": "remotion still src/golangModul01/index.tsx GolangModul01Tutorial out/golang-modul01-preview.png --frame=90"
+  },
+  "keywords": [
+    "remotion",
+    "cybersecurity",
+    "network-security",
+    "storytelling",
+    "novinaldi"
+  ],
+  "author": "Novinaldi",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "4.0.541",
+    "@remotion/google-fonts": "4.0.541",
+    "@remotion/media-utils": "4.0.541",
+    "@remotion/tailwind-v4": "4.0.541",
+    "@remotion/transitions": "4.0.541",
+    "@types/three": "^0.187.0",
+    "lucide-react": "^1.69.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.541",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.4",
+    "typescript": "^7.0.2"
+  }
+}

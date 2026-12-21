@@ -1,0 +1,9 @@
+Sekarang kita siapkan editor kode. Rekomendasi utama pada modul ini adalah Zed IDE karena sangat cepat dan sudah memiliki integrasi Language Server Protocol untuk Go secara bawaan.
+
+Agar fitur autocomplete, auto-import, format saat simpan, dan debugging berjalan maksimal di Windows, buka PowerShell lalu pasang dua tool wajib setelah Go terinstal: jalankan go install golang.org/x/tools/gopls@latest dan go install github.com/go-delve/delve/cmd/dlv@latest. Setelah selesai, tutup lalu buka ulang PowerShell dan verifikasi dengan perintah gopls version.
+
+Berikutnya di dalam Zed, tekan Ctrl + Shift + X untuk memasang tiga ekstensi pendukung yang sangat membantu: golangci-lint untuk pemeriksaan kualitas kode secara langsung, serta ekstensi Env dan SQL yang kelak sangat berguna saat kita mengerjakan proyek Goravel.
+
+Lalu tekan Ctrl + koma untuk membuka file settings.json di Zed. Aktifkan format_on_save bernilai "on", nyalakan inlay_hints, dan aktifkan hints pada lsp gopls untuk assignVariableTypes, parameterNames, serta rangeVariableTypes agar petunjuk tipe data tampil otomatis di editor. Setelah itu buka folder proyek lewat File Open Folder, dan ingat shortcut Ctrl + backtick untuk membuka terminal bawaan Zed kapan saja.
+
+Jika teman-teman lebih nyaman memakai Visual Studio Code sebagai alternatif, caranya juga mudah. Buka folder proyek, tekan Ctrl + Shift + X untuk menginstal ekstensi resmi Go dari Go Team at Google dengan ID golang.go, lalu tekan Ctrl + Shift + P, jalankan Go: Install/Update Tools, dan centang gopls, dlv, serta staticcheck.

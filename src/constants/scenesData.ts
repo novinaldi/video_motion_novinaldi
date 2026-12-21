@@ -1,0 +1,130 @@
+import { SceneData } from "../types";
+
+export const SCENES_DATA: SceneData[] = [
+  {
+    id: 1,
+    badge: "SCENE 01 • FENOMENA SERANGAN SIBER",
+    topicTag: "CYBER THREAT ALERT",
+    title: "Kenapa Serangan Siber Terus Terjadi?",
+    subtitle: "Fenomena Gangguan Perbankan & Situs Pemerintahan",
+    narration:
+      "Halo ... saya Novinaldi, kita coba bahas sedikit tentang fenomena yang belakangan ini bikin heboh. Kita sering dengar kabar layanan perbankan tiba-tiba terganggu, atau situs pemerintahan yang diretas dan disusupi. Sebenarnya, kenapa sih hal ini bisa terus terjadi?",
+    highlights: [
+      "Novinaldi",
+      "layanan perbankan tiba-tiba terganggu",
+      "situs pemerintahan yang diretas",
+      "kenapa sih hal ini bisa terus terjadi?",
+    ],
+    audioFileName: "voice_1.wav",
+    fallbackDurationSeconds: 16,
+    accentColor: "crimson",
+  },
+  {
+    id: 2,
+    badge: "SCENE 02 • MISKONSEPSI PEMROGRAMAN",
+    topicTag: "BEYOND JUST CODING",
+    title: "Coding Saja Tidak Cukup!",
+    subtitle: "Pondasi Jaringan yang Sering Dilupakan",
+    narration:
+      "Banyak orang awam—bahkan sebagian programmer pemula—mengira kalau membuat aplikasi itu yang penting tampilannya bagus, tombolnya berfungsi, dan kodenya jalan. Padahal, ada satu pondasi penting yang sering dilupakan, yaitu Jaringan dan Keamanan Jaringan.",
+    highlights: [
+      "tampilannya bagus",
+      "kodenya jalan",
+      "pondasi penting",
+      "Jaringan dan Keamanan Jaringan",
+    ],
+    audioFileName: "voice_2.wav",
+    fallbackDurationSeconds: 15,
+    accentColor: "amber",
+  },
+  {
+    id: 3,
+    badge: "SCENE 03 • VISUALISASI ANALOGI",
+    topicTag: "DIGITAL HIGHWAY ANALOGY",
+    title: "Analogi Rumah & Jalan Raya",
+    subtitle: "Bagaimana Data Berharga Dikirim Lewat Internet",
+    narration:
+      "Supaya mudah dibayangkan, anggap saja aplikasi itu adalah sebuah rumah, sedangkan jaringan internet adalah jalan raya di depannya. Setiap kali kita login atau transfer uang, kita sebenarnya sedang mengirim paket berharga melewati jalan raya tersebut.",
+    highlights: [
+      "sebuah rumah",
+      "jalan raya di depannya",
+      "login atau transfer uang",
+      "paket berharga",
+    ],
+    audioFileName: "voice_3.wav",
+    fallbackDurationSeconds: 17,
+    accentColor: "cyan",
+  },
+  {
+    id: 4,
+    badge: "SCENE 04 • CELAH KEAMANAN FATAL",
+    topicTag: "UNSECURED DATA INTERCEPTION",
+    title: "Celah Fatal Tanpa Ilmu Jaringan",
+    subtitle: "Bahaya Pintu Terbuka & Paket Data Transparan",
+    narration:
+      "Nah, kalau pembuat aplikasinya hanya jago membangun rumah tapi buta soal aturan jalan raya, akibatnya bisa fatal. Ia bisa tanpa sadar membiarkan pintu belakang rumah terbuka lebar, atau mengirim paket berharga tadi memakai plastik bening tanpa gembok. Penjahat siber tinggal ambil saja di tengah jalan!",
+    highlights: [
+      "buta soal aturan jalan raya",
+      "pintu belakang rumah terbuka lebar",
+      "plastik bening tanpa gembok",
+      "Penjahat siber tinggal ambil saja",
+    ],
+    audioFileName: "voice_4.wav",
+    fallbackDurationSeconds: 18,
+    accentColor: "crimson",
+  },
+  {
+    id: 5,
+    badge: "SCENE 05 • MENGAPA SISTEM BESAR TUMBANG",
+    topicTag: "CRITICAL INFRASTRUCTURE BREACH",
+    title: "Titik Lemah Sistem Perbankan & Pemerintah",
+    subtitle: "Jalur Komunikasi Bocor & Port Server Terbuka",
+    narration:
+      "Inilah celah yang sering memukul situs besar seperti perbankan dan instansi pemerintah. Sering kali bukan sekadar kode aplikasinya yang rusak, tapi jalur komunikasinya yang bocor, pintu server yang lupa ditutup, atau lalu lintas jaringan yang tidak dibentengi dengan benar.",
+    highlights: [
+      "perbankan dan instansi pemerintah",
+      "jalur komunikasinya yang bocor",
+      "pintu server yang lupa ditutup",
+      "tidak dibentengi dengan benar",
+    ],
+    audioFileName: "voice_5.wav",
+    fallbackDurationSeconds: 16,
+    accentColor: "crimson",
+  },
+  {
+    id: 6,
+    badge: "SCENE 06 • SOLUSI KEAMANAN SIBER",
+    topicTag: "ENCRYPTION & FIREWALL DEFENSE",
+    title: "Perisai Jaringan & Enkripsi Data",
+    subtitle: "Membangun Terowongan Aman & Pos Satpam Digital",
+    narration:
+      "Karena itu, seorang programmer wajib punya dasar jaringan yang kuat. Kita harus tahu lewat jalur mana data berjalan, bagaimana menggembok data itu dengan enkripsi, dan bagaimana memasang pos satpam digital agar tamu tak diundang langsung tertahan di gerbang depan.",
+    highlights: [
+      "dasar jaringan yang kuat",
+      "menggembok data itu dengan enkripsi",
+      "pos satpam digital",
+      "tertahan di gerbang depan",
+    ],
+    audioFileName: "voice_6.wav",
+    fallbackDurationSeconds: 16,
+    accentColor: "gold",
+  },
+  {
+    id: 7,
+    badge: "SCENE 07 • KESIMPULAN & PENUTUP",
+    topicTag: "SECURE BY DESIGN",
+    title: "Bangun Aplikasi yang Aman!",
+    subtitle: "Aplikasi Hebat = Berfungsi + Aman Melindungi Pengguna",
+    narration:
+      "Di era digital saat ini, aplikasi yang sekadar 'bisa jalan' itu belum cukup. Aplikasi yang hebat adalah aplikasi yang aman dan melindungi penggunanya. Semoga bermanfaat, dan sampai jumpa di pembahasan berikutnya!",
+    highlights: [
+      "sekadar 'bisa jalan' itu belum cukup",
+      "aplikasi yang aman",
+      "melindungi penggunanya",
+      "sampai jumpa di pembahasan berikutnya!",
+    ],
+    audioFileName: "voice_7.wav",
+    fallbackDurationSeconds: 12,
+    accentColor: "emerald",
+  },
+];

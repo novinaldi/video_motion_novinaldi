@@ -1,0 +1,1586 @@
+{
+  "1": {
+    "id": 1,
+    "hasAudio": true,
+    "audioFileName": "audio/neofeeder/voice_1.wav",
+    "durationSeconds": 18.451,
+    "narration": "Halo, saya Novinaldi! Baru saja saya mengalami langsung serunya update patch terbaru Neo Feeder versi 4.0.0 di server Linux Docker. Ternyata, ada beberapa jebakan penting yang wajib teman-teman operator kampus tahu sebelum mulai eksekusi!",
+    "words": [
+      {
+        "index": 0,
+        "word": "Halo,",
+        "startMs": 240,
+        "endMs": 768
+      },
+      {
+        "index": 1,
+        "word": "saya",
+        "startMs": 768,
+        "endMs": 1143
+      },
+      {
+        "index": 2,
+        "word": "Novinaldi!",
+        "startMs": 1143,
+        "endMs": 2229
+      },
+      {
+        "index": 3,
+        "word": "Baru",
+        "startMs": 2229,
+        "endMs": 2604
+      },
+      {
+        "index": 4,
+        "word": "saja",
+        "startMs": 2604,
+        "endMs": 2979
+      },
+      {
+        "index": 5,
+        "word": "saya",
+        "startMs": 2979,
+        "endMs": 3353
+      },
+      {
+        "index": 6,
+        "word": "mengalami",
+        "startMs": 3353,
+        "endMs": 4133
+      },
+      {
+        "index": 7,
+        "word": "langsung",
+        "startMs": 4133,
+        "endMs": 4631
+      },
+      {
+        "index": 8,
+        "word": "serunya",
+        "startMs": 4631,
+        "endMs": 5224
+      },
+      {
+        "index": 9,
+        "word": "update",
+        "startMs": 5224,
+        "endMs": 5786
+      },
+      {
+        "index": 10,
+        "word": "patch",
+        "startMs": 5786,
+        "endMs": 6065
+      },
+      {
+        "index": 11,
+        "word": "terbaru",
+        "startMs": 6065,
+        "endMs": 6658
+      },
+      {
+        "index": 12,
+        "word": "Neo",
+        "startMs": 6658,
+        "endMs": 7002
+      },
+      {
+        "index": 13,
+        "word": "Feeder",
+        "startMs": 7002,
+        "endMs": 7564
+      },
+      {
+        "index": 14,
+        "word": "versi",
+        "startMs": 7564,
+        "endMs": 7969
+      },
+      {
+        "index": 15,
+        "word": "4.0.0",
+        "startMs": 7969,
+        "endMs": 8210
+      },
+      {
+        "index": 16,
+        "word": "di",
+        "startMs": 8210,
+        "endMs": 8451
+      },
+      {
+        "index": 17,
+        "word": "server",
+        "startMs": 8451,
+        "endMs": 8887
+      },
+      {
+        "index": 18,
+        "word": "Linux",
+        "startMs": 8887,
+        "endMs": 9292
+      },
+      {
+        "index": 19,
+        "word": "Docker.",
+        "startMs": 9292,
+        "endMs": 10035
+      },
+      {
+        "index": 20,
+        "word": "Ternyata,",
+        "startMs": 10035,
+        "endMs": 10812
+      },
+      {
+        "index": 21,
+        "word": "ada",
+        "startMs": 10812,
+        "endMs": 11156
+      },
+      {
+        "index": 22,
+        "word": "beberapa",
+        "startMs": 11156,
+        "endMs": 11905
+      },
+      {
+        "index": 23,
+        "word": "jebakan",
+        "startMs": 11905,
+        "endMs": 12498
+      },
+      {
+        "index": 24,
+        "word": "penting",
+        "startMs": 12498,
+        "endMs": 12964
+      },
+      {
+        "index": 25,
+        "word": "yang",
+        "startMs": 12964,
+        "endMs": 13213
+      },
+      {
+        "index": 26,
+        "word": "wajib",
+        "startMs": 13213,
+        "endMs": 13619
+      },
+      {
+        "index": 27,
+        "word": "teman-teman",
+        "startMs": 13619,
+        "endMs": 14460
+      },
+      {
+        "index": 28,
+        "word": "operator",
+        "startMs": 14460,
+        "endMs": 15209
+      },
+      {
+        "index": 29,
+        "word": "kampus",
+        "startMs": 15209,
+        "endMs": 15645
+      },
+      {
+        "index": 30,
+        "word": "tahu",
+        "startMs": 15645,
+        "endMs": 16020
+      },
+      {
+        "index": 31,
+        "word": "sebelum",
+        "startMs": 16020,
+        "endMs": 16613
+      },
+      {
+        "index": 32,
+        "word": "mulai",
+        "startMs": 16613,
+        "endMs": 17144
+      },
+      {
+        "index": 33,
+        "word": "eksekusi!",
+        "startMs": 17144,
+        "endMs": 18200
+      }
+    ]
+  },
+  "2": {
+    "id": 2,
+    "hasAudio": true,
+    "audioFileName": "audio/neofeeder/voice_2.wav",
+    "durationSeconds": 23.251,
+    "narration": "Jebakan pertama: hati-hati saat unduh file patch! Jangan langsung ekstrak, karena paket standar sering kali hanya berisi server Windows, bukan binary Linux Docker. Lalu karena versi 4.0.0 merombak struktur database, wajib lakukan backup tiga lapis dulu: file aplikasi, Docker image, dan cold backup PostgreSQL, supaya kapan pun butuh rollback tinggal hitungan detik!",
+    "words": [
+      {
+        "index": 0,
+        "word": "Jebakan",
+        "startMs": 200,
+        "endMs": 717
+      },
+      {
+        "index": 1,
+        "word": "pertama:",
+        "startMs": 717,
+        "endMs": 1367
+      },
+      {
+        "index": 2,
+        "word": "hati-hati",
+        "startMs": 1367,
+        "endMs": 2047
+      },
+      {
+        "index": 3,
+        "word": "saat",
+        "startMs": 2047,
+        "endMs": 2374
+      },
+      {
+        "index": 4,
+        "word": "unduh",
+        "startMs": 2374,
+        "endMs": 2727
+      },
+      {
+        "index": 5,
+        "word": "file",
+        "startMs": 2727,
+        "endMs": 3054
+      },
+      {
+        "index": 6,
+        "word": "patch!",
+        "startMs": 3054,
+        "endMs": 3565
+      },
+      {
+        "index": 7,
+        "word": "Jangan",
+        "startMs": 3565,
+        "endMs": 3945
+      },
+      {
+        "index": 8,
+        "word": "langsung",
+        "startMs": 3945,
+        "endMs": 4379
+      },
+      {
+        "index": 9,
+        "word": "ekstrak,",
+        "startMs": 4379,
+        "endMs": 4919
+      },
+      {
+        "index": 10,
+        "word": "karena",
+        "startMs": 4919,
+        "endMs": 5409
+      },
+      {
+        "index": 11,
+        "word": "paket",
+        "startMs": 5409,
+        "endMs": 5763
+      },
+      {
+        "index": 12,
+        "word": "standar",
+        "startMs": 5763,
+        "endMs": 6169
+      },
+      {
+        "index": 13,
+        "word": "sering",
+        "startMs": 6169,
+        "endMs": 6550
+      },
+      {
+        "index": 14,
+        "word": "kali",
+        "startMs": 6550,
+        "endMs": 6876
+      },
+      {
+        "index": 15,
+        "word": "hanya",
+        "startMs": 6876,
+        "endMs": 7230
+      },
+      {
+        "index": 16,
+        "word": "berisi",
+        "startMs": 7230,
+        "endMs": 7720
+      },
+      {
+        "index": 17,
+        "word": "server",
+        "startMs": 7720,
+        "endMs": 8100
+      },
+      {
+        "index": 18,
+        "word": "Windows,",
+        "startMs": 8100,
+        "endMs": 8640
+      },
+      {
+        "index": 19,
+        "word": "bukan",
+        "startMs": 8640,
+        "endMs": 8994
+      },
+      {
+        "index": 20,
+        "word": "binary",
+        "startMs": 8994,
+        "endMs": 9374
+      },
+      {
+        "index": 21,
+        "word": "Linux",
+        "startMs": 9374,
+        "endMs": 9727
+      },
+      {
+        "index": 22,
+        "word": "Docker.",
+        "startMs": 9727,
+        "endMs": 10375
+      },
+      {
+        "index": 23,
+        "word": "Lalu",
+        "startMs": 10375,
+        "endMs": 10701
+      },
+      {
+        "index": 24,
+        "word": "karena",
+        "startMs": 10701,
+        "endMs": 11191
+      },
+      {
+        "index": 25,
+        "word": "versi",
+        "startMs": 11191,
+        "endMs": 11545
+      },
+      {
+        "index": 26,
+        "word": "4.0.0",
+        "startMs": 11545,
+        "endMs": 11755
+      },
+      {
+        "index": 27,
+        "word": "merombak",
+        "startMs": 11755,
+        "endMs": 12298
+      },
+      {
+        "index": 28,
+        "word": "struktur",
+        "startMs": 12298,
+        "endMs": 12732
+      },
+      {
+        "index": 29,
+        "word": "database,",
+        "startMs": 12732,
+        "endMs": 13519
+      },
+      {
+        "index": 30,
+        "word": "wajib",
+        "startMs": 13519,
+        "endMs": 13872
+      },
+      {
+        "index": 31,
+        "word": "lakukan",
+        "startMs": 13872,
+        "endMs": 14389
+      },
+      {
+        "index": 32,
+        "word": "backup",
+        "startMs": 14389,
+        "endMs": 14769
+      },
+      {
+        "index": 33,
+        "word": "tiga",
+        "startMs": 14769,
+        "endMs": 15096
+      },
+      {
+        "index": 34,
+        "word": "lapis",
+        "startMs": 15096,
+        "endMs": 15449
+      },
+      {
+        "index": 35,
+        "word": "dulu:",
+        "startMs": 15449,
+        "endMs": 15910
+      },
+      {
+        "index": 36,
+        "word": "file",
+        "startMs": 15910,
+        "endMs": 16236
+      },
+      {
+        "index": 37,
+        "word": "aplikasi,",
+        "startMs": 16236,
+        "endMs": 17023
+      },
+      {
+        "index": 38,
+        "word": "Docker",
+        "startMs": 17023,
+        "endMs": 17403
+      },
+      {
+        "index": 39,
+        "word": "image,",
+        "startMs": 17403,
+        "endMs": 18000
+      },
+      {
+        "index": 40,
+        "word": "dan",
+        "startMs": 18000,
+        "endMs": 18211
+      },
+      {
+        "index": 41,
+        "word": "cold",
+        "startMs": 18211,
+        "endMs": 18427
+      },
+      {
+        "index": 42,
+        "word": "backup",
+        "startMs": 18427,
+        "endMs": 18808
+      },
+      {
+        "index": 43,
+        "word": "PostgreSQL,",
+        "startMs": 18808,
+        "endMs": 19428
+      },
+      {
+        "index": 44,
+        "word": "supaya",
+        "startMs": 19428,
+        "endMs": 19918
+      },
+      {
+        "index": 45,
+        "word": "kapan",
+        "startMs": 19918,
+        "endMs": 20272
+      },
+      {
+        "index": 46,
+        "word": "pun",
+        "startMs": 20272,
+        "endMs": 20482
+      },
+      {
+        "index": 47,
+        "word": "butuh",
+        "startMs": 20482,
+        "endMs": 20835
+      },
+      {
+        "index": 48,
+        "word": "rollback",
+        "startMs": 20835,
+        "endMs": 21269
+      },
+      {
+        "index": 49,
+        "word": "tinggal",
+        "startMs": 21269,
+        "endMs": 21676
+      },
+      {
+        "index": 50,
+        "word": "hitungan",
+        "startMs": 21676,
+        "endMs": 22219
+      },
+      {
+        "index": 51,
+        "word": "detik!",
+        "startMs": 22219,
+        "endMs": 22840
+      }
+    ]
+  },
+  "3": {
+    "id": 3,
+    "hasAudio": true,
+    "audioFileName": "audio/neofeeder/voice_3.wav",
+    "durationSeconds": 21.051,
+    "narration": "Begitu paket Docker yang tepat terpasang, cek juga konfigurasi container seperti working directory, host PostgreSQL, dan tipe instalasi Docker. Saat muncul status DATA_UPDATE_IN_PROGRESS, jangan panik—versi 4.0.0 memang menunggu pemicu resmi migrasi skema database sampai tuntas bersih.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Begitu",
+        "startMs": 280,
+        "endMs": 847
+      },
+      {
+        "index": 1,
+        "word": "paket",
+        "startMs": 847,
+        "endMs": 1256
+      },
+      {
+        "index": 2,
+        "word": "Docker",
+        "startMs": 1256,
+        "endMs": 1696
+      },
+      {
+        "index": 3,
+        "word": "yang",
+        "startMs": 1696,
+        "endMs": 1947
+      },
+      {
+        "index": 4,
+        "word": "tepat",
+        "startMs": 1947,
+        "endMs": 2356
+      },
+      {
+        "index": 5,
+        "word": "terpasang,",
+        "startMs": 2356,
+        "endMs": 3170
+      },
+      {
+        "index": 6,
+        "word": "cek",
+        "startMs": 3170,
+        "endMs": 3413
+      },
+      {
+        "index": 7,
+        "word": "juga",
+        "startMs": 3413,
+        "endMs": 3791
+      },
+      {
+        "index": 8,
+        "word": "konfigurasi",
+        "startMs": 3791,
+        "endMs": 4767
+      },
+      {
+        "index": 9,
+        "word": "container",
+        "startMs": 4767,
+        "endMs": 5554
+      },
+      {
+        "index": 10,
+        "word": "seperti",
+        "startMs": 5554,
+        "endMs": 6152
+      },
+      {
+        "index": 11,
+        "word": "working",
+        "startMs": 6152,
+        "endMs": 6623
+      },
+      {
+        "index": 12,
+        "word": "directory,",
+        "startMs": 6623,
+        "endMs": 7437
+      },
+      {
+        "index": 13,
+        "word": "host",
+        "startMs": 7437,
+        "endMs": 7688
+      },
+      {
+        "index": 14,
+        "word": "PostgreSQL,",
+        "startMs": 7688,
+        "endMs": 8406
+      },
+      {
+        "index": 15,
+        "word": "dan",
+        "startMs": 8406,
+        "endMs": 8650
+      },
+      {
+        "index": 16,
+        "word": "tipe",
+        "startMs": 8650,
+        "endMs": 9028
+      },
+      {
+        "index": 17,
+        "word": "instalasi",
+        "startMs": 9028,
+        "endMs": 9814
+      },
+      {
+        "index": 18,
+        "word": "Docker.",
+        "startMs": 9814,
+        "endMs": 10564
+      },
+      {
+        "index": 19,
+        "word": "Saat",
+        "startMs": 10564,
+        "endMs": 10942
+      },
+      {
+        "index": 20,
+        "word": "muncul",
+        "startMs": 10942,
+        "endMs": 11382
+      },
+      {
+        "index": 21,
+        "word": "status",
+        "startMs": 11382,
+        "endMs": 11821
+      },
+      {
+        "index": 22,
+        "word": "DATA_UPDATE_IN_PROGRESS,",
+        "startMs": 11821,
+        "endMs": 13705
+      },
+      {
+        "index": 23,
+        "word": "jangan",
+        "startMs": 13705,
+        "endMs": 14145
+      },
+      {
+        "index": 24,
+        "word": "panik—versi",
+        "startMs": 14145,
+        "endMs": 14993
+      },
+      {
+        "index": 25,
+        "word": "4.0.0",
+        "startMs": 14993,
+        "endMs": 15236
+      },
+      {
+        "index": 26,
+        "word": "memang",
+        "startMs": 15236,
+        "endMs": 15676
+      },
+      {
+        "index": 27,
+        "word": "menunggu",
+        "startMs": 15676,
+        "endMs": 16305
+      },
+      {
+        "index": 28,
+        "word": "pemicu",
+        "startMs": 16305,
+        "endMs": 16872
+      },
+      {
+        "index": 29,
+        "word": "resmi",
+        "startMs": 16872,
+        "endMs": 17281
+      },
+      {
+        "index": 30,
+        "word": "migrasi",
+        "startMs": 17281,
+        "endMs": 17879
+      },
+      {
+        "index": 31,
+        "word": "skema",
+        "startMs": 17879,
+        "endMs": 18288
+      },
+      {
+        "index": 32,
+        "word": "database",
+        "startMs": 18288,
+        "endMs": 19044
+      },
+      {
+        "index": 33,
+        "word": "sampai",
+        "startMs": 19044,
+        "endMs": 19611
+      },
+      {
+        "index": 34,
+        "word": "tuntas",
+        "startMs": 19611,
+        "endMs": 20051
+      },
+      {
+        "index": 35,
+        "word": "bersih.",
+        "startMs": 20051,
+        "endMs": 20800
+      }
+    ]
+  },
+  "4": {
+    "id": 4,
+    "hasAudio": true,
+    "audioFileName": "audio/neofeeder/voice_4.wav",
+    "durationSeconds": 19.451,
+    "narration": "Nah, ini plot twist-nya! Halaman login sudah tampil segar versi terbaru, tapi kok dropdown Tahun Ajaran kosong, dan di Dashboard status server pusat malah tidak terhubung? Setelah dibedah jaringan DNS-nya, ketemu biang keroknya: build patch Docker rilis awal ternyata masih mengarah ke server DEV, sehingga terus timeout!",
+    "words": [
+      {
+        "index": 0,
+        "word": "Nah,",
+        "startMs": 280,
+        "endMs": 607
+      },
+      {
+        "index": 1,
+        "word": "ini",
+        "startMs": 607,
+        "endMs": 893
+      },
+      {
+        "index": 2,
+        "word": "plot",
+        "startMs": 893,
+        "endMs": 1099
+      },
+      {
+        "index": 3,
+        "word": "twist-nya!",
+        "startMs": 1099,
+        "endMs": 1792
+      },
+      {
+        "index": 4,
+        "word": "Halaman",
+        "startMs": 1792,
+        "endMs": 2284
+      },
+      {
+        "index": 5,
+        "word": "login",
+        "startMs": 2284,
+        "endMs": 2620
+      },
+      {
+        "index": 6,
+        "word": "sudah",
+        "startMs": 2620,
+        "endMs": 2957
+      },
+      {
+        "index": 7,
+        "word": "tampil",
+        "startMs": 2957,
+        "endMs": 3318
+      },
+      {
+        "index": 8,
+        "word": "segar",
+        "startMs": 3318,
+        "endMs": 3655
+      },
+      {
+        "index": 9,
+        "word": "versi",
+        "startMs": 3655,
+        "endMs": 3991
+      },
+      {
+        "index": 10,
+        "word": "terbaru,",
+        "startMs": 3991,
+        "endMs": 4610
+      },
+      {
+        "index": 11,
+        "word": "tapi",
+        "startMs": 4610,
+        "endMs": 4921
+      },
+      {
+        "index": 12,
+        "word": "kok",
+        "startMs": 4921,
+        "endMs": 5121
+      },
+      {
+        "index": 13,
+        "word": "dropdown",
+        "startMs": 5121,
+        "endMs": 5534
+      },
+      {
+        "index": 14,
+        "word": "Tahun",
+        "startMs": 5534,
+        "endMs": 5871
+      },
+      {
+        "index": 15,
+        "word": "Ajaran",
+        "startMs": 5871,
+        "endMs": 6337
+      },
+      {
+        "index": 16,
+        "word": "kosong,",
+        "startMs": 6337,
+        "endMs": 6826
+      },
+      {
+        "index": 17,
+        "word": "dan",
+        "startMs": 6826,
+        "endMs": 7026
+      },
+      {
+        "index": 18,
+        "word": "di",
+        "startMs": 7026,
+        "endMs": 7226
+      },
+      {
+        "index": 19,
+        "word": "Dashboard",
+        "startMs": 7226,
+        "endMs": 7769
+      },
+      {
+        "index": 20,
+        "word": "status",
+        "startMs": 7769,
+        "endMs": 8131
+      },
+      {
+        "index": 21,
+        "word": "server",
+        "startMs": 8131,
+        "endMs": 8493
+      },
+      {
+        "index": 22,
+        "word": "pusat",
+        "startMs": 8493,
+        "endMs": 8829
+      },
+      {
+        "index": 23,
+        "word": "malah",
+        "startMs": 8829,
+        "endMs": 9165
+      },
+      {
+        "index": 24,
+        "word": "tidak",
+        "startMs": 9165,
+        "endMs": 9502
+      },
+      {
+        "index": 25,
+        "word": "terhubung?",
+        "startMs": 9502,
+        "endMs": 10299
+      },
+      {
+        "index": 26,
+        "word": "Setelah",
+        "startMs": 10299,
+        "endMs": 10791
+      },
+      {
+        "index": 27,
+        "word": "dibedah",
+        "startMs": 10791,
+        "endMs": 11283
+      },
+      {
+        "index": 28,
+        "word": "jaringan",
+        "startMs": 11283,
+        "endMs": 11800
+      },
+      {
+        "index": 29,
+        "word": "DNS-nya,",
+        "startMs": 11800,
+        "endMs": 12210
+      },
+      {
+        "index": 30,
+        "word": "ketemu",
+        "startMs": 12210,
+        "endMs": 12677
+      },
+      {
+        "index": 31,
+        "word": "biang",
+        "startMs": 12677,
+        "endMs": 13013
+      },
+      {
+        "index": 32,
+        "word": "keroknya:",
+        "startMs": 13013,
+        "endMs": 13658
+      },
+      {
+        "index": 33,
+        "word": "build",
+        "startMs": 13658,
+        "endMs": 13994
+      },
+      {
+        "index": 34,
+        "word": "patch",
+        "startMs": 13994,
+        "endMs": 14226
+      },
+      {
+        "index": 35,
+        "word": "Docker",
+        "startMs": 14226,
+        "endMs": 14588
+      },
+      {
+        "index": 36,
+        "word": "rilis",
+        "startMs": 14588,
+        "endMs": 14924
+      },
+      {
+        "index": 37,
+        "word": "awal",
+        "startMs": 14924,
+        "endMs": 15235
+      },
+      {
+        "index": 38,
+        "word": "ternyata",
+        "startMs": 15235,
+        "endMs": 15752
+      },
+      {
+        "index": 39,
+        "word": "masih",
+        "startMs": 15752,
+        "endMs": 16089
+      },
+      {
+        "index": 40,
+        "word": "mengarah",
+        "startMs": 16089,
+        "endMs": 16606
+      },
+      {
+        "index": 41,
+        "word": "ke",
+        "startMs": 16606,
+        "endMs": 16806
+      },
+      {
+        "index": 42,
+        "word": "server",
+        "startMs": 16806,
+        "endMs": 17168
+      },
+      {
+        "index": 43,
+        "word": "DEV,",
+        "startMs": 17168,
+        "endMs": 17495
+      },
+      {
+        "index": 44,
+        "word": "sehingga",
+        "startMs": 17495,
+        "endMs": 18013
+      },
+      {
+        "index": 45,
+        "word": "terus",
+        "startMs": 18013,
+        "endMs": 18349
+      },
+      {
+        "index": 46,
+        "word": "timeout!",
+        "startMs": 18349,
+        "endMs": 19200
+      }
+    ]
+  },
+  "5": {
+    "id": 5,
+    "hasAudio": true,
+    "audioFileName": "audio/neofeeder/voice_5.wav",
+    "durationSeconds": 22.491,
+    "narration": "Solusinya ternyata elegan! Cek ulang folder resmi PATCH DOCKER PDDikti dan ambil binary server-linux build terbaru yang sudah mode LIVE. Cukup ganti binary-nya dan restart container—seketika status berubah menjadi 200 online verified, Tahun Ajaran langsung muncul dalam nol koma nol tiga detik, dan sinkronisasi tembus mulus!",
+    "words": [
+      {
+        "index": 0,
+        "word": "Solusinya",
+        "startMs": 240,
+        "endMs": 980
+      },
+      {
+        "index": 1,
+        "word": "ternyata",
+        "startMs": 980,
+        "endMs": 1572
+      },
+      {
+        "index": 2,
+        "word": "elegan!",
+        "startMs": 1572,
+        "endMs": 2397
+      },
+      {
+        "index": 3,
+        "word": "Cek",
+        "startMs": 2397,
+        "endMs": 2625
+      },
+      {
+        "index": 4,
+        "word": "ulang",
+        "startMs": 2625,
+        "endMs": 3010
+      },
+      {
+        "index": 5,
+        "word": "folder",
+        "startMs": 3010,
+        "endMs": 3424
+      },
+      {
+        "index": 6,
+        "word": "resmi",
+        "startMs": 3424,
+        "endMs": 3809
+      },
+      {
+        "index": 7,
+        "word": "PATCH",
+        "startMs": 3809,
+        "endMs": 4074
+      },
+      {
+        "index": 8,
+        "word": "DOCKER",
+        "startMs": 4074,
+        "endMs": 4488
+      },
+      {
+        "index": 9,
+        "word": "PDDikti",
+        "startMs": 4488,
+        "endMs": 4931
+      },
+      {
+        "index": 10,
+        "word": "dan",
+        "startMs": 4931,
+        "endMs": 5160
+      },
+      {
+        "index": 11,
+        "word": "ambil",
+        "startMs": 5160,
+        "endMs": 5544
+      },
+      {
+        "index": 12,
+        "word": "binary",
+        "startMs": 5544,
+        "endMs": 5958
+      },
+      {
+        "index": 13,
+        "word": "server-linux",
+        "startMs": 5958,
+        "endMs": 6786
+      },
+      {
+        "index": 14,
+        "word": "build",
+        "startMs": 6786,
+        "endMs": 7171
+      },
+      {
+        "index": 15,
+        "word": "terbaru",
+        "startMs": 7171,
+        "endMs": 7733
+      },
+      {
+        "index": 16,
+        "word": "yang",
+        "startMs": 7733,
+        "endMs": 7969
+      },
+      {
+        "index": 17,
+        "word": "sudah",
+        "startMs": 7969,
+        "endMs": 8354
+      },
+      {
+        "index": 18,
+        "word": "mode",
+        "startMs": 8354,
+        "endMs": 8710
+      },
+      {
+        "index": 19,
+        "word": "LIVE.",
+        "startMs": 8710,
+        "endMs": 9356
+      },
+      {
+        "index": 20,
+        "word": "Cukup",
+        "startMs": 9356,
+        "endMs": 9741
+      },
+      {
+        "index": 21,
+        "word": "ganti",
+        "startMs": 9741,
+        "endMs": 10126
+      },
+      {
+        "index": 22,
+        "word": "binary-nya",
+        "startMs": 10126,
+        "endMs": 10776
+      },
+      {
+        "index": 23,
+        "word": "dan",
+        "startMs": 10776,
+        "endMs": 11004
+      },
+      {
+        "index": 24,
+        "word": "restart",
+        "startMs": 11004,
+        "endMs": 11447
+      },
+      {
+        "index": 25,
+        "word": "container—seketika",
+        "startMs": 11447,
+        "endMs": 12928
+      },
+      {
+        "index": 26,
+        "word": "status",
+        "startMs": 12928,
+        "endMs": 13342
+      },
+      {
+        "index": 27,
+        "word": "berubah",
+        "startMs": 13342,
+        "endMs": 13905
+      },
+      {
+        "index": 28,
+        "word": "menjadi",
+        "startMs": 13905,
+        "endMs": 14467
+      },
+      {
+        "index": 29,
+        "word": "200",
+        "startMs": 14467,
+        "endMs": 14696
+      },
+      {
+        "index": 30,
+        "word": "online",
+        "startMs": 14696,
+        "endMs": 15229
+      },
+      {
+        "index": 31,
+        "word": "verified,",
+        "startMs": 15229,
+        "endMs": 16086
+      },
+      {
+        "index": 32,
+        "word": "Tahun",
+        "startMs": 16086,
+        "endMs": 16471
+      },
+      {
+        "index": 33,
+        "word": "Ajaran",
+        "startMs": 16471,
+        "endMs": 17004
+      },
+      {
+        "index": 34,
+        "word": "langsung",
+        "startMs": 17004,
+        "endMs": 17476
+      },
+      {
+        "index": 35,
+        "word": "muncul",
+        "startMs": 17476,
+        "endMs": 17890
+      },
+      {
+        "index": 36,
+        "word": "dalam",
+        "startMs": 17890,
+        "endMs": 18275
+      },
+      {
+        "index": 37,
+        "word": "nol",
+        "startMs": 18275,
+        "endMs": 18504
+      },
+      {
+        "index": 38,
+        "word": "koma",
+        "startMs": 18504,
+        "endMs": 18859
+      },
+      {
+        "index": 39,
+        "word": "nol",
+        "startMs": 18859,
+        "endMs": 19088
+      },
+      {
+        "index": 40,
+        "word": "tiga",
+        "startMs": 19088,
+        "endMs": 19444
+      },
+      {
+        "index": 41,
+        "word": "detik,",
+        "startMs": 19444,
+        "endMs": 19974
+      },
+      {
+        "index": 42,
+        "word": "dan",
+        "startMs": 19974,
+        "endMs": 20203
+      },
+      {
+        "index": 43,
+        "word": "sinkronisasi",
+        "startMs": 20203,
+        "endMs": 21150
+      },
+      {
+        "index": 44,
+        "word": "tembus",
+        "startMs": 21150,
+        "endMs": 21564
+      },
+      {
+        "index": 45,
+        "word": "mulus!",
+        "startMs": 21564,
+        "endMs": 22240
+      }
+    ]
+  },
+  "6": {
+    "id": 6,
+    "hasAudio": true,
+    "audioFileName": "audio/neofeeder/voice_6.wav",
+    "durationSeconds": 20.091,
+    "narration": "Jadi, ingat tiga aturan emas sebelum update Neo Feeder 4.0.0: backup tiga lapis, pastikan pakai build Linux terbaru mode LIVE, dan verifikasi koneksi pusat sebelum sinkronisasi SIAKAD. Semoga cerita ini menyelamatkan malam teman-teman operator kampus. Sampai jumpa di cerita berikutnya!",
+    "words": [
+      {
+        "index": 0,
+        "word": "Jadi,",
+        "startMs": 200,
+        "endMs": 665
+      },
+      {
+        "index": 1,
+        "word": "ingat",
+        "startMs": 665,
+        "endMs": 1022
+      },
+      {
+        "index": 2,
+        "word": "tiga",
+        "startMs": 1022,
+        "endMs": 1353
+      },
+      {
+        "index": 3,
+        "word": "aturan",
+        "startMs": 1353,
+        "endMs": 1848
+      },
+      {
+        "index": 4,
+        "word": "emas",
+        "startMs": 1848,
+        "endMs": 2178
+      },
+      {
+        "index": 5,
+        "word": "sebelum",
+        "startMs": 2178,
+        "endMs": 2700
+      },
+      {
+        "index": 6,
+        "word": "update",
+        "startMs": 2700,
+        "endMs": 3195
+      },
+      {
+        "index": 7,
+        "word": "Neo",
+        "startMs": 3195,
+        "endMs": 3499
+      },
+      {
+        "index": 8,
+        "word": "Feeder",
+        "startMs": 3499,
+        "endMs": 3994
+      },
+      {
+        "index": 9,
+        "word": "4.0.0:",
+        "startMs": 3994,
+        "endMs": 4341
+      },
+      {
+        "index": 10,
+        "word": "backup",
+        "startMs": 4341,
+        "endMs": 4726
+      },
+      {
+        "index": 11,
+        "word": "tiga",
+        "startMs": 4726,
+        "endMs": 5056
+      },
+      {
+        "index": 12,
+        "word": "lapis,",
+        "startMs": 5056,
+        "endMs": 5548
+      },
+      {
+        "index": 13,
+        "word": "pastikan",
+        "startMs": 5548,
+        "endMs": 6097
+      },
+      {
+        "index": 14,
+        "word": "pakai",
+        "startMs": 6097,
+        "endMs": 6566
+      },
+      {
+        "index": 15,
+        "word": "build",
+        "startMs": 6566,
+        "endMs": 6923
+      },
+      {
+        "index": 16,
+        "word": "Linux",
+        "startMs": 6923,
+        "endMs": 7280
+      },
+      {
+        "index": 17,
+        "word": "terbaru",
+        "startMs": 7280,
+        "endMs": 7802
+      },
+      {
+        "index": 18,
+        "word": "mode",
+        "startMs": 7802,
+        "endMs": 8132
+      },
+      {
+        "index": 19,
+        "word": "LIVE,",
+        "startMs": 8132,
+        "endMs": 8598
+      },
+      {
+        "index": 20,
+        "word": "dan",
+        "startMs": 8598,
+        "endMs": 8810
+      },
+      {
+        "index": 21,
+        "word": "verifikasi",
+        "startMs": 8810,
+        "endMs": 9635
+      },
+      {
+        "index": 22,
+        "word": "koneksi",
+        "startMs": 9635,
+        "endMs": 10158
+      },
+      {
+        "index": 23,
+        "word": "pusat",
+        "startMs": 10158,
+        "endMs": 10515
+      },
+      {
+        "index": 24,
+        "word": "sebelum",
+        "startMs": 10515,
+        "endMs": 11037
+      },
+      {
+        "index": 25,
+        "word": "sinkronisasi",
+        "startMs": 11037,
+        "endMs": 11916
+      },
+      {
+        "index": 26,
+        "word": "SIAKAD.",
+        "startMs": 11916,
+        "endMs": 12682
+      },
+      {
+        "index": 27,
+        "word": "Semoga",
+        "startMs": 12682,
+        "endMs": 13177
+      },
+      {
+        "index": 28,
+        "word": "cerita",
+        "startMs": 13177,
+        "endMs": 13672
+      },
+      {
+        "index": 29,
+        "word": "ini",
+        "startMs": 13672,
+        "endMs": 13976
+      },
+      {
+        "index": 30,
+        "word": "menyelamatkan",
+        "startMs": 13976,
+        "endMs": 14882
+      },
+      {
+        "index": 31,
+        "word": "malam",
+        "startMs": 14882,
+        "endMs": 15239
+      },
+      {
+        "index": 32,
+        "word": "teman-teman",
+        "startMs": 15239,
+        "endMs": 15981
+      },
+      {
+        "index": 33,
+        "word": "operator",
+        "startMs": 15981,
+        "endMs": 16641
+      },
+      {
+        "index": 34,
+        "word": "kampus.",
+        "startMs": 16641,
+        "endMs": 17295
+      },
+      {
+        "index": 35,
+        "word": "Sampai",
+        "startMs": 17295,
+        "endMs": 17791
+      },
+      {
+        "index": 36,
+        "word": "jumpa",
+        "startMs": 17791,
+        "endMs": 18148
+      },
+      {
+        "index": 37,
+        "word": "di",
+        "startMs": 18148,
+        "endMs": 18360
+      },
+      {
+        "index": 38,
+        "word": "cerita",
+        "startMs": 18360,
+        "endMs": 18855
+      },
+      {
+        "index": 39,
+        "word": "berikutnya!",
+        "startMs": 18855,
+        "endMs": 19840
+      }
+    ]
+  }
+}

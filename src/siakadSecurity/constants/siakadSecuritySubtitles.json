@@ -1,0 +1,1571 @@
+{
+  "1": {
+    "id": 1,
+    "hasAudio": true,
+    "audioFileName": "audio/siakad_security/voice1_clean.wav",
+    "durationSeconds": 15.292,
+    "narration": "Halo, saya Novinaldi. Kali ini saya akan mempresentasikan sistem SIAKAD modern berbasis Laravel 13 yang saya bangun—bukan hanya lengkap untuk operasional akademik kampus, tapi juga dirancang dengan sistem keamanan berlapis.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Halo,",
+        "startMs": 0,
+        "endMs": 491
+      },
+      {
+        "index": 1,
+        "word": "saya",
+        "startMs": 491,
+        "endMs": 832
+      },
+      {
+        "index": 2,
+        "word": "Novinaldi.",
+        "startMs": 832,
+        "endMs": 1841
+      },
+      {
+        "index": 3,
+        "word": "Kali",
+        "startMs": 1841,
+        "endMs": 2182
+      },
+      {
+        "index": 4,
+        "word": "ini",
+        "startMs": 2182,
+        "endMs": 2495
+      },
+      {
+        "index": 5,
+        "word": "saya",
+        "startMs": 2495,
+        "endMs": 2836
+      },
+      {
+        "index": 6,
+        "word": "akan",
+        "startMs": 2836,
+        "endMs": 3177
+      },
+      {
+        "index": 7,
+        "word": "mempresentasikan",
+        "startMs": 3177,
+        "endMs": 4312
+      },
+      {
+        "index": 8,
+        "word": "sistem",
+        "startMs": 4312,
+        "endMs": 4709
+      },
+      {
+        "index": 9,
+        "word": "SIAKAD",
+        "startMs": 4709,
+        "endMs": 5221
+      },
+      {
+        "index": 10,
+        "word": "modern",
+        "startMs": 5221,
+        "endMs": 5617
+      },
+      {
+        "index": 11,
+        "word": "berbasis",
+        "startMs": 5617,
+        "endMs": 6185
+      },
+      {
+        "index": 12,
+        "word": "Laravel",
+        "startMs": 6185,
+        "endMs": 6724
+      },
+      {
+        "index": 13,
+        "word": "13",
+        "startMs": 6724,
+        "endMs": 6924
+      },
+      {
+        "index": 14,
+        "word": "yang",
+        "startMs": 6924,
+        "endMs": 7150
+      },
+      {
+        "index": 15,
+        "word": "saya",
+        "startMs": 7150,
+        "endMs": 7491
+      },
+      {
+        "index": 16,
+        "word": "bangun—bukan",
+        "startMs": 7491,
+        "endMs": 8285
+      },
+      {
+        "index": 17,
+        "word": "hanya",
+        "startMs": 8285,
+        "endMs": 8654
+      },
+      {
+        "index": 18,
+        "word": "lengkap",
+        "startMs": 8654,
+        "endMs": 9079
+      },
+      {
+        "index": 19,
+        "word": "untuk",
+        "startMs": 9079,
+        "endMs": 9448
+      },
+      {
+        "index": 20,
+        "word": "operasional",
+        "startMs": 9448,
+        "endMs": 10443
+      },
+      {
+        "index": 21,
+        "word": "akademik",
+        "startMs": 10443,
+        "endMs": 11125
+      },
+      {
+        "index": 22,
+        "word": "kampus,",
+        "startMs": 11125,
+        "endMs": 11672
+      },
+      {
+        "index": 23,
+        "word": "tapi",
+        "startMs": 11672,
+        "endMs": 12013
+      },
+      {
+        "index": 24,
+        "word": "juga",
+        "startMs": 12013,
+        "endMs": 12354
+      },
+      {
+        "index": 25,
+        "word": "dirancang",
+        "startMs": 12354,
+        "endMs": 12949
+      },
+      {
+        "index": 26,
+        "word": "dengan",
+        "startMs": 12949,
+        "endMs": 13346
+      },
+      {
+        "index": 27,
+        "word": "sistem",
+        "startMs": 13346,
+        "endMs": 13743
+      },
+      {
+        "index": 28,
+        "word": "keamanan",
+        "startMs": 13743,
+        "endMs": 14425
+      },
+      {
+        "index": 29,
+        "word": "berlapis.",
+        "startMs": 14425,
+        "endMs": 15292
+      }
+    ]
+  },
+  "2": {
+    "id": 2,
+    "hasAudio": true,
+    "audioFileName": "audio/siakad_security/voice2_clean.wav",
+    "durationSeconds": 20.425,
+    "narration": "Begitu portal diakses, pengunjung langsung disambut Anti-Bot Security Checkpoint. Sistem ini memverifikasi keaslian browser secara otomatis lewat tantangan kriptografi Proof-of-Work dan cookie bertanda tangan HMAC, sehingga bot dan scraper langsung tertahan sebelum menyentuh database server.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Begitu",
+        "startMs": 0,
+        "endMs": 475
+      },
+      {
+        "index": 1,
+        "word": "portal",
+        "startMs": 475,
+        "endMs": 844
+      },
+      {
+        "index": 2,
+        "word": "diakses,",
+        "startMs": 844,
+        "endMs": 1484
+      },
+      {
+        "index": 3,
+        "word": "pengunjung",
+        "startMs": 1484,
+        "endMs": 2062
+      },
+      {
+        "index": 4,
+        "word": "langsung",
+        "startMs": 2062,
+        "endMs": 2483
+      },
+      {
+        "index": 5,
+        "word": "disambut",
+        "startMs": 2483,
+        "endMs": 3010
+      },
+      {
+        "index": 6,
+        "word": "Anti-Bot",
+        "startMs": 3010,
+        "endMs": 3537
+      },
+      {
+        "index": 7,
+        "word": "Security",
+        "startMs": 3537,
+        "endMs": 4063
+      },
+      {
+        "index": 8,
+        "word": "Checkpoint.",
+        "startMs": 4063,
+        "endMs": 4920
+      },
+      {
+        "index": 9,
+        "word": "Sistem",
+        "startMs": 5520,
+        "endMs": 5952
+      },
+      {
+        "index": 10,
+        "word": "ini",
+        "startMs": 5952,
+        "endMs": 6292
+      },
+      {
+        "index": 11,
+        "word": "memverifikasi",
+        "startMs": 6292,
+        "endMs": 7435
+      },
+      {
+        "index": 12,
+        "word": "keaslian",
+        "startMs": 7435,
+        "endMs": 8177
+      },
+      {
+        "index": 13,
+        "word": "browser",
+        "startMs": 8177,
+        "endMs": 8639
+      },
+      {
+        "index": 14,
+        "word": "secara",
+        "startMs": 8639,
+        "endMs": 9196
+      },
+      {
+        "index": 15,
+        "word": "otomatis",
+        "startMs": 9196,
+        "endMs": 9938
+      },
+      {
+        "index": 16,
+        "word": "lewat",
+        "startMs": 9938,
+        "endMs": 10339
+      },
+      {
+        "index": 17,
+        "word": "tantangan",
+        "startMs": 10339,
+        "endMs": 10987
+      },
+      {
+        "index": 18,
+        "word": "kriptografi",
+        "startMs": 10987,
+        "endMs": 11819
+      },
+      {
+        "index": 19,
+        "word": "Proof-of-Work",
+        "startMs": 11819,
+        "endMs": 12713
+      },
+      {
+        "index": 20,
+        "word": "dan",
+        "startMs": 12713,
+        "endMs": 12930
+      },
+      {
+        "index": 21,
+        "word": "cookie",
+        "startMs": 12930,
+        "endMs": 13611
+      },
+      {
+        "index": 22,
+        "word": "bertanda",
+        "startMs": 13611,
+        "endMs": 14228
+      },
+      {
+        "index": 23,
+        "word": "tangan",
+        "startMs": 14228,
+        "endMs": 14660
+      },
+      {
+        "index": 24,
+        "word": "HMAC,",
+        "startMs": 14660,
+        "endMs": 15069
+      },
+      {
+        "index": 25,
+        "word": "sehingga",
+        "startMs": 15069,
+        "endMs": 15686
+      },
+      {
+        "index": 26,
+        "word": "bot",
+        "startMs": 15686,
+        "endMs": 15903
+      },
+      {
+        "index": 27,
+        "word": "dan",
+        "startMs": 15903,
+        "endMs": 16120
+      },
+      {
+        "index": 28,
+        "word": "scraper",
+        "startMs": 16120,
+        "endMs": 16582
+      },
+      {
+        "index": 29,
+        "word": "langsung",
+        "startMs": 16582,
+        "endMs": 17074
+      },
+      {
+        "index": 30,
+        "word": "tertahan",
+        "startMs": 17074,
+        "endMs": 17692
+      },
+      {
+        "index": 31,
+        "word": "sebelum",
+        "startMs": 17692,
+        "endMs": 18278
+      },
+      {
+        "index": 32,
+        "word": "menyentuh",
+        "startMs": 18278,
+        "endMs": 18926
+      },
+      {
+        "index": 33,
+        "word": "database",
+        "startMs": 18926,
+        "endMs": 19668
+      },
+      {
+        "index": 34,
+        "word": "server.",
+        "startMs": 19668,
+        "endMs": 20425
+      }
+    ]
+  },
+  "3": {
+    "id": 3,
+    "hasAudio": true,
+    "audioFileName": "audio/siakad_security/voice3_clean.wav",
+    "durationSeconds": 21.664,
+    "narration": "Di gerbang login, akses dipisahkan lewat arsitektur Multi-Guard untuk Staf, Dosen, dan Mahasiswa. Setiap login dilindungi Visual CAPTCHA sekali pakai, Rate Limiter pintar yang tetap nyaman meski ratusan mahasiswa mengisi KRS serentak lewat satu Wi-Fi kampus, serta penguncian otomatis jika salah sandi tiga kali berturut-turut.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Di",
+        "startMs": 0,
+        "endMs": 193
+      },
+      {
+        "index": 1,
+        "word": "gerbang",
+        "startMs": 193,
+        "endMs": 605
+      },
+      {
+        "index": 2,
+        "word": "login,",
+        "startMs": 605,
+        "endMs": 1107
+      },
+      {
+        "index": 3,
+        "word": "akses",
+        "startMs": 1107,
+        "endMs": 1465
+      },
+      {
+        "index": 4,
+        "word": "dipisahkan",
+        "startMs": 1465,
+        "endMs": 2180
+      },
+      {
+        "index": 5,
+        "word": "lewat",
+        "startMs": 2180,
+        "endMs": 2537
+      },
+      {
+        "index": 6,
+        "word": "arsitektur",
+        "startMs": 2537,
+        "endMs": 3252
+      },
+      {
+        "index": 7,
+        "word": "Multi-Guard",
+        "startMs": 3252,
+        "endMs": 3995
+      },
+      {
+        "index": 8,
+        "word": "untuk",
+        "startMs": 3995,
+        "endMs": 4352
+      },
+      {
+        "index": 9,
+        "word": "Staf,",
+        "startMs": 4352,
+        "endMs": 4716
+      },
+      {
+        "index": 10,
+        "word": "Dosen,",
+        "startMs": 4716,
+        "endMs": 5219
+      },
+      {
+        "index": 11,
+        "word": "dan",
+        "startMs": 5219,
+        "endMs": 5412
+      },
+      {
+        "index": 12,
+        "word": "Mahasiswa.",
+        "startMs": 5412,
+        "endMs": 6390
+      },
+      {
+        "index": 13,
+        "word": "Setiap",
+        "startMs": 7050,
+        "endMs": 7538
+      },
+      {
+        "index": 14,
+        "word": "login",
+        "startMs": 7538,
+        "endMs": 7889
+      },
+      {
+        "index": 15,
+        "word": "dilindungi",
+        "startMs": 7889,
+        "endMs": 8593
+      },
+      {
+        "index": 16,
+        "word": "Visual",
+        "startMs": 8593,
+        "endMs": 9080
+      },
+      {
+        "index": 17,
+        "word": "CAPTCHA",
+        "startMs": 9080,
+        "endMs": 9485
+      },
+      {
+        "index": 18,
+        "word": "sekali",
+        "startMs": 9485,
+        "endMs": 9973
+      },
+      {
+        "index": 19,
+        "word": "pakai,",
+        "startMs": 9973,
+        "endMs": 10576
+      },
+      {
+        "index": 20,
+        "word": "Rate",
+        "startMs": 10576,
+        "endMs": 10901
+      },
+      {
+        "index": 21,
+        "word": "Limiter",
+        "startMs": 10901,
+        "endMs": 11415
+      },
+      {
+        "index": 22,
+        "word": "pintar",
+        "startMs": 11415,
+        "endMs": 11794
+      },
+      {
+        "index": 23,
+        "word": "yang",
+        "startMs": 11794,
+        "endMs": 12009
+      },
+      {
+        "index": 24,
+        "word": "tetap",
+        "startMs": 12009,
+        "endMs": 12361
+      },
+      {
+        "index": 25,
+        "word": "nyaman",
+        "startMs": 12361,
+        "endMs": 12739
+      },
+      {
+        "index": 26,
+        "word": "meski",
+        "startMs": 12739,
+        "endMs": 13091
+      },
+      {
+        "index": 27,
+        "word": "ratusan",
+        "startMs": 13091,
+        "endMs": 13605
+      },
+      {
+        "index": 28,
+        "word": "mahasiswa",
+        "startMs": 13605,
+        "endMs": 14282
+      },
+      {
+        "index": 29,
+        "word": "mengisi",
+        "startMs": 14282,
+        "endMs": 14796
+      },
+      {
+        "index": 30,
+        "word": "KRS",
+        "startMs": 14796,
+        "endMs": 14986
+      },
+      {
+        "index": 31,
+        "word": "serentak",
+        "startMs": 14986,
+        "endMs": 15527
+      },
+      {
+        "index": 32,
+        "word": "lewat",
+        "startMs": 15527,
+        "endMs": 15879
+      },
+      {
+        "index": 33,
+        "word": "satu",
+        "startMs": 15879,
+        "endMs": 16204
+      },
+      {
+        "index": 34,
+        "word": "Wi-Fi",
+        "startMs": 16204,
+        "endMs": 16555
+      },
+      {
+        "index": 35,
+        "word": "kampus,",
+        "startMs": 16555,
+        "endMs": 17076
+      },
+      {
+        "index": 36,
+        "word": "serta",
+        "startMs": 17076,
+        "endMs": 17428
+      },
+      {
+        "index": 37,
+        "word": "penguncian",
+        "startMs": 17428,
+        "endMs": 18131
+      },
+      {
+        "index": 38,
+        "word": "otomatis",
+        "startMs": 18131,
+        "endMs": 18781
+      },
+      {
+        "index": 39,
+        "word": "jika",
+        "startMs": 18781,
+        "endMs": 19106
+      },
+      {
+        "index": 40,
+        "word": "salah",
+        "startMs": 19106,
+        "endMs": 19458
+      },
+      {
+        "index": 41,
+        "word": "sandi",
+        "startMs": 19458,
+        "endMs": 19809
+      },
+      {
+        "index": 42,
+        "word": "tiga",
+        "startMs": 19809,
+        "endMs": 20135
+      },
+      {
+        "index": 43,
+        "word": "kali",
+        "startMs": 20135,
+        "endMs": 20460
+      },
+      {
+        "index": 44,
+        "word": "berturut-turut.",
+        "startMs": 20460,
+        "endMs": 21664
+      }
+    ]
+  },
+  "4": {
+    "id": 4,
+    "hasAudio": true,
+    "audioFileName": "audio/siakad_security/voice4_clean.wav",
+    "durationSeconds": 22.304,
+    "narration": "Setelah masuk ke dalam sistem, seluruh kebutuhan kampus terintegrasi rapi—mulai dari KRS, nilai, presensi, keuangan, wisuda, hingga sinkronisasi langsung ke NeoFeeder PDDIKTI. Seluruh pertukaran data dilindungi OWASP Security Headers dan sesi terenkripsi tanpa menghambat kecepatan kerja admin.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Setelah",
+        "startMs": 0,
+        "endMs": 614
+      },
+      {
+        "index": 1,
+        "word": "masuk",
+        "startMs": 614,
+        "endMs": 1034
+      },
+      {
+        "index": 2,
+        "word": "ke",
+        "startMs": 1034,
+        "endMs": 1261
+      },
+      {
+        "index": 3,
+        "word": "dalam",
+        "startMs": 1261,
+        "endMs": 1681
+      },
+      {
+        "index": 4,
+        "word": "sistem,",
+        "startMs": 1681,
+        "endMs": 2302
+      },
+      {
+        "index": 5,
+        "word": "seluruh",
+        "startMs": 2302,
+        "endMs": 2916
+      },
+      {
+        "index": 6,
+        "word": "kebutuhan",
+        "startMs": 2916,
+        "endMs": 3724
+      },
+      {
+        "index": 7,
+        "word": "kampus",
+        "startMs": 3724,
+        "endMs": 4176
+      },
+      {
+        "index": 8,
+        "word": "terintegrasi",
+        "startMs": 4176,
+        "endMs": 5210
+      },
+      {
+        "index": 9,
+        "word": "rapi—mulai",
+        "startMs": 5210,
+        "endMs": 6180
+      },
+      {
+        "index": 10,
+        "word": "dari",
+        "startMs": 6180,
+        "endMs": 6568
+      },
+      {
+        "index": 11,
+        "word": "KRS,",
+        "startMs": 6568,
+        "endMs": 6965
+      },
+      {
+        "index": 12,
+        "word": "nilai,",
+        "startMs": 6965,
+        "endMs": 7686
+      },
+      {
+        "index": 13,
+        "word": "presensi,",
+        "startMs": 7686,
+        "endMs": 8502
+      },
+      {
+        "index": 14,
+        "word": "keuangan,",
+        "startMs": 8502,
+        "endMs": 9448
+      },
+      {
+        "index": 15,
+        "word": "wisuda,",
+        "startMs": 9448,
+        "endMs": 10200
+      },
+      {
+        "index": 16,
+        "word": "hingga",
+        "startMs": 10200,
+        "endMs": 10652
+      },
+      {
+        "index": 17,
+        "word": "sinkronisasi",
+        "startMs": 10652,
+        "endMs": 11686
+      },
+      {
+        "index": 18,
+        "word": "langsung",
+        "startMs": 11686,
+        "endMs": 12201
+      },
+      {
+        "index": 19,
+        "word": "ke",
+        "startMs": 12201,
+        "endMs": 12428
+      },
+      {
+        "index": 20,
+        "word": "NeoFeeder",
+        "startMs": 12428,
+        "endMs": 13366
+      },
+      {
+        "index": 21,
+        "word": "PDDIKTI.",
+        "startMs": 13366,
+        "endMs": 14190
+      },
+      {
+        "index": 22,
+        "word": "Seluruh",
+        "startMs": 14850,
+        "endMs": 15360
+      },
+      {
+        "index": 23,
+        "word": "pertukaran",
+        "startMs": 15360,
+        "endMs": 16059
+      },
+      {
+        "index": 24,
+        "word": "data",
+        "startMs": 16059,
+        "endMs": 16381
+      },
+      {
+        "index": 25,
+        "word": "dilindungi",
+        "startMs": 16381,
+        "endMs": 17080
+      },
+      {
+        "index": 26,
+        "word": "OWASP",
+        "startMs": 17080,
+        "endMs": 17429
+      },
+      {
+        "index": 27,
+        "word": "Security",
+        "startMs": 17429,
+        "endMs": 17965
+      },
+      {
+        "index": 28,
+        "word": "Headers",
+        "startMs": 17965,
+        "endMs": 18476
+      },
+      {
+        "index": 29,
+        "word": "dan",
+        "startMs": 18476,
+        "endMs": 18665
+      },
+      {
+        "index": 30,
+        "word": "sesi",
+        "startMs": 18665,
+        "endMs": 18987
+      },
+      {
+        "index": 31,
+        "word": "terenkripsi",
+        "startMs": 18987,
+        "endMs": 19712
+      },
+      {
+        "index": 32,
+        "word": "tanpa",
+        "startMs": 19712,
+        "endMs": 20061
+      },
+      {
+        "index": 33,
+        "word": "menghambat",
+        "startMs": 20061,
+        "endMs": 20651
+      },
+      {
+        "index": 34,
+        "word": "kecepatan",
+        "startMs": 20651,
+        "endMs": 21323
+      },
+      {
+        "index": 35,
+        "word": "kerja",
+        "startMs": 21323,
+        "endMs": 21672
+      },
+      {
+        "index": 36,
+        "word": "admin.",
+        "startMs": 21672,
+        "endMs": 22304
+      }
+    ]
+  },
+  "5": {
+    "id": 5,
+    "hasAudio": true,
+    "audioFileName": "audio/siakad_security/voice5_clean.wav",
+    "durationSeconds": 15.102,
+    "narration": "Keamanan juga berlanjut di dalam akun. Pengguna dan admin dapat memantau seluruh perangkat yang sedang login secara real-time, memutus sesi dari perangkat lain dalam satu klik, dan setiap aktivitas penting tercatat lengkap di Audit Trail sistem.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Keamanan",
+        "startMs": 0,
+        "endMs": 521
+      },
+      {
+        "index": 1,
+        "word": "juga",
+        "startMs": 521,
+        "endMs": 782
+      },
+      {
+        "index": 2,
+        "word": "berlanjut",
+        "startMs": 782,
+        "endMs": 1237
+      },
+      {
+        "index": 3,
+        "word": "di",
+        "startMs": 1237,
+        "endMs": 1389
+      },
+      {
+        "index": 4,
+        "word": "dalam",
+        "startMs": 1389,
+        "endMs": 1671
+      },
+      {
+        "index": 5,
+        "word": "akun.",
+        "startMs": 1671,
+        "endMs": 2160
+      },
+      {
+        "index": 6,
+        "word": "Pengguna",
+        "startMs": 2730,
+        "endMs": 3249
+      },
+      {
+        "index": 7,
+        "word": "dan",
+        "startMs": 3249,
+        "endMs": 3432
+      },
+      {
+        "index": 8,
+        "word": "admin",
+        "startMs": 3432,
+        "endMs": 3770
+      },
+      {
+        "index": 9,
+        "word": "dapat",
+        "startMs": 3770,
+        "endMs": 4108
+      },
+      {
+        "index": 10,
+        "word": "memantau",
+        "startMs": 4108,
+        "endMs": 4732
+      },
+      {
+        "index": 11,
+        "word": "seluruh",
+        "startMs": 4732,
+        "endMs": 5226
+      },
+      {
+        "index": 12,
+        "word": "perangkat",
+        "startMs": 5226,
+        "endMs": 5771
+      },
+      {
+        "index": 13,
+        "word": "yang",
+        "startMs": 5771,
+        "endMs": 5978
+      },
+      {
+        "index": 14,
+        "word": "sedang",
+        "startMs": 5978,
+        "endMs": 6341
+      },
+      {
+        "index": 15,
+        "word": "login",
+        "startMs": 6341,
+        "endMs": 6679
+      },
+      {
+        "index": 16,
+        "word": "secara",
+        "startMs": 6679,
+        "endMs": 7147
+      },
+      {
+        "index": 17,
+        "word": "real-time,",
+        "startMs": 7147,
+        "endMs": 7934
+      },
+      {
+        "index": 18,
+        "word": "memutus",
+        "startMs": 7934,
+        "endMs": 8428
+      },
+      {
+        "index": 19,
+        "word": "sesi",
+        "startMs": 8428,
+        "endMs": 8740
+      },
+      {
+        "index": 20,
+        "word": "dari",
+        "startMs": 8740,
+        "endMs": 9053
+      },
+      {
+        "index": 21,
+        "word": "perangkat",
+        "startMs": 9053,
+        "endMs": 9597
+      },
+      {
+        "index": 22,
+        "word": "lain",
+        "startMs": 9597,
+        "endMs": 9910
+      },
+      {
+        "index": 23,
+        "word": "dalam",
+        "startMs": 9910,
+        "endMs": 10247
+      },
+      {
+        "index": 24,
+        "word": "satu",
+        "startMs": 10247,
+        "endMs": 10560
+      },
+      {
+        "index": 25,
+        "word": "klik,",
+        "startMs": 10560,
+        "endMs": 10904
+      },
+      {
+        "index": 26,
+        "word": "dan",
+        "startMs": 10904,
+        "endMs": 11086
+      },
+      {
+        "index": 27,
+        "word": "setiap",
+        "startMs": 11086,
+        "endMs": 11555
+      },
+      {
+        "index": 28,
+        "word": "aktivitas",
+        "startMs": 11555,
+        "endMs": 12205
+      },
+      {
+        "index": 29,
+        "word": "penting",
+        "startMs": 12205,
+        "endMs": 12594
+      },
+      {
+        "index": 30,
+        "word": "tercatat",
+        "startMs": 12594,
+        "endMs": 13113
+      },
+      {
+        "index": 31,
+        "word": "lengkap",
+        "startMs": 13113,
+        "endMs": 13502
+      },
+      {
+        "index": 32,
+        "word": "di",
+        "startMs": 13502,
+        "endMs": 13684
+      },
+      {
+        "index": 33,
+        "word": "Audit",
+        "startMs": 13684,
+        "endMs": 14127
+      },
+      {
+        "index": 34,
+        "word": "Trail",
+        "startMs": 14127,
+        "endMs": 14465
+      },
+      {
+        "index": 35,
+        "word": "sistem.",
+        "startMs": 14465,
+        "endMs": 15102
+      }
+    ]
+  },
+  "6": {
+    "id": 6,
+    "hasAudio": true,
+    "audioFileName": "audio/siakad_security/voice6_clean.wav",
+    "durationSeconds": 14.287,
+    "narration": "Tidak hanya itu, dokumen akademik seperti Kartu Tanda Mahasiswa dan Kartu Hasil Studi sudah dilengkapi QR Code berenkripsi tinggi. Siapa pun dapat memverifikasi keasliannya secara publik tanpa risiko pemalsuan data.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Tidak",
+        "startMs": 0,
+        "endMs": 349
+      },
+      {
+        "index": 1,
+        "word": "hanya",
+        "startMs": 349,
+        "endMs": 697
+      },
+      {
+        "index": 2,
+        "word": "itu,",
+        "startMs": 697,
+        "endMs": 1135
+      },
+      {
+        "index": 3,
+        "word": "dokumen",
+        "startMs": 1135,
+        "endMs": 1644
+      },
+      {
+        "index": 4,
+        "word": "akademik",
+        "startMs": 1644,
+        "endMs": 2289
+      },
+      {
+        "index": 5,
+        "word": "seperti",
+        "startMs": 2289,
+        "endMs": 2799
+      },
+      {
+        "index": 6,
+        "word": "Kartu",
+        "startMs": 2799,
+        "endMs": 3148
+      },
+      {
+        "index": 7,
+        "word": "Tanda",
+        "startMs": 3148,
+        "endMs": 3496
+      },
+      {
+        "index": 8,
+        "word": "Mahasiswa",
+        "startMs": 3496,
+        "endMs": 4167
+      },
+      {
+        "index": 9,
+        "word": "dan",
+        "startMs": 4167,
+        "endMs": 4356
+      },
+      {
+        "index": 10,
+        "word": "Kartu",
+        "startMs": 4356,
+        "endMs": 4704
+      },
+      {
+        "index": 11,
+        "word": "Hasil",
+        "startMs": 4704,
+        "endMs": 5053
+      },
+      {
+        "index": 12,
+        "word": "Studi",
+        "startMs": 5053,
+        "endMs": 5402
+      },
+      {
+        "index": 13,
+        "word": "sudah",
+        "startMs": 5402,
+        "endMs": 5750
+      },
+      {
+        "index": 14,
+        "word": "dilengkapi",
+        "startMs": 5750,
+        "endMs": 6448
+      },
+      {
+        "index": 15,
+        "word": "QR",
+        "startMs": 6448,
+        "endMs": 6636
+      },
+      {
+        "index": 16,
+        "word": "Code",
+        "startMs": 6636,
+        "endMs": 6958
+      },
+      {
+        "index": 17,
+        "word": "berenkripsi",
+        "startMs": 6958,
+        "endMs": 7682
+      },
+      {
+        "index": 18,
+        "word": "tinggi.",
+        "startMs": 7682,
+        "endMs": 8340
+      },
+      {
+        "index": 19,
+        "word": "Siapa",
+        "startMs": 8850,
+        "endMs": 9279
+      },
+      {
+        "index": 20,
+        "word": "pun",
+        "startMs": 9279,
+        "endMs": 9457
+      },
+      {
+        "index": 21,
+        "word": "dapat",
+        "startMs": 9457,
+        "endMs": 9784
+      },
+      {
+        "index": 22,
+        "word": "memverifikasi",
+        "startMs": 9784,
+        "endMs": 10718
+      },
+      {
+        "index": 23,
+        "word": "keasliannya",
+        "startMs": 10718,
+        "endMs": 11500
+      },
+      {
+        "index": 24,
+        "word": "secara",
+        "startMs": 11500,
+        "endMs": 11954
+      },
+      {
+        "index": 25,
+        "word": "publik",
+        "startMs": 11954,
+        "endMs": 12306
+      },
+      {
+        "index": 26,
+        "word": "tanpa",
+        "startMs": 12306,
+        "endMs": 12634
+      },
+      {
+        "index": 27,
+        "word": "risiko",
+        "startMs": 12634,
+        "endMs": 13088
+      },
+      {
+        "index": 28,
+        "word": "pemalsuan",
+        "startMs": 13088,
+        "endMs": 13719
+      },
+      {
+        "index": 29,
+        "word": "data.",
+        "startMs": 13719,
+        "endMs": 14287
+      }
+    ]
+  },
+  "7": {
+    "id": 7,
+    "hasAudio": true,
+    "audioFileName": "audio/siakad_security/voice7_clean.wav",
+    "durationSeconds": 17.723,
+    "narration": "Dengan kombinasi fitur akademik lengkap dan pertahanan keamanan berlapis, data kampus Anda jauh lebih tenang dan terlindungi. Bagi Bapak/Ibu yang kampusnya membutuhkan SIAKAD Kampus seperti ini, yuk langsung kontak saya. Terima kasih, sampai jumpa di proyek kampus Anda!",
+    "words": [
+      {
+        "index": 0,
+        "word": "Dengan",
+        "startMs": 0,
+        "endMs": 337
+      },
+      {
+        "index": 1,
+        "word": "kombinasi",
+        "startMs": 337,
+        "endMs": 940
+      },
+      {
+        "index": 2,
+        "word": "fitur",
+        "startMs": 940,
+        "endMs": 1254
+      },
+      {
+        "index": 3,
+        "word": "akademik",
+        "startMs": 1254,
+        "endMs": 1833
+      },
+      {
+        "index": 4,
+        "word": "lengkap",
+        "startMs": 1833,
+        "endMs": 2194
+      },
+      {
+        "index": 5,
+        "word": "dan",
+        "startMs": 2194,
+        "endMs": 2364
+      },
+      {
+        "index": 6,
+        "word": "pertahanan",
+        "startMs": 2364,
+        "endMs": 2990
+      },
+      {
+        "index": 7,
+        "word": "keamanan",
+        "startMs": 2990,
+        "endMs": 3570
+      },
+      {
+        "index": 8,
+        "word": "berlapis,",
+        "startMs": 3570,
+        "endMs": 4179
+      },
+      {
+        "index": 9,
+        "word": "data",
+        "startMs": 4179,
+        "endMs": 4469
+      },
+      {
+        "index": 10,
+        "word": "kampus",
+        "startMs": 4469,
+        "endMs": 4806
+      },
+      {
+        "index": 11,
+        "word": "Anda",
+        "startMs": 4806,
+        "endMs": 5096
+      },
+      {
+        "index": 12,
+        "word": "jauh",
+        "startMs": 5096,
+        "endMs": 5385
+      },
+      {
+        "index": 13,
+        "word": "lebih",
+        "startMs": 5385,
+        "endMs": 5699
+      },
+      {
+        "index": 14,
+        "word": "tenang",
+        "startMs": 5699,
+        "endMs": 6036
+      },
+      {
+        "index": 15,
+        "word": "dan",
+        "startMs": 6036,
+        "endMs": 6205
+      },
+      {
+        "index": 16,
+        "word": "terlindungi.",
+        "startMs": 6205,
+        "endMs": 7110
+      },
+      {
+        "index": 17,
+        "word": "Bagi",
+        "startMs": 7500,
+        "endMs": 7723
+      },
+      {
+        "index": 18,
+        "word": "Bapak/Ibu",
+        "startMs": 7723,
+        "endMs": 8187
+      },
+      {
+        "index": 19,
+        "word": "yang",
+        "startMs": 8187,
+        "endMs": 8335
+      },
+      {
+        "index": 20,
+        "word": "kampusnya",
+        "startMs": 8335,
+        "endMs": 8725
+      },
+      {
+        "index": 21,
+        "word": "membutuhkan",
+        "startMs": 8725,
+        "endMs": 9226
+      },
+      {
+        "index": 22,
+        "word": "SIAKAD",
+        "startMs": 9226,
+        "endMs": 9560
+      },
+      {
+        "index": 23,
+        "word": "Kampus",
+        "startMs": 9560,
+        "endMs": 9820
+      },
+      {
+        "index": 24,
+        "word": "seperti",
+        "startMs": 9820,
+        "endMs": 10173
+      },
+      {
+        "index": 25,
+        "word": "ini,",
+        "startMs": 10173,
+        "endMs": 10475
+      },
+      {
+        "index": 26,
+        "word": "yuk",
+        "startMs": 10475,
+        "endMs": 10606
+      },
+      {
+        "index": 27,
+        "word": "langsung",
+        "startMs": 10606,
+        "endMs": 10902
+      },
+      {
+        "index": 28,
+        "word": "kontak",
+        "startMs": 10902,
+        "endMs": 11161
+      },
+      {
+        "index": 29,
+        "word": "saya.",
+        "startMs": 11161,
+        "endMs": 11580
+      },
+      {
+        "index": 30,
+        "word": "Terima",
+        "startMs": 11910,
+        "endMs": 12749
+      },
+      {
+        "index": 31,
+        "word": "kasih,",
+        "startMs": 12749,
+        "endMs": 13600
+      },
+      {
+        "index": 32,
+        "word": "sampai",
+        "startMs": 13600,
+        "endMs": 14439
+      },
+      {
+        "index": 33,
+        "word": "jumpa",
+        "startMs": 14439,
+        "endMs": 15044
+      },
+      {
+        "index": 34,
+        "word": "di",
+        "startMs": 15044,
+        "endMs": 15371
+      },
+      {
+        "index": 35,
+        "word": "proyek",
+        "startMs": 15371,
+        "endMs": 16022
+      },
+      {
+        "index": 36,
+        "word": "kampus",
+        "startMs": 16022,
+        "endMs": 16673
+      },
+      {
+        "index": 37,
+        "word": "Anda!",
+        "startMs": 16673,
+        "endMs": 17723
+      }
+    ]
+  }
+}

@@ -1,0 +1,1262 @@
+{
+  "1": {
+    "id": 1,
+    "hasAudio": true,
+    "audioFileName": "voice_1.wav",
+    "durationSeconds": 11.971,
+    "narration": "Halo, saya Novinaldi, boleh cerita-cerita dulu ya? Sebagai bapak-bapak yang sudah lama hidup di dunia coding, kadang saya suka senyum sendiri kalau ingat perjuangan zaman dulu.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Halo,",
+        "startMs": 120,
+        "endMs": 442
+      },
+      {
+        "index": 1,
+        "word": "saya",
+        "startMs": 534,
+        "endMs": 835
+      },
+      {
+        "index": 2,
+        "word": "Novinaldi,",
+        "startMs": 835,
+        "endMs": 1512
+      },
+      {
+        "index": 3,
+        "word": "boleh",
+        "startMs": 1604,
+        "endMs": 1922
+      },
+      {
+        "index": 4,
+        "word": "cerita-cerita",
+        "startMs": 1922,
+        "endMs": 3258
+      },
+      {
+        "index": 5,
+        "word": "dulu",
+        "startMs": 3258,
+        "endMs": 3559
+      },
+      {
+        "index": 6,
+        "word": "ya?",
+        "startMs": 3559,
+        "endMs": 3730
+      },
+      {
+        "index": 7,
+        "word": "Sebagai",
+        "startMs": 3935,
+        "endMs": 4854
+      },
+      {
+        "index": 8,
+        "word": "bapak-bapak",
+        "startMs": 4854,
+        "endMs": 5527
+      },
+      {
+        "index": 9,
+        "word": "yang",
+        "startMs": 5527,
+        "endMs": 5767
+      },
+      {
+        "index": 10,
+        "word": "sudah",
+        "startMs": 5767,
+        "endMs": 6085
+      },
+      {
+        "index": 11,
+        "word": "lama",
+        "startMs": 6085,
+        "endMs": 6386
+      },
+      {
+        "index": 12,
+        "word": "hidup",
+        "startMs": 6386,
+        "endMs": 6703
+      },
+      {
+        "index": 13,
+        "word": "di",
+        "startMs": 6703,
+        "endMs": 6854
+      },
+      {
+        "index": 14,
+        "word": "dunia",
+        "startMs": 6854,
+        "endMs": 7190
+      },
+      {
+        "index": 15,
+        "word": "coding,",
+        "startMs": 7190,
+        "endMs": 7601
+      },
+      {
+        "index": 16,
+        "word": "kadang",
+        "startMs": 7693,
+        "endMs": 8328
+      },
+      {
+        "index": 17,
+        "word": "saya",
+        "startMs": 8328,
+        "endMs": 8629
+      },
+      {
+        "index": 18,
+        "word": "suka",
+        "startMs": 8629,
+        "endMs": 8931
+      },
+      {
+        "index": 19,
+        "word": "senyum",
+        "startMs": 8931,
+        "endMs": 9283
+      },
+      {
+        "index": 20,
+        "word": "sendiri",
+        "startMs": 9283,
+        "endMs": 9752
+      },
+      {
+        "index": 21,
+        "word": "kalau",
+        "startMs": 9752,
+        "endMs": 10126
+      },
+      {
+        "index": 22,
+        "word": "ingat",
+        "startMs": 10126,
+        "endMs": 10443
+      },
+      {
+        "index": 23,
+        "word": "perjuangan",
+        "startMs": 10443,
+        "endMs": 11036
+      },
+      {
+        "index": 24,
+        "word": "zaman",
+        "startMs": 11036,
+        "endMs": 11353
+      },
+      {
+        "index": 25,
+        "word": "dulu.",
+        "startMs": 11353,
+        "endMs": 11675
+      }
+    ]
+  },
+  "2": {
+    "id": 2,
+    "hasAudio": true,
+    "audioFileName": "voice_2.wav",
+    "durationSeconds": 16.051,
+    "narration": "Dulu, ngoding setelah menikah dan punya anak—apalagi sebelum ada AI—rasanya benar-benar penuh drama. Siang fokus kerja dan urus keluarga, malam baru bisa buka laptop saat anak-anak sudah tidur, demi mengejar deadline proyek yang menumpuk.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Dulu,",
+        "startMs": 260,
+        "endMs": 548
+      },
+      {
+        "index": 1,
+        "word": "ngoding",
+        "startMs": 631,
+        "endMs": 1170
+      },
+      {
+        "index": 2,
+        "word": "setelah",
+        "startMs": 1170,
+        "endMs": 1589
+      },
+      {
+        "index": 3,
+        "word": "menikah",
+        "startMs": 1589,
+        "endMs": 2046
+      },
+      {
+        "index": 4,
+        "word": "dan",
+        "startMs": 2046,
+        "endMs": 2196
+      },
+      {
+        "index": 5,
+        "word": "punya",
+        "startMs": 2196,
+        "endMs": 2555
+      },
+      {
+        "index": 6,
+        "word": "anak",
+        "startMs": 2555,
+        "endMs": 2900
+      },
+      {
+        "index": 7,
+        "word": "apalagi",
+        "startMs": 2900,
+        "endMs": 3801
+      },
+      {
+        "index": 8,
+        "word": "sebelum",
+        "startMs": 3801,
+        "endMs": 4239
+      },
+      {
+        "index": 9,
+        "word": "ada",
+        "startMs": 4239,
+        "endMs": 4494
+      },
+      {
+        "index": 10,
+        "word": "AI",
+        "startMs": 4494,
+        "endMs": 4629
+      },
+      {
+        "index": 11,
+        "word": "rasanya",
+        "startMs": 4629,
+        "endMs": 5161
+      },
+      {
+        "index": 12,
+        "word": "benar-benar",
+        "startMs": 5161,
+        "endMs": 6012
+      },
+      {
+        "index": 13,
+        "word": "penuh",
+        "startMs": 6012,
+        "endMs": 6296
+      },
+      {
+        "index": 14,
+        "word": "drama.",
+        "startMs": 6296,
+        "endMs": 6674
+      },
+      {
+        "index": 15,
+        "word": "Siang",
+        "startMs": 6858,
+        "endMs": 7037
+      },
+      {
+        "index": 16,
+        "word": "fokus",
+        "startMs": 7037,
+        "endMs": 7904
+      },
+      {
+        "index": 17,
+        "word": "kerja",
+        "startMs": 7904,
+        "endMs": 8188
+      },
+      {
+        "index": 18,
+        "word": "dan",
+        "startMs": 8188,
+        "endMs": 8394
+      },
+      {
+        "index": 19,
+        "word": "urus",
+        "startMs": 8394,
+        "endMs": 8796
+      },
+      {
+        "index": 20,
+        "word": "keluarga,",
+        "startMs": 8796,
+        "endMs": 9304
+      },
+      {
+        "index": 21,
+        "word": "malam",
+        "startMs": 9387,
+        "endMs": 9747
+      },
+      {
+        "index": 22,
+        "word": "baru",
+        "startMs": 9747,
+        "endMs": 10411
+      },
+      {
+        "index": 23,
+        "word": "bisa",
+        "startMs": 10411,
+        "endMs": 10681
+      },
+      {
+        "index": 24,
+        "word": "buka",
+        "startMs": 10681,
+        "endMs": 10951
+      },
+      {
+        "index": 25,
+        "word": "laptop",
+        "startMs": 10951,
+        "endMs": 11250
+      },
+      {
+        "index": 26,
+        "word": "saat",
+        "startMs": 11250,
+        "endMs": 11414
+      },
+      {
+        "index": 27,
+        "word": "anak-anak",
+        "startMs": 11414,
+        "endMs": 12160
+      },
+      {
+        "index": 28,
+        "word": "sudah",
+        "startMs": 12160,
+        "endMs": 12501
+      },
+      {
+        "index": 29,
+        "word": "tidur,",
+        "startMs": 12501,
+        "endMs": 12841
+      },
+      {
+        "index": 30,
+        "word": "demi",
+        "startMs": 12980,
+        "endMs": 13409
+      },
+      {
+        "index": 31,
+        "word": "mengejar",
+        "startMs": 13409,
+        "endMs": 14060
+      },
+      {
+        "index": 32,
+        "word": "deadline",
+        "startMs": 14060,
+        "endMs": 14494
+      },
+      {
+        "index": 33,
+        "word": "proyek",
+        "startMs": 14494,
+        "endMs": 14887
+      },
+      {
+        "index": 34,
+        "word": "yang",
+        "startMs": 14887,
+        "endMs": 15051
+      },
+      {
+        "index": 35,
+        "word": "menumpuk.",
+        "startMs": 15051,
+        "endMs": 15579
+      }
+    ]
+  },
+  "3": {
+    "id": 3,
+    "hasAudio": true,
+    "audioFileName": "voice_3.wav",
+    "durationSeconds": 14.971,
+    "narration": "Belum lagi kalau tiba-tiba diundang jadi pembicara seminar atau workshop. Cari materinya harus ke sana kemari—buka puluhan tab, baca dokumentasi tebal, menyusun slide dari nol. Butuh berjam-jam hanya supaya materinya rapi dan enak dipahami peserta.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Belum",
+        "startMs": 260,
+        "endMs": 514
+      },
+      {
+        "index": 1,
+        "word": "lagi",
+        "startMs": 514,
+        "endMs": 755
+      },
+      {
+        "index": 2,
+        "word": "kalau",
+        "startMs": 755,
+        "endMs": 1028
+      },
+      {
+        "index": 3,
+        "word": "tiba-tiba",
+        "startMs": 1028,
+        "endMs": 1566
+      },
+      {
+        "index": 4,
+        "word": "diundang",
+        "startMs": 1566,
+        "endMs": 1860
+      },
+      {
+        "index": 5,
+        "word": "jadi",
+        "startMs": 1860,
+        "endMs": 2101
+      },
+      {
+        "index": 6,
+        "word": "pembicara",
+        "startMs": 2101,
+        "endMs": 2652
+      },
+      {
+        "index": 7,
+        "word": "seminar",
+        "startMs": 2652,
+        "endMs": 3027
+      },
+      {
+        "index": 8,
+        "word": "atau",
+        "startMs": 3027,
+        "endMs": 3306
+      },
+      {
+        "index": 9,
+        "word": "workshop.",
+        "startMs": 3306,
+        "endMs": 3653
+      },
+      {
+        "index": 10,
+        "word": "Cari",
+        "startMs": 4268,
+        "endMs": 4509
+      },
+      {
+        "index": 11,
+        "word": "materinya",
+        "startMs": 4509,
+        "endMs": 5023
+      },
+      {
+        "index": 12,
+        "word": "harus",
+        "startMs": 5023,
+        "endMs": 5296
+      },
+      {
+        "index": 13,
+        "word": "ke",
+        "startMs": 5296,
+        "endMs": 5417
+      },
+      {
+        "index": 14,
+        "word": "sana",
+        "startMs": 5417,
+        "endMs": 5676
+      },
+      {
+        "index": 15,
+        "word": "kemari",
+        "startMs": 5676,
+        "endMs": 6038
+      },
+      {
+        "index": 16,
+        "word": "buka",
+        "startMs": 6038,
+        "endMs": 6617
+      },
+      {
+        "index": 17,
+        "word": "puluhan",
+        "startMs": 6617,
+        "endMs": 7029
+      },
+      {
+        "index": 18,
+        "word": "tab,",
+        "startMs": 7029,
+        "endMs": 7217
+      },
+      {
+        "index": 19,
+        "word": "baca",
+        "startMs": 7461,
+        "endMs": 7870
+      },
+      {
+        "index": 20,
+        "word": "dokumentasi",
+        "startMs": 7870,
+        "endMs": 8542
+      },
+      {
+        "index": 21,
+        "word": "tebal,",
+        "startMs": 8542,
+        "endMs": 8813
+      },
+      {
+        "index": 22,
+        "word": "menyusun",
+        "startMs": 9150,
+        "endMs": 9537
+      },
+      {
+        "index": 23,
+        "word": "slide",
+        "startMs": 9537,
+        "endMs": 9829
+      },
+      {
+        "index": 24,
+        "word": "dari",
+        "startMs": 9829,
+        "endMs": 10070
+      },
+      {
+        "index": 25,
+        "word": "nol.",
+        "startMs": 10070,
+        "endMs": 10223
+      },
+      {
+        "index": 26,
+        "word": "Butuh",
+        "startMs": 10817,
+        "endMs": 11071
+      },
+      {
+        "index": 27,
+        "word": "berjam-jam",
+        "startMs": 11071,
+        "endMs": 11472
+      },
+      {
+        "index": 28,
+        "word": "hanya",
+        "startMs": 11472,
+        "endMs": 11932
+      },
+      {
+        "index": 29,
+        "word": "supaya",
+        "startMs": 11932,
+        "endMs": 12294
+      },
+      {
+        "index": 30,
+        "word": "materinya",
+        "startMs": 12294,
+        "endMs": 12827
+      },
+      {
+        "index": 31,
+        "word": "rapi",
+        "startMs": 12827,
+        "endMs": 13068
+      },
+      {
+        "index": 32,
+        "word": "dan",
+        "startMs": 13068,
+        "endMs": 13276
+      },
+      {
+        "index": 33,
+        "word": "enak",
+        "startMs": 13276,
+        "endMs": 13536
+      },
+      {
+        "index": 34,
+        "word": "dipahami",
+        "startMs": 13536,
+        "endMs": 14112
+      },
+      {
+        "index": 35,
+        "word": "peserta.",
+        "startMs": 14112,
+        "endMs": 14616
+      }
+    ]
+  },
+  "4": {
+    "id": 4,
+    "hasAudio": true,
+    "audioFileName": "voice_4.wav",
+    "durationSeconds": 15.651,
+    "narration": "Yang paling menguras tenaga? Nyari bug atau error di sebuah kodingan. Terkadang cuma gara-gara satu baris konfigurasi atau logika kecil, kita harus begadang berjam-jam, bolak-balik forum, sampai kopi habis dua gelas baru ketemu solusinya.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Yang",
+        "startMs": 280,
+        "endMs": 445
+      },
+      {
+        "index": 1,
+        "word": "paling",
+        "startMs": 445,
+        "endMs": 765
+      },
+      {
+        "index": 2,
+        "word": "menguras",
+        "startMs": 765,
+        "endMs": 1240
+      },
+      {
+        "index": 3,
+        "word": "tenaga?",
+        "startMs": 1240,
+        "endMs": 1665
+      },
+      {
+        "index": 4,
+        "word": "Nyari",
+        "startMs": 2264,
+        "endMs": 2550
+      },
+      {
+        "index": 5,
+        "word": "bug",
+        "startMs": 2550,
+        "endMs": 2701
+      },
+      {
+        "index": 6,
+        "word": "atau",
+        "startMs": 2701,
+        "endMs": 3085
+      },
+      {
+        "index": 7,
+        "word": "error",
+        "startMs": 3085,
+        "endMs": 3390
+      },
+      {
+        "index": 8,
+        "word": "di",
+        "startMs": 3390,
+        "endMs": 3526
+      },
+      {
+        "index": 9,
+        "word": "sebuah",
+        "startMs": 3526,
+        "endMs": 3827
+      },
+      {
+        "index": 10,
+        "word": "kodingan.",
+        "startMs": 3827,
+        "endMs": 4301
+      },
+      {
+        "index": 11,
+        "word": "Terkadang",
+        "startMs": 4486,
+        "endMs": 5426
+      },
+      {
+        "index": 12,
+        "word": "cuma",
+        "startMs": 5426,
+        "endMs": 5698
+      },
+      {
+        "index": 13,
+        "word": "gara-gara",
+        "startMs": 5698,
+        "endMs": 6485
+      },
+      {
+        "index": 14,
+        "word": "satu",
+        "startMs": 6485,
+        "endMs": 6757
+      },
+      {
+        "index": 15,
+        "word": "baris",
+        "startMs": 6757,
+        "endMs": 7062
+      },
+      {
+        "index": 16,
+        "word": "konfigurasi",
+        "startMs": 7062,
+        "endMs": 7793
+      },
+      {
+        "index": 17,
+        "word": "atau",
+        "startMs": 7793,
+        "endMs": 8065
+      },
+      {
+        "index": 18,
+        "word": "logika",
+        "startMs": 8065,
+        "endMs": 8510
+      },
+      {
+        "index": 19,
+        "word": "kecil,",
+        "startMs": 8510,
+        "endMs": 8927
+      },
+      {
+        "index": 20,
+        "word": "kita",
+        "startMs": 9010,
+        "endMs": 9677
+      },
+      {
+        "index": 21,
+        "word": "harus",
+        "startMs": 9677,
+        "endMs": 10019
+      },
+      {
+        "index": 22,
+        "word": "begadang",
+        "startMs": 10019,
+        "endMs": 10456
+      },
+      {
+        "index": 23,
+        "word": "berjam-jam,",
+        "startMs": 10456,
+        "endMs": 10926
+      },
+      {
+        "index": 24,
+        "word": "bolak-balik",
+        "startMs": 11009,
+        "endMs": 11902
+      },
+      {
+        "index": 25,
+        "word": "forum,",
+        "startMs": 11902,
+        "endMs": 12225
+      },
+      {
+        "index": 26,
+        "word": "sampai",
+        "startMs": 12308,
+        "endMs": 12873
+      },
+      {
+        "index": 27,
+        "word": "kopi",
+        "startMs": 12873,
+        "endMs": 13163
+      },
+      {
+        "index": 28,
+        "word": "habis",
+        "startMs": 13163,
+        "endMs": 13487
+      },
+      {
+        "index": 29,
+        "word": "dua",
+        "startMs": 13487,
+        "endMs": 13637
+      },
+      {
+        "index": 30,
+        "word": "gelas",
+        "startMs": 13637,
+        "endMs": 13924
+      },
+      {
+        "index": 31,
+        "word": "baru",
+        "startMs": 13924,
+        "endMs": 14195
+      },
+      {
+        "index": 32,
+        "word": "ketemu",
+        "startMs": 14195,
+        "endMs": 14659
+      },
+      {
+        "index": 33,
+        "word": "solusinya.",
+        "startMs": 14659,
+        "endMs": 15235
+      }
+    ]
+  },
+  "5": {
+    "id": 5,
+    "hasAudio": true,
+    "audioFileName": "voice_5.wav",
+    "durationSeconds": 17.251,
+    "narration": "Sekarang, hadirnya AI benar-benar mengubah cara kerja kita. Merangkum referensi materi jauh lebih cepat, mencari akar error bisa dalam hitungan menit. Tapi ingat, AI bukan pengganti pengalaman—AI adalah asisten yang memperkuat jam terbang seorang senior developer.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Sekarang,",
+        "startMs": 280,
+        "endMs": 760
+      },
+      {
+        "index": 1,
+        "word": "hadirnya",
+        "startMs": 845,
+        "endMs": 1513
+      },
+      {
+        "index": 2,
+        "word": "AI",
+        "startMs": 1513,
+        "endMs": 1651
+      },
+      {
+        "index": 3,
+        "word": "benar-benar",
+        "startMs": 1651,
+        "endMs": 2231
+      },
+      {
+        "index": 4,
+        "word": "mengubah",
+        "startMs": 2231,
+        "endMs": 2674
+      },
+      {
+        "index": 5,
+        "word": "cara",
+        "startMs": 2674,
+        "endMs": 2949
+      },
+      {
+        "index": 6,
+        "word": "kerja",
+        "startMs": 2949,
+        "endMs": 3258
+      },
+      {
+        "index": 7,
+        "word": "kita.",
+        "startMs": 3258,
+        "endMs": 3571
+      },
+      {
+        "index": 8,
+        "word": "Merangkum",
+        "startMs": 3890,
+        "endMs": 4780
+      },
+      {
+        "index": 9,
+        "word": "referensi",
+        "startMs": 4780,
+        "endMs": 5402
+      },
+      {
+        "index": 10,
+        "word": "materi",
+        "startMs": 5402,
+        "endMs": 5853
+      },
+      {
+        "index": 11,
+        "word": "jauh",
+        "startMs": 5853,
+        "endMs": 6020
+      },
+      {
+        "index": 12,
+        "word": "lebih",
+        "startMs": 6020,
+        "endMs": 6348
+      },
+      {
+        "index": 13,
+        "word": "cepat,",
+        "startMs": 6348,
+        "endMs": 6751
+      },
+      {
+        "index": 14,
+        "word": "mencari",
+        "startMs": 7211,
+        "endMs": 7639
+      },
+      {
+        "index": 15,
+        "word": "akar",
+        "startMs": 7639,
+        "endMs": 7952
+      },
+      {
+        "index": 16,
+        "word": "error",
+        "startMs": 7952,
+        "endMs": 8242
+      },
+      {
+        "index": 17,
+        "word": "bisa",
+        "startMs": 8242,
+        "endMs": 8518
+      },
+      {
+        "index": 18,
+        "word": "dalam",
+        "startMs": 8518,
+        "endMs": 8808
+      },
+      {
+        "index": 19,
+        "word": "hitungan",
+        "startMs": 8808,
+        "endMs": 9251
+      },
+      {
+        "index": 20,
+        "word": "menit.",
+        "startMs": 9251,
+        "endMs": 10180
+      },
+      {
+        "index": 21,
+        "word": "Tapi",
+        "startMs": 10367,
+        "endMs": 10643
+      },
+      {
+        "index": 22,
+        "word": "ingat,",
+        "startMs": 10643,
+        "endMs": 11365
+      },
+      {
+        "index": 23,
+        "word": "AI",
+        "startMs": 11450,
+        "endMs": 11587
+      },
+      {
+        "index": 24,
+        "word": "bukan",
+        "startMs": 11587,
+        "endMs": 11877
+      },
+      {
+        "index": 25,
+        "word": "pengganti",
+        "startMs": 11877,
+        "endMs": 12373
+      },
+      {
+        "index": 26,
+        "word": "pengalaman",
+        "startMs": 12373,
+        "endMs": 13329
+      },
+      {
+        "index": 27,
+        "word": "AI",
+        "startMs": 13329,
+        "endMs": 13505
+      },
+      {
+        "index": 28,
+        "word": "adalah",
+        "startMs": 13505,
+        "endMs": 13918
+      },
+      {
+        "index": 29,
+        "word": "asisten",
+        "startMs": 13918,
+        "endMs": 14383
+      },
+      {
+        "index": 30,
+        "word": "yang",
+        "startMs": 14383,
+        "endMs": 14551
+      },
+      {
+        "index": 31,
+        "word": "memperkuat",
+        "startMs": 14551,
+        "endMs": 15099
+      },
+      {
+        "index": 32,
+        "word": "jam",
+        "startMs": 15099,
+        "endMs": 15308
+      },
+      {
+        "index": 33,
+        "word": "terbang",
+        "startMs": 15308,
+        "endMs": 15647
+      },
+      {
+        "index": 34,
+        "word": "seorang",
+        "startMs": 15647,
+        "endMs": 15967
+      },
+      {
+        "index": 35,
+        "word": "senior",
+        "startMs": 15967,
+        "endMs": 16272
+      },
+      {
+        "index": 36,
+        "word": "developer.",
+        "startMs": 16272,
+        "endMs": 16894
+      }
+    ]
+  },
+  "6": {
+    "id": 6,
+    "hasAudio": true,
+    "audioFileName": "voice_6.wav",
+    "durationSeconds": 15.011,
+    "narration": "Dengan teknologi hari ini, kita bisa tetap produktif, terus berbagi ilmu, tanpa kehilangan waktu berharga bersama keluarga. Buat sesama bapak-bapak pejuang kode, tetap semangat dan terus bertumbuh. Sampai jumpa di cerita berikutnya!",
+    "words": [
+      {
+        "index": 0,
+        "word": "Dengan",
+        "startMs": 300,
+        "endMs": 577
+      },
+      {
+        "index": 1,
+        "word": "teknologi",
+        "startMs": 577,
+        "endMs": 1167
+      },
+      {
+        "index": 2,
+        "word": "hari",
+        "startMs": 1167,
+        "endMs": 1436
+      },
+      {
+        "index": 3,
+        "word": "ini,",
+        "startMs": 1436,
+        "endMs": 1689
+      },
+      {
+        "index": 4,
+        "word": "kita",
+        "startMs": 1766,
+        "endMs": 2392
+      },
+      {
+        "index": 5,
+        "word": "bisa",
+        "startMs": 2392,
+        "endMs": 2642
+      },
+      {
+        "index": 6,
+        "word": "tetap",
+        "startMs": 2642,
+        "endMs": 2999
+      },
+      {
+        "index": 7,
+        "word": "produktif,",
+        "startMs": 2999,
+        "endMs": 3602
+      },
+      {
+        "index": 8,
+        "word": "terus",
+        "startMs": 3679,
+        "endMs": 4225
+      },
+      {
+        "index": 9,
+        "word": "berbagi",
+        "startMs": 4225,
+        "endMs": 4614
+      },
+      {
+        "index": 10,
+        "word": "ilmu,",
+        "startMs": 4614,
+        "endMs": 4881
+      },
+      {
+        "index": 11,
+        "word": "tanpa",
+        "startMs": 4957,
+        "endMs": 5503
+      },
+      {
+        "index": 12,
+        "word": "kehilangan",
+        "startMs": 5503,
+        "endMs": 6125
+      },
+      {
+        "index": 13,
+        "word": "waktu",
+        "startMs": 6125,
+        "endMs": 6464
+      },
+      {
+        "index": 14,
+        "word": "berharga",
+        "startMs": 6464,
+        "endMs": 6866
+      },
+      {
+        "index": 15,
+        "word": "bersama",
+        "startMs": 6866,
+        "endMs": 7255
+      },
+      {
+        "index": 16,
+        "word": "keluarga.",
+        "startMs": 7255,
+        "endMs": 7712
+      },
+      {
+        "index": 17,
+        "word": "Buat",
+        "startMs": 7883,
+        "endMs": 8580
+      },
+      {
+        "index": 18,
+        "word": "sesama",
+        "startMs": 8580,
+        "endMs": 8993
+      },
+      {
+        "index": 19,
+        "word": "bapak-bapak",
+        "startMs": 8993,
+        "endMs": 9558
+      },
+      {
+        "index": 20,
+        "word": "pejuang",
+        "startMs": 9558,
+        "endMs": 9906
+      },
+      {
+        "index": 21,
+        "word": "kode,",
+        "startMs": 9906,
+        "endMs": 10192
+      },
+      {
+        "index": 22,
+        "word": "tetap",
+        "startMs": 10268,
+        "endMs": 10532
+      },
+      {
+        "index": 23,
+        "word": "semangat",
+        "startMs": 10532,
+        "endMs": 11254
+      },
+      {
+        "index": 24,
+        "word": "dan",
+        "startMs": 11254,
+        "endMs": 11393
+      },
+      {
+        "index": 25,
+        "word": "terus",
+        "startMs": 11393,
+        "endMs": 11920
+      },
+      {
+        "index": 26,
+        "word": "bertumbuh.",
+        "startMs": 11920,
+        "endMs": 12409
+      },
+      {
+        "index": 27,
+        "word": "Sampai",
+        "startMs": 12636,
+        "endMs": 13252
+      },
+      {
+        "index": 28,
+        "word": "jumpa",
+        "startMs": 13252,
+        "endMs": 13553
+      },
+      {
+        "index": 29,
+        "word": "di",
+        "startMs": 13553,
+        "endMs": 13678
+      },
+      {
+        "index": 30,
+        "word": "cerita",
+        "startMs": 13678,
+        "endMs": 14110
+      },
+      {
+        "index": 31,
+        "word": "berikutnya!",
+        "startMs": 14110,
+        "endMs": 14730
+      }
+    ]
+  }
+}

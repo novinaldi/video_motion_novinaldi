@@ -1,0 +1,7 @@
+Sekarang mari luruskan pemahaman tentang compiled dan runtime pada Go. Ketika kode sumber Go selesai ditulis, compiler memeriksa tipe data dan aturan bahasa terlebih dahulu, lalu mengemasnya menjadi file executable native. Namun, compiled bukan berarti tanpa runtime. Di dalam executable tersebut tetap ada runtime Go yang bertugas mengatur jadwal Goroutine dan mengelola memori lewat Garbage Collector.
+
+Agar perbandingan dengan PHP tetap objektif, perlu diingat bahwa PHP juga memiliki tahapan kompilasi ke opcode yang bisa disimpan oleh OPcache, dan Laravel Octane bahkan mampu menjalankan worker berumur panjang. Jadi, perbedaannya bukan sekadar hitam-putih, melainkan bagaimana Go menyatukan aplikasi dan runtime ke dalam satu binary tunggal.
+
+Sebelum mulai menginstal, pegang dulu dua konsep dasar ini. Pertama, saat kita menulis variabel dengan tanda titik dua sama dengan, tipe datanya tetap bersifat statis; compiler hanya menyimpulkan tipenya secara otomatis dari nilai awal lalu menguncinya. Kedua, concurrency melalui Goroutine membantu mengatur banyak pekerjaan sekaligus, tetapi tidak otomatis paralel atau bebas dari tabrakan data bila ada memori yang diakses bersamaan.
+
+Konsep ketiga adalah Go Modules. File go.mod berfungsi sebagai identitas modul yang mencatat nama proyek, versi toolchain Go, serta daftar dependensi. Sementara file go.sum menyimpan checksum verifikasi keamanan ketika proyek mengunduh pustaka eksternal. Dengan Go Modules, proyek kita bebas disimpan di folder mana pun.

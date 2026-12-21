@@ -1,0 +1,1586 @@
+{
+  "1": {
+    "id": 1,
+    "hasAudio": true,
+    "audioFileName": "audio/modul12/voice1.wav",
+    "durationSeconds": 19.715,
+    "narration": "Halo, saya Novinaldi. Kita lanjutkan belajar kita mengenai React Native Expo kembali. Di Modul 12 ini, layar Profil yang sebelumnya cuma baca-saja, akan kita hidupkan penuh: bisa update data diri, ganti kata sandi aman, sampai upload foto kamera dan galeri dengan konversi WebP otomatis.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Halo,",
+        "startMs": 0,
+        "endMs": 464
+      },
+      {
+        "index": 1,
+        "word": "saya",
+        "startMs": 464,
+        "endMs": 792
+      },
+      {
+        "index": 2,
+        "word": "Novinaldi.",
+        "startMs": 792,
+        "endMs": 1746
+      },
+      {
+        "index": 3,
+        "word": "Kita",
+        "startMs": 1746,
+        "endMs": 2075
+      },
+      {
+        "index": 4,
+        "word": "lanjutkan",
+        "startMs": 2075,
+        "endMs": 2649
+      },
+      {
+        "index": 5,
+        "word": "belajar",
+        "startMs": 2649,
+        "endMs": 3170
+      },
+      {
+        "index": 6,
+        "word": "kita",
+        "startMs": 3170,
+        "endMs": 3499
+      },
+      {
+        "index": 7,
+        "word": "mengenai",
+        "startMs": 3499,
+        "endMs": 4156
+      },
+      {
+        "index": 8,
+        "word": "React",
+        "startMs": 4156,
+        "endMs": 4512
+      },
+      {
+        "index": 9,
+        "word": "Native",
+        "startMs": 4512,
+        "endMs": 5006
+      },
+      {
+        "index": 10,
+        "word": "Expo",
+        "startMs": 5006,
+        "endMs": 5335
+      },
+      {
+        "index": 11,
+        "word": "kembali.",
+        "startMs": 5335,
+        "endMs": 6124
+      },
+      {
+        "index": 12,
+        "word": "Di",
+        "startMs": 6124,
+        "endMs": 6336
+      },
+      {
+        "index": 13,
+        "word": "Modul",
+        "startMs": 6336,
+        "endMs": 6692
+      },
+      {
+        "index": 14,
+        "word": "12",
+        "startMs": 6692,
+        "endMs": 6903
+      },
+      {
+        "index": 15,
+        "word": "ini,",
+        "startMs": 6903,
+        "endMs": 7340
+      },
+      {
+        "index": 16,
+        "word": "layar",
+        "startMs": 7340,
+        "endMs": 7696
+      },
+      {
+        "index": 17,
+        "word": "Profil",
+        "startMs": 7696,
+        "endMs": 8078
+      },
+      {
+        "index": 18,
+        "word": "yang",
+        "startMs": 8078,
+        "endMs": 8297
+      },
+      {
+        "index": 19,
+        "word": "sebelumnya",
+        "startMs": 8297,
+        "endMs": 9008
+      },
+      {
+        "index": 20,
+        "word": "cuma",
+        "startMs": 9008,
+        "endMs": 9337
+      },
+      {
+        "index": 21,
+        "word": "baca-saja,",
+        "startMs": 9337,
+        "endMs": 10157
+      },
+      {
+        "index": 22,
+        "word": "akan",
+        "startMs": 10157,
+        "endMs": 10485
+      },
+      {
+        "index": 23,
+        "word": "kita",
+        "startMs": 10485,
+        "endMs": 10814
+      },
+      {
+        "index": 24,
+        "word": "hidupkan",
+        "startMs": 10814,
+        "endMs": 11362
+      },
+      {
+        "index": 25,
+        "word": "penuh:",
+        "startMs": 11362,
+        "endMs": 11852
+      },
+      {
+        "index": 26,
+        "word": "bisa",
+        "startMs": 11852,
+        "endMs": 12181
+      },
+      {
+        "index": 27,
+        "word": "update",
+        "startMs": 12181,
+        "endMs": 12674
+      },
+      {
+        "index": 28,
+        "word": "data",
+        "startMs": 12674,
+        "endMs": 13003
+      },
+      {
+        "index": 29,
+        "word": "diri,",
+        "startMs": 13003,
+        "endMs": 13467
+      },
+      {
+        "index": 30,
+        "word": "ganti",
+        "startMs": 13467,
+        "endMs": 13823
+      },
+      {
+        "index": 31,
+        "word": "kata",
+        "startMs": 13823,
+        "endMs": 14151
+      },
+      {
+        "index": 32,
+        "word": "sandi",
+        "startMs": 14151,
+        "endMs": 14507
+      },
+      {
+        "index": 33,
+        "word": "aman,",
+        "startMs": 14507,
+        "endMs": 14971
+      },
+      {
+        "index": 34,
+        "word": "sampai",
+        "startMs": 14971,
+        "endMs": 15464
+      },
+      {
+        "index": 35,
+        "word": "upload",
+        "startMs": 15464,
+        "endMs": 15957
+      },
+      {
+        "index": 36,
+        "word": "foto",
+        "startMs": 15957,
+        "endMs": 16286
+      },
+      {
+        "index": 37,
+        "word": "kamera",
+        "startMs": 16286,
+        "endMs": 16780
+      },
+      {
+        "index": 38,
+        "word": "dan",
+        "startMs": 16780,
+        "endMs": 16991
+      },
+      {
+        "index": 39,
+        "word": "galeri",
+        "startMs": 16991,
+        "endMs": 17485
+      },
+      {
+        "index": 40,
+        "word": "dengan",
+        "startMs": 17485,
+        "endMs": 17867
+      },
+      {
+        "index": 41,
+        "word": "konversi",
+        "startMs": 17867,
+        "endMs": 18415
+      },
+      {
+        "index": 42,
+        "word": "WebP",
+        "startMs": 18415,
+        "endMs": 18633
+      },
+      {
+        "index": 43,
+        "word": "otomatis.",
+        "startMs": 18633,
+        "endMs": 19560
+      }
+    ]
+  },
+  "2": {
+    "id": 2,
+    "hasAudio": true,
+    "audioFileName": "audio/modul12/voice2.wav",
+    "durationSeconds": 20.882,
+    "narration": "Di sisi backend Laravel 13, kita aktifkan storage link dan buat ProfilePhotoService. Server memvalidasi MIME gambar ketat maksimal lima megabyte, lalu PHP GD otomatis meng-crop persegi, resize lima ratus dua belas piksel, dan mengonversinya ke WebP. Foto lima megabyte menyusut jadi belasan kilobyte, dan foto lama otomatis terhapus.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Di",
+        "startMs": 0,
+        "endMs": 200
+      },
+      {
+        "index": 1,
+        "word": "sisi",
+        "startMs": 200,
+        "endMs": 511
+      },
+      {
+        "index": 2,
+        "word": "backend",
+        "startMs": 511,
+        "endMs": 898
+      },
+      {
+        "index": 3,
+        "word": "Laravel",
+        "startMs": 898,
+        "endMs": 1389
+      },
+      {
+        "index": 4,
+        "word": "13,",
+        "startMs": 1389,
+        "endMs": 1717
+      },
+      {
+        "index": 5,
+        "word": "kita",
+        "startMs": 1717,
+        "endMs": 2027
+      },
+      {
+        "index": 6,
+        "word": "aktifkan",
+        "startMs": 2027,
+        "endMs": 2544
+      },
+      {
+        "index": 7,
+        "word": "storage",
+        "startMs": 2544,
+        "endMs": 3036
+      },
+      {
+        "index": 8,
+        "word": "link",
+        "startMs": 3036,
+        "endMs": 3242
+      },
+      {
+        "index": 9,
+        "word": "dan",
+        "startMs": 3242,
+        "endMs": 3442
+      },
+      {
+        "index": 10,
+        "word": "buat",
+        "startMs": 3442,
+        "endMs": 3753
+      },
+      {
+        "index": 11,
+        "word": "ProfilePhotoService.",
+        "startMs": 3753,
+        "endMs": 5327
+      },
+      {
+        "index": 12,
+        "word": "Server",
+        "startMs": 5327,
+        "endMs": 5688
+      },
+      {
+        "index": 13,
+        "word": "memvalidasi",
+        "startMs": 5688,
+        "endMs": 6491
+      },
+      {
+        "index": 14,
+        "word": "MIME",
+        "startMs": 6491,
+        "endMs": 6802
+      },
+      {
+        "index": 15,
+        "word": "gambar",
+        "startMs": 6802,
+        "endMs": 7163
+      },
+      {
+        "index": 16,
+        "word": "ketat",
+        "startMs": 7163,
+        "endMs": 7499
+      },
+      {
+        "index": 17,
+        "word": "maksimal",
+        "startMs": 7499,
+        "endMs": 8016
+      },
+      {
+        "index": 18,
+        "word": "lima",
+        "startMs": 8016,
+        "endMs": 8327
+      },
+      {
+        "index": 19,
+        "word": "megabyte,",
+        "startMs": 8327,
+        "endMs": 8972
+      },
+      {
+        "index": 20,
+        "word": "lalu",
+        "startMs": 8972,
+        "endMs": 9282
+      },
+      {
+        "index": 21,
+        "word": "PHP",
+        "startMs": 9282,
+        "endMs": 9482
+      },
+      {
+        "index": 22,
+        "word": "GD",
+        "startMs": 9482,
+        "endMs": 9682
+      },
+      {
+        "index": 23,
+        "word": "otomatis",
+        "startMs": 9682,
+        "endMs": 10304
+      },
+      {
+        "index": 24,
+        "word": "meng-crop",
+        "startMs": 10304,
+        "endMs": 10742
+      },
+      {
+        "index": 25,
+        "word": "persegi,",
+        "startMs": 10742,
+        "endMs": 11360
+      },
+      {
+        "index": 26,
+        "word": "resize",
+        "startMs": 11360,
+        "endMs": 11827
+      },
+      {
+        "index": 27,
+        "word": "lima",
+        "startMs": 11827,
+        "endMs": 12137
+      },
+      {
+        "index": 28,
+        "word": "ratus",
+        "startMs": 12137,
+        "endMs": 12474
+      },
+      {
+        "index": 29,
+        "word": "dua",
+        "startMs": 12474,
+        "endMs": 12759
+      },
+      {
+        "index": 30,
+        "word": "belas",
+        "startMs": 12759,
+        "endMs": 13095
+      },
+      {
+        "index": 31,
+        "word": "piksel,",
+        "startMs": 13095,
+        "endMs": 13584
+      },
+      {
+        "index": 32,
+        "word": "dan",
+        "startMs": 13584,
+        "endMs": 13784
+      },
+      {
+        "index": 33,
+        "word": "mengonversinya",
+        "startMs": 13784,
+        "endMs": 14663
+      },
+      {
+        "index": 34,
+        "word": "ke",
+        "startMs": 14663,
+        "endMs": 14863
+      },
+      {
+        "index": 35,
+        "word": "WebP.",
+        "startMs": 14863,
+        "endMs": 15323
+      },
+      {
+        "index": 36,
+        "word": "Foto",
+        "startMs": 15323,
+        "endMs": 15634
+      },
+      {
+        "index": 37,
+        "word": "lima",
+        "startMs": 15634,
+        "endMs": 15945
+      },
+      {
+        "index": 38,
+        "word": "megabyte",
+        "startMs": 15945,
+        "endMs": 16462
+      },
+      {
+        "index": 39,
+        "word": "menyusut",
+        "startMs": 16462,
+        "endMs": 16979
+      },
+      {
+        "index": 40,
+        "word": "jadi",
+        "startMs": 16979,
+        "endMs": 17290
+      },
+      {
+        "index": 41,
+        "word": "belasan",
+        "startMs": 17290,
+        "endMs": 17781
+      },
+      {
+        "index": 42,
+        "word": "kilobyte,",
+        "startMs": 17781,
+        "endMs": 18426
+      },
+      {
+        "index": 43,
+        "word": "dan",
+        "startMs": 18426,
+        "endMs": 18625
+      },
+      {
+        "index": 44,
+        "word": "foto",
+        "startMs": 18625,
+        "endMs": 18936
+      },
+      {
+        "index": 45,
+        "word": "lama",
+        "startMs": 18936,
+        "endMs": 19247
+      },
+      {
+        "index": 46,
+        "word": "otomatis",
+        "startMs": 19247,
+        "endMs": 19869
+      },
+      {
+        "index": 47,
+        "word": "terhapus.",
+        "startMs": 19869,
+        "endMs": 20640
+      }
+    ]
+  },
+  "3": {
+    "id": 3,
+    "hasAudio": true,
+    "audioFileName": "audio/modul12/voice3.wav",
+    "durationSeconds": 21.255,
+    "narration": "Di React Native Expo, kita pasang expo-image-picker untuk akses kamera dan galeri. Nah, khusus Expo SDK terbaru, format objek file lama bakal memicu error Unsupported FormDataPart. Solusinya cukup pakai kelas File dari expo-file-system, kirim via FormData tanpa menulis header Content-Type manual, langsung tembus tanpa bug.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Di",
+        "startMs": 0,
+        "endMs": 211
+      },
+      {
+        "index": 1,
+        "word": "React",
+        "startMs": 211,
+        "endMs": 567
+      },
+      {
+        "index": 2,
+        "word": "Native",
+        "startMs": 567,
+        "endMs": 1060
+      },
+      {
+        "index": 3,
+        "word": "Expo,",
+        "startMs": 1060,
+        "endMs": 1523
+      },
+      {
+        "index": 4,
+        "word": "kita",
+        "startMs": 1523,
+        "endMs": 1852
+      },
+      {
+        "index": 5,
+        "word": "pasang",
+        "startMs": 1852,
+        "endMs": 2234
+      },
+      {
+        "index": 6,
+        "word": "expo-image-picker",
+        "startMs": 2234,
+        "endMs": 3465
+      },
+      {
+        "index": 7,
+        "word": "untuk",
+        "startMs": 3465,
+        "endMs": 3820
+      },
+      {
+        "index": 8,
+        "word": "akses",
+        "startMs": 3820,
+        "endMs": 4176
+      },
+      {
+        "index": 9,
+        "word": "kamera",
+        "startMs": 4176,
+        "endMs": 4669
+      },
+      {
+        "index": 10,
+        "word": "dan",
+        "startMs": 4669,
+        "endMs": 4880
+      },
+      {
+        "index": 11,
+        "word": "galeri.",
+        "startMs": 4880,
+        "endMs": 5642
+      },
+      {
+        "index": 12,
+        "word": "Nah,",
+        "startMs": 5642,
+        "endMs": 5988
+      },
+      {
+        "index": 13,
+        "word": "khusus",
+        "startMs": 5988,
+        "endMs": 6370
+      },
+      {
+        "index": 14,
+        "word": "Expo",
+        "startMs": 6370,
+        "endMs": 6699
+      },
+      {
+        "index": 15,
+        "word": "SDK",
+        "startMs": 6699,
+        "endMs": 6910
+      },
+      {
+        "index": 16,
+        "word": "terbaru,",
+        "startMs": 6910,
+        "endMs": 7565
+      },
+      {
+        "index": 17,
+        "word": "format",
+        "startMs": 7565,
+        "endMs": 7947
+      },
+      {
+        "index": 18,
+        "word": "objek",
+        "startMs": 7947,
+        "endMs": 8303
+      },
+      {
+        "index": 19,
+        "word": "file",
+        "startMs": 8303,
+        "endMs": 8631
+      },
+      {
+        "index": 20,
+        "word": "lama",
+        "startMs": 8631,
+        "endMs": 8960
+      },
+      {
+        "index": 21,
+        "word": "bakal",
+        "startMs": 8960,
+        "endMs": 9315
+      },
+      {
+        "index": 22,
+        "word": "memicu",
+        "startMs": 9315,
+        "endMs": 9808
+      },
+      {
+        "index": 23,
+        "word": "error",
+        "startMs": 9808,
+        "endMs": 10164
+      },
+      {
+        "index": 24,
+        "word": "Unsupported",
+        "startMs": 10164,
+        "endMs": 10902
+      },
+      {
+        "index": 25,
+        "word": "FormDataPart.",
+        "startMs": 10902,
+        "endMs": 11936
+      },
+      {
+        "index": 26,
+        "word": "Solusinya",
+        "startMs": 11936,
+        "endMs": 12620
+      },
+      {
+        "index": 27,
+        "word": "cukup",
+        "startMs": 12620,
+        "endMs": 12975
+      },
+      {
+        "index": 28,
+        "word": "pakai",
+        "startMs": 12975,
+        "endMs": 13441
+      },
+      {
+        "index": 29,
+        "word": "kelas",
+        "startMs": 13441,
+        "endMs": 13797
+      },
+      {
+        "index": 30,
+        "word": "File",
+        "startMs": 13797,
+        "endMs": 14125
+      },
+      {
+        "index": 31,
+        "word": "dari",
+        "startMs": 14125,
+        "endMs": 14454
+      },
+      {
+        "index": 32,
+        "word": "expo-file-system,",
+        "startMs": 14454,
+        "endMs": 15571
+      },
+      {
+        "index": 33,
+        "word": "kirim",
+        "startMs": 15571,
+        "endMs": 15927
+      },
+      {
+        "index": 34,
+        "word": "via",
+        "startMs": 15927,
+        "endMs": 16229
+      },
+      {
+        "index": 35,
+        "word": "FormData",
+        "startMs": 16229,
+        "endMs": 16775
+      },
+      {
+        "index": 36,
+        "word": "tanpa",
+        "startMs": 16775,
+        "endMs": 17131
+      },
+      {
+        "index": 37,
+        "word": "menulis",
+        "startMs": 17131,
+        "endMs": 17651
+      },
+      {
+        "index": 38,
+        "word": "header",
+        "startMs": 17651,
+        "endMs": 18144
+      },
+      {
+        "index": 39,
+        "word": "Content-Type",
+        "startMs": 18144,
+        "endMs": 18798
+      },
+      {
+        "index": 40,
+        "word": "manual,",
+        "startMs": 18798,
+        "endMs": 19425
+      },
+      {
+        "index": 41,
+        "word": "langsung",
+        "startMs": 19425,
+        "endMs": 19862
+      },
+      {
+        "index": 42,
+        "word": "tembus",
+        "startMs": 19862,
+        "endMs": 20244
+      },
+      {
+        "index": 43,
+        "word": "tanpa",
+        "startMs": 20244,
+        "endMs": 20600
+      },
+      {
+        "index": 44,
+        "word": "bug.",
+        "startMs": 20600,
+        "endMs": 21080
+      }
+    ]
+  },
+  "4": {
+    "id": 4,
+    "hasAudio": true,
+    "audioFileName": "audio/modul12/voice4.wav",
+    "durationSeconds": 20.426,
+    "narration": "Sekarang kita lihat langsung aplikasi NovinaldiApp saat berjalan. Saat kita ubah nama dan nomor HP lalu tekan Simpan Perubahan Profil, data langsung diperbarui di MySQL dan AsyncStorage. Begitu pindah ke tab Beranda, berkat useFocusEffect, nama terbaru langsung tampil instan tanpa restart aplikasi.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Sekarang",
+        "startMs": 0,
+        "endMs": 574
+      },
+      {
+        "index": 1,
+        "word": "kita",
+        "startMs": 574,
+        "endMs": 919
+      },
+      {
+        "index": 2,
+        "word": "lihat",
+        "startMs": 919,
+        "endMs": 1292
+      },
+      {
+        "index": 3,
+        "word": "langsung",
+        "startMs": 1292,
+        "endMs": 1750
+      },
+      {
+        "index": 4,
+        "word": "aplikasi",
+        "startMs": 1750,
+        "endMs": 2439
+      },
+      {
+        "index": 5,
+        "word": "NovinaldiApp",
+        "startMs": 2439,
+        "endMs": 3358
+      },
+      {
+        "index": 6,
+        "word": "saat",
+        "startMs": 3358,
+        "endMs": 3703
+      },
+      {
+        "index": 7,
+        "word": "berjalan.",
+        "startMs": 3703,
+        "endMs": 4559
+      },
+      {
+        "index": 8,
+        "word": "Saat",
+        "startMs": 4559,
+        "endMs": 4904
+      },
+      {
+        "index": 9,
+        "word": "kita",
+        "startMs": 4904,
+        "endMs": 5249
+      },
+      {
+        "index": 10,
+        "word": "ubah",
+        "startMs": 5249,
+        "endMs": 5594
+      },
+      {
+        "index": 11,
+        "word": "nama",
+        "startMs": 5594,
+        "endMs": 5939
+      },
+      {
+        "index": 12,
+        "word": "dan",
+        "startMs": 5939,
+        "endMs": 6161
+      },
+      {
+        "index": 13,
+        "word": "nomor",
+        "startMs": 6161,
+        "endMs": 6534
+      },
+      {
+        "index": 14,
+        "word": "HP",
+        "startMs": 6534,
+        "endMs": 6756
+      },
+      {
+        "index": 15,
+        "word": "lalu",
+        "startMs": 6756,
+        "endMs": 7101
+      },
+      {
+        "index": 16,
+        "word": "tekan",
+        "startMs": 7101,
+        "endMs": 7474
+      },
+      {
+        "index": 17,
+        "word": "Simpan",
+        "startMs": 7474,
+        "endMs": 7875
+      },
+      {
+        "index": 18,
+        "word": "Perubahan",
+        "startMs": 7875,
+        "endMs": 8593
+      },
+      {
+        "index": 19,
+        "word": "Profil,",
+        "startMs": 8593,
+        "endMs": 9136
+      },
+      {
+        "index": 20,
+        "word": "data",
+        "startMs": 9136,
+        "endMs": 9480
+      },
+      {
+        "index": 21,
+        "word": "langsung",
+        "startMs": 9480,
+        "endMs": 9938
+      },
+      {
+        "index": 22,
+        "word": "diperbarui",
+        "startMs": 9938,
+        "endMs": 10801
+      },
+      {
+        "index": 23,
+        "word": "di",
+        "startMs": 10801,
+        "endMs": 11022
+      },
+      {
+        "index": 24,
+        "word": "MySQL",
+        "startMs": 11022,
+        "endMs": 11244
+      },
+      {
+        "index": 25,
+        "word": "dan",
+        "startMs": 11244,
+        "endMs": 11466
+      },
+      {
+        "index": 26,
+        "word": "AsyncStorage.",
+        "startMs": 11466,
+        "endMs": 12551
+      },
+      {
+        "index": 27,
+        "word": "Begitu",
+        "startMs": 12551,
+        "endMs": 13069
+      },
+      {
+        "index": 28,
+        "word": "pindah",
+        "startMs": 13069,
+        "endMs": 13470
+      },
+      {
+        "index": 29,
+        "word": "ke",
+        "startMs": 13470,
+        "endMs": 13692
+      },
+      {
+        "index": 30,
+        "word": "tab",
+        "startMs": 13692,
+        "endMs": 13914
+      },
+      {
+        "index": 31,
+        "word": "Beranda,",
+        "startMs": 13914,
+        "endMs": 14600
+      },
+      {
+        "index": 32,
+        "word": "berkat",
+        "startMs": 14600,
+        "endMs": 15002
+      },
+      {
+        "index": 33,
+        "word": "useFocusEffect,",
+        "startMs": 15002,
+        "endMs": 16234
+      },
+      {
+        "index": 34,
+        "word": "nama",
+        "startMs": 16234,
+        "endMs": 16579
+      },
+      {
+        "index": 35,
+        "word": "terbaru",
+        "startMs": 16579,
+        "endMs": 17125
+      },
+      {
+        "index": 36,
+        "word": "langsung",
+        "startMs": 17125,
+        "endMs": 17582
+      },
+      {
+        "index": 37,
+        "word": "tampil",
+        "startMs": 17582,
+        "endMs": 17984
+      },
+      {
+        "index": 38,
+        "word": "instan",
+        "startMs": 17984,
+        "endMs": 18385
+      },
+      {
+        "index": 39,
+        "word": "tanpa",
+        "startMs": 18385,
+        "endMs": 18758
+      },
+      {
+        "index": 40,
+        "word": "restart",
+        "startMs": 18758,
+        "endMs": 19188
+      },
+      {
+        "index": 41,
+        "word": "aplikasi.",
+        "startMs": 19188,
+        "endMs": 20160
+      }
+    ]
+  },
+  "5": {
+    "id": 5,
+    "hasAudio": true,
+    "audioFileName": "audio/modul12/voice5.wav",
+    "durationSeconds": 19.039,
+    "narration": "Lanjut ke tab Ganti Sandi, server memverifikasi kata sandi lama sebelum menyimpan yang baru agar akun tetap aman. Lalu saat kita tekan Kamera atau Galeri dan pilih foto, dalam sekejap server mengonversinya jadi WebP ringan dan foto profil langsung tampil tajam di layar HP.",
+    "words": [
+      {
+        "index": 0,
+        "word": "Lanjut",
+        "startMs": 0,
+        "endMs": 418
+      },
+      {
+        "index": 1,
+        "word": "ke",
+        "startMs": 418,
+        "endMs": 648
+      },
+      {
+        "index": 2,
+        "word": "tab",
+        "startMs": 648,
+        "endMs": 879
+      },
+      {
+        "index": 3,
+        "word": "Ganti",
+        "startMs": 879,
+        "endMs": 1267
+      },
+      {
+        "index": 4,
+        "word": "Sandi,",
+        "startMs": 1267,
+        "endMs": 1802
+      },
+      {
+        "index": 5,
+        "word": "server",
+        "startMs": 1802,
+        "endMs": 2220
+      },
+      {
+        "index": 6,
+        "word": "memverifikasi",
+        "startMs": 2220,
+        "endMs": 3326
+      },
+      {
+        "index": 7,
+        "word": "kata",
+        "startMs": 3326,
+        "endMs": 3684
+      },
+      {
+        "index": 8,
+        "word": "sandi",
+        "startMs": 3684,
+        "endMs": 4073
+      },
+      {
+        "index": 9,
+        "word": "lama",
+        "startMs": 4073,
+        "endMs": 4431
+      },
+      {
+        "index": 10,
+        "word": "sebelum",
+        "startMs": 4431,
+        "endMs": 4999
+      },
+      {
+        "index": 11,
+        "word": "menyimpan",
+        "startMs": 4999,
+        "endMs": 5625
+      },
+      {
+        "index": 12,
+        "word": "yang",
+        "startMs": 5625,
+        "endMs": 5863
+      },
+      {
+        "index": 13,
+        "word": "baru",
+        "startMs": 5863,
+        "endMs": 6222
+      },
+      {
+        "index": 14,
+        "word": "agar",
+        "startMs": 6222,
+        "endMs": 6581
+      },
+      {
+        "index": 15,
+        "word": "akun",
+        "startMs": 6581,
+        "endMs": 6940
+      },
+      {
+        "index": 16,
+        "word": "tetap",
+        "startMs": 6940,
+        "endMs": 7328
+      },
+      {
+        "index": 17,
+        "word": "aman.",
+        "startMs": 7328,
+        "endMs": 7980
+      },
+      {
+        "index": 18,
+        "word": "Lalu",
+        "startMs": 7980,
+        "endMs": 8339
+      },
+      {
+        "index": 19,
+        "word": "saat",
+        "startMs": 8339,
+        "endMs": 8698
+      },
+      {
+        "index": 20,
+        "word": "kita",
+        "startMs": 8698,
+        "endMs": 9057
+      },
+      {
+        "index": 21,
+        "word": "tekan",
+        "startMs": 9057,
+        "endMs": 9445
+      },
+      {
+        "index": 22,
+        "word": "Kamera",
+        "startMs": 9445,
+        "endMs": 9983
+      },
+      {
+        "index": 23,
+        "word": "atau",
+        "startMs": 9983,
+        "endMs": 10462
+      },
+      {
+        "index": 24,
+        "word": "Galeri",
+        "startMs": 10462,
+        "endMs": 11001
+      },
+      {
+        "index": 25,
+        "word": "dan",
+        "startMs": 11001,
+        "endMs": 11231
+      },
+      {
+        "index": 26,
+        "word": "pilih",
+        "startMs": 11231,
+        "endMs": 11620
+      },
+      {
+        "index": 27,
+        "word": "foto,",
+        "startMs": 11620,
+        "endMs": 12125
+      },
+      {
+        "index": 28,
+        "word": "dalam",
+        "startMs": 12125,
+        "endMs": 12513
+      },
+      {
+        "index": 29,
+        "word": "sekejap",
+        "startMs": 12513,
+        "endMs": 13081
+      },
+      {
+        "index": 30,
+        "word": "server",
+        "startMs": 13081,
+        "endMs": 13498
+      },
+      {
+        "index": 31,
+        "word": "mengonversinya",
+        "startMs": 13498,
+        "endMs": 14513
+      },
+      {
+        "index": 32,
+        "word": "jadi",
+        "startMs": 14513,
+        "endMs": 14872
+      },
+      {
+        "index": 33,
+        "word": "WebP",
+        "startMs": 14872,
+        "endMs": 15110
+      },
+      {
+        "index": 34,
+        "word": "ringan",
+        "startMs": 15110,
+        "endMs": 15527
+      },
+      {
+        "index": 35,
+        "word": "dan",
+        "startMs": 15527,
+        "endMs": 15758
+      },
+      {
+        "index": 36,
+        "word": "foto",
+        "startMs": 15758,
+        "endMs": 16117
+      },
+      {
+        "index": 37,
+        "word": "profil",
+        "startMs": 16117,
+        "endMs": 16535
+      },
+      {
+        "index": 38,
+        "word": "langsung",
+        "startMs": 16535,
+        "endMs": 17011
+      },
+      {
+        "index": 39,
+        "word": "tampil",
+        "startMs": 17011,
+        "endMs": 17428
+      },
+      {
+        "index": 40,
+        "word": "tajam",
+        "startMs": 17428,
+        "endMs": 17817
+      },
+      {
+        "index": 41,
+        "word": "di",
+        "startMs": 17817,
+        "endMs": 18047
+      },
+      {
+        "index": 42,
+        "word": "layar",
+        "startMs": 18047,
+        "endMs": 18435
+      },
+      {
+        "index": 43,
+        "word": "HP.",
+        "startMs": 18435,
+        "endMs": 18960
+      }
+    ]
+  },
+  "6": {
+    "id": 6,
+    "hasAudio": true,
+    "audioFileName": "audio/modul12/voice6.wav",
+    "durationSeconds": 15.438,
+    "narration": "Sebelum praktik, pastikan tiga hal: storage link aktif, batas upload php ini minimal delapan megabyte, dan pakai expo-file-system untuk FormData. Selamat mempraktikkan Modul 12, terus eksplorasi, dan sampai jumpa di modul berikutnya!",
+    "words": [
+      {
+        "index": 0,
+        "word": "Sebelum",
+        "startMs": 0,
+        "endMs": 520
+      },
+      {
+        "index": 1,
+        "word": "praktik,",
+        "startMs": 520,
+        "endMs": 1063
+      },
+      {
+        "index": 2,
+        "word": "pastikan",
+        "startMs": 1063,
+        "endMs": 1610
+      },
+      {
+        "index": 3,
+        "word": "tiga",
+        "startMs": 1610,
+        "endMs": 1938
+      },
+      {
+        "index": 4,
+        "word": "hal:",
+        "startMs": 1938,
+        "endMs": 2284
+      },
+      {
+        "index": 5,
+        "word": "storage",
+        "startMs": 2284,
+        "endMs": 2803
+      },
+      {
+        "index": 6,
+        "word": "link",
+        "startMs": 2803,
+        "endMs": 3021
+      },
+      {
+        "index": 7,
+        "word": "aktif,",
+        "startMs": 3021,
+        "endMs": 3511
+      },
+      {
+        "index": 8,
+        "word": "batas",
+        "startMs": 3511,
+        "endMs": 3866
+      },
+      {
+        "index": 9,
+        "word": "upload",
+        "startMs": 3866,
+        "endMs": 4359
+      },
+      {
+        "index": 10,
+        "word": "php",
+        "startMs": 4359,
+        "endMs": 4570
+      },
+      {
+        "index": 11,
+        "word": "ini",
+        "startMs": 4570,
+        "endMs": 4872
+      },
+      {
+        "index": 12,
+        "word": "minimal",
+        "startMs": 4872,
+        "endMs": 5391
+      },
+      {
+        "index": 13,
+        "word": "delapan",
+        "startMs": 5391,
+        "endMs": 5911
+      },
+      {
+        "index": 14,
+        "word": "megabyte,",
+        "startMs": 5911,
+        "endMs": 6592
+      },
+      {
+        "index": 15,
+        "word": "dan",
+        "startMs": 6592,
+        "endMs": 6803
+      },
+      {
+        "index": 16,
+        "word": "pakai",
+        "startMs": 6803,
+        "endMs": 7269
+      },
+      {
+        "index": 17,
+        "word": "expo-file-system",
+        "startMs": 7269,
+        "endMs": 8251
+      },
+      {
+        "index": 18,
+        "word": "untuk",
+        "startMs": 8251,
+        "endMs": 8607
+      },
+      {
+        "index": 19,
+        "word": "FormData.",
+        "startMs": 8607,
+        "endMs": 9422
+      },
+      {
+        "index": 20,
+        "word": "Selamat",
+        "startMs": 9422,
+        "endMs": 9942
+      },
+      {
+        "index": 21,
+        "word": "mempraktikkan",
+        "startMs": 9942,
+        "endMs": 10733
+      },
+      {
+        "index": 22,
+        "word": "Modul",
+        "startMs": 10733,
+        "endMs": 11088
+      },
+      {
+        "index": 23,
+        "word": "12,",
+        "startMs": 11088,
+        "endMs": 11434
+      },
+      {
+        "index": 24,
+        "word": "terus",
+        "startMs": 11434,
+        "endMs": 11789
+      },
+      {
+        "index": 25,
+        "word": "eksplorasi,",
+        "startMs": 11789,
+        "endMs": 12635
+      },
+      {
+        "index": 26,
+        "word": "dan",
+        "startMs": 12635,
+        "endMs": 12846
+      },
+      {
+        "index": 27,
+        "word": "sampai",
+        "startMs": 12846,
+        "endMs": 13338
+      },
+      {
+        "index": 28,
+        "word": "jumpa",
+        "startMs": 13338,
+        "endMs": 13694
+      },
+      {
+        "index": 29,
+        "word": "di",
+        "startMs": 13694,
+        "endMs": 13905
+      },
+      {
+        "index": 30,
+        "word": "modul",
+        "startMs": 13905,
+        "endMs": 14260
+      },
+      {
+        "index": 31,
+        "word": "berikutnya!",
+        "startMs": 14260,
+        "endMs": 15240
+      }
+    ]
+  }
+}
