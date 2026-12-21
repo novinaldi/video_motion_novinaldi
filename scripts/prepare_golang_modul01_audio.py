@@ -6,9 +6,9 @@ import re
 import struct
 import subprocess
 import wave
-from PIL import Image
+import zlib
 
-BASE_DIR = r"F:\video_remotion"
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIO_DIR = os.path.join(BASE_DIR, "public", "audio", "golang_modul01")
 IMG_DIR = os.path.join(BASE_DIR, "public", "images", "golang_modul01")
 OUT_SUBTITLES = os.path.join(
@@ -178,18 +178,37 @@ def build_sfx_assets() -> None:
 def build_paper_grain() -> str:
     os.makedirs(IMG_DIR, exist_ok=True)
     path = os.path.join(IMG_DIR, "paper_grain.png")
+    if os.path.exists(path) and os.path.getsize(path) > 0:
+        return path
+
     w, h = 256, 256
     random.seed(1309)
-    img = Image.new("RGBA", (w, h))
-    px = img.load()
+    raw = bytearray()
     for y in range(h):
+        raw.append(0)
         for x in range(w):
             v = random.randint(190, 244)
             a = random.randint(8, 22)
             if (x + y * 5) % 19 == 0:
                 a = min(34, a + 9)
-            px[x, y] = (v, max(0, v - 5), max(0, v - 12), a)
-    img.save(path, "PNG")
+            raw.extend((v, max(0, v - 5), max(0, v - 12), a))
+
+    def png_chunk(tag: bytes, data: bytes) -> bytes:
+        return (
+            struct.pack(">I", len(data))
+            + tag
+            + data
+            + struct.pack(">I", zlib.crc32(tag + data) & 0xFFFFFFFF)
+        )
+
+    png_bytes = (
+        b"\x89PNG\r\n\x1a\n"
+        + png_chunk(b"IHDR", struct.pack(">IIBBBBB", w, h, 8, 6, 0, 0, 0))
+        + png_chunk(b"IDAT", zlib.compress(bytes(raw), 9))
+        + png_chunk(b"IEND", b"")
+    )
+    with open(path, "wb") as f:
+        f.write(png_bytes)
     return path
 
 
