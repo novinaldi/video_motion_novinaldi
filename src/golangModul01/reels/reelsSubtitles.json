@@ -1,0 +1,723 @@
+{
+  "totalAudioSeconds": 57.76,
+  "scenes": {
+    "1": {
+      "id": 1,
+      "audioFile": "audio/golang_modul01/reels/reels_1.mp3",
+      "durationSeconds": 7.55,
+      "text": "Halo, ketemu kembali bersama saya Novinaldi. Kita coba belajar yuk bahasa pemrograman Go di Modul 01.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Halo,",
+          "startMs": 220,
+          "endMs": 682
+        },
+        {
+          "index": 1,
+          "word": "ketemu",
+          "startMs": 682,
+          "endMs": 1131
+        },
+        {
+          "index": 2,
+          "word": "kembali",
+          "startMs": 1131,
+          "endMs": 1641
+        },
+        {
+          "index": 3,
+          "word": "bersama",
+          "startMs": 1641,
+          "endMs": 2150
+        },
+        {
+          "index": 4,
+          "word": "saya",
+          "startMs": 2150,
+          "endMs": 2480
+        },
+        {
+          "index": 5,
+          "word": "Novinaldi.",
+          "startMs": 2480,
+          "endMs": 3361
+        },
+        {
+          "index": 6,
+          "word": "Kita",
+          "startMs": 3361,
+          "endMs": 3691
+        },
+        {
+          "index": 7,
+          "word": "coba",
+          "startMs": 3691,
+          "endMs": 4021
+        },
+        {
+          "index": 8,
+          "word": "belajar",
+          "startMs": 4021,
+          "endMs": 4530
+        },
+        {
+          "index": 9,
+          "word": "yuk",
+          "startMs": 4530,
+          "endMs": 4800
+        },
+        {
+          "index": 10,
+          "word": "bahasa",
+          "startMs": 4800,
+          "endMs": 5250
+        },
+        {
+          "index": 11,
+          "word": "pemrograman",
+          "startMs": 5250,
+          "endMs": 5999
+        },
+        {
+          "index": 12,
+          "word": "Go",
+          "startMs": 5999,
+          "endMs": 6209
+        },
+        {
+          "index": 13,
+          "word": "di",
+          "startMs": 6209,
+          "endMs": 6419
+        },
+        {
+          "index": 14,
+          "word": "Modul",
+          "startMs": 6419,
+          "endMs": 6808
+        },
+        {
+          "index": 15,
+          "word": "01.",
+          "startMs": 6808,
+          "endMs": 7270
+        }
+      ]
+    },
+    "2": {
+      "id": 2,
+      "audioFile": "audio/golang_modul01/reels/reels_2.mp3",
+      "durationSeconds": 16.1,
+      "text": "Jika teman-teman sudah terbiasa membangun aplikasi dengan PHP dan Laravel, sebenarnya kalian sudah memiliki modal besar. Kita sudah paham alur HTTP Request dan Response, Routing, Middleware, ORM, MVC, serta konsep OOP.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Jika",
+          "startMs": 220,
+          "endMs": 567
+        },
+        {
+          "index": 1,
+          "word": "teman-teman",
+          "startMs": 567,
+          "endMs": 1293
+        },
+        {
+          "index": 2,
+          "word": "sudah",
+          "startMs": 1293,
+          "endMs": 1704
+        },
+        {
+          "index": 3,
+          "word": "terbiasa",
+          "startMs": 1704,
+          "endMs": 2303
+        },
+        {
+          "index": 4,
+          "word": "membangun",
+          "startMs": 2303,
+          "endMs": 2966
+        },
+        {
+          "index": 5,
+          "word": "aplikasi",
+          "startMs": 2966,
+          "endMs": 3566
+        },
+        {
+          "index": 6,
+          "word": "dengan",
+          "startMs": 3566,
+          "endMs": 4040
+        },
+        {
+          "index": 7,
+          "word": "PHP",
+          "startMs": 4040,
+          "endMs": 4324
+        },
+        {
+          "index": 8,
+          "word": "dan",
+          "startMs": 4324,
+          "endMs": 4608
+        },
+        {
+          "index": 9,
+          "word": "Laravel,",
+          "startMs": 4608,
+          "endMs": 5283
+        },
+        {
+          "index": 10,
+          "word": "sebenarnya",
+          "startMs": 5283,
+          "endMs": 6009
+        },
+        {
+          "index": 11,
+          "word": "kalian",
+          "startMs": 6009,
+          "endMs": 6483
+        },
+        {
+          "index": 12,
+          "word": "sudah",
+          "startMs": 6483,
+          "endMs": 6893
+        },
+        {
+          "index": 13,
+          "word": "memiliki",
+          "startMs": 6893,
+          "endMs": 7493
+        },
+        {
+          "index": 14,
+          "word": "modal",
+          "startMs": 7493,
+          "endMs": 7903
+        },
+        {
+          "index": 15,
+          "word": "besar.",
+          "startMs": 7903,
+          "endMs": 8579
+        },
+        {
+          "index": 16,
+          "word": "Kita",
+          "startMs": 8579,
+          "endMs": 8926
+        },
+        {
+          "index": 17,
+          "word": "sudah",
+          "startMs": 8926,
+          "endMs": 9336
+        },
+        {
+          "index": 18,
+          "word": "paham",
+          "startMs": 9336,
+          "endMs": 9747
+        },
+        {
+          "index": 19,
+          "word": "alur",
+          "startMs": 9747,
+          "endMs": 10094
+        },
+        {
+          "index": 20,
+          "word": "HTTP",
+          "startMs": 10094,
+          "endMs": 10441
+        },
+        {
+          "index": 21,
+          "word": "Request",
+          "startMs": 10441,
+          "endMs": 10978
+        },
+        {
+          "index": 22,
+          "word": "dan",
+          "startMs": 10978,
+          "endMs": 11262
+        },
+        {
+          "index": 23,
+          "word": "Response,",
+          "startMs": 11262,
+          "endMs": 12000
+        },
+        {
+          "index": 24,
+          "word": "Routing,",
+          "startMs": 12000,
+          "endMs": 12676
+        },
+        {
+          "index": 25,
+          "word": "Middleware,",
+          "startMs": 12676,
+          "endMs": 13541
+        },
+        {
+          "index": 26,
+          "word": "ORM,",
+          "startMs": 13541,
+          "endMs": 13964
+        },
+        {
+          "index": 27,
+          "word": "MVC,",
+          "startMs": 13964,
+          "endMs": 14387
+        },
+        {
+          "index": 28,
+          "word": "serta",
+          "startMs": 14387,
+          "endMs": 14797
+        },
+        {
+          "index": 29,
+          "word": "konsep",
+          "startMs": 14797,
+          "endMs": 15271
+        },
+        {
+          "index": 30,
+          "word": "OOP.",
+          "startMs": 15271,
+          "endMs": 15820
+        }
+      ]
+    },
+    "3": {
+      "id": 3,
+      "audioFile": "audio/golang_modul01/reels/reels_3.mp3",
+      "durationSeconds": 12.6,
+      "text": "Sekarang kita siapkan editor kode. Rekomendasi utama pada modul ini adalah Zed IDE karena sangat cepat dan sudah memiliki integrasi Language Server Protocol untuk Go secara bawaan.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Sekarang",
+          "startMs": 220,
+          "endMs": 792
+        },
+        {
+          "index": 1,
+          "word": "kita",
+          "startMs": 792,
+          "endMs": 1123
+        },
+        {
+          "index": 2,
+          "word": "siapkan",
+          "startMs": 1123,
+          "endMs": 1635
+        },
+        {
+          "index": 3,
+          "word": "editor",
+          "startMs": 1635,
+          "endMs": 2087
+        },
+        {
+          "index": 4,
+          "word": "kode.",
+          "startMs": 2087,
+          "endMs": 2671
+        },
+        {
+          "index": 5,
+          "word": "Rekomendasi",
+          "startMs": 2671,
+          "endMs": 3424
+        },
+        {
+          "index": 6,
+          "word": "utama",
+          "startMs": 3424,
+          "endMs": 3816
+        },
+        {
+          "index": 7,
+          "word": "pada",
+          "startMs": 3816,
+          "endMs": 4147
+        },
+        {
+          "index": 8,
+          "word": "modul",
+          "startMs": 4147,
+          "endMs": 4538
+        },
+        {
+          "index": 9,
+          "word": "ini",
+          "startMs": 4538,
+          "endMs": 4809
+        },
+        {
+          "index": 10,
+          "word": "adalah",
+          "startMs": 4809,
+          "endMs": 5261
+        },
+        {
+          "index": 11,
+          "word": "Zed",
+          "startMs": 5261,
+          "endMs": 5532
+        },
+        {
+          "index": 12,
+          "word": "IDE",
+          "startMs": 5532,
+          "endMs": 5803
+        },
+        {
+          "index": 13,
+          "word": "karena",
+          "startMs": 5803,
+          "endMs": 6255
+        },
+        {
+          "index": 14,
+          "word": "sangat",
+          "startMs": 6255,
+          "endMs": 6707
+        },
+        {
+          "index": 15,
+          "word": "cepat",
+          "startMs": 6707,
+          "endMs": 7098
+        },
+        {
+          "index": 16,
+          "word": "dan",
+          "startMs": 7098,
+          "endMs": 7369
+        },
+        {
+          "index": 17,
+          "word": "sudah",
+          "startMs": 7369,
+          "endMs": 7761
+        },
+        {
+          "index": 18,
+          "word": "memiliki",
+          "startMs": 7761,
+          "endMs": 8333
+        },
+        {
+          "index": 19,
+          "word": "integrasi",
+          "startMs": 8333,
+          "endMs": 8965
+        },
+        {
+          "index": 20,
+          "word": "Language",
+          "startMs": 8965,
+          "endMs": 9537
+        },
+        {
+          "index": 21,
+          "word": "Server",
+          "startMs": 9537,
+          "endMs": 9989
+        },
+        {
+          "index": 22,
+          "word": "Protocol",
+          "startMs": 9989,
+          "endMs": 10561
+        },
+        {
+          "index": 23,
+          "word": "untuk",
+          "startMs": 10561,
+          "endMs": 10953
+        },
+        {
+          "index": 24,
+          "word": "Go",
+          "startMs": 10953,
+          "endMs": 11164
+        },
+        {
+          "index": 25,
+          "word": "secara",
+          "startMs": 11164,
+          "endMs": 11615
+        },
+        {
+          "index": 26,
+          "word": "bawaan.",
+          "startMs": 11615,
+          "endMs": 12320
+        }
+      ]
+    },
+    "4": {
+      "id": 4,
+      "audioFile": "audio/golang_modul01/reels/reels_4.mp3",
+      "durationSeconds": 12.9,
+      "text": "Terakhir, coba kompilasi menjadi aplikasi mandiri dengan mengetik go build, lalu jalankan hasilnya menggunakan perintah titik backslash latihan-hello.exe.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Terakhir,",
+          "startMs": 220,
+          "endMs": 1086
+        },
+        {
+          "index": 1,
+          "word": "coba",
+          "startMs": 1086,
+          "endMs": 1493
+        },
+        {
+          "index": 2,
+          "word": "kompilasi",
+          "startMs": 1493,
+          "endMs": 2269
+        },
+        {
+          "index": 3,
+          "word": "menjadi",
+          "startMs": 2269,
+          "endMs": 2898
+        },
+        {
+          "index": 4,
+          "word": "aplikasi",
+          "startMs": 2898,
+          "endMs": 3601
+        },
+        {
+          "index": 5,
+          "word": "mandiri",
+          "startMs": 3601,
+          "endMs": 4230
+        },
+        {
+          "index": 6,
+          "word": "dengan",
+          "startMs": 4230,
+          "endMs": 4785
+        },
+        {
+          "index": 7,
+          "word": "mengetik",
+          "startMs": 4785,
+          "endMs": 5488
+        },
+        {
+          "index": 8,
+          "word": "go",
+          "startMs": 5488,
+          "endMs": 5747
+        },
+        {
+          "index": 9,
+          "word": "build,",
+          "startMs": 5747,
+          "endMs": 6390
+        },
+        {
+          "index": 10,
+          "word": "lalu",
+          "startMs": 6390,
+          "endMs": 6797
+        },
+        {
+          "index": 11,
+          "word": "jalankan",
+          "startMs": 6797,
+          "endMs": 7500
+        },
+        {
+          "index": 12,
+          "word": "hasilnya",
+          "startMs": 7500,
+          "endMs": 8203
+        },
+        {
+          "index": 13,
+          "word": "menggunakan",
+          "startMs": 8203,
+          "endMs": 9128
+        },
+        {
+          "index": 14,
+          "word": "perintah",
+          "startMs": 9128,
+          "endMs": 9831
+        },
+        {
+          "index": 15,
+          "word": "titik",
+          "startMs": 9831,
+          "endMs": 10312
+        },
+        {
+          "index": 16,
+          "word": "backslash",
+          "startMs": 10312,
+          "endMs": 11088
+        },
+        {
+          "index": 17,
+          "word": "latihan-hello.exe.",
+          "startMs": 11088,
+          "endMs": 12620
+        }
+      ]
+    },
+    "5": {
+      "id": 5,
+      "audioFile": "audio/golang_modul01/reels/reels_5.mp3",
+      "durationSeconds": 8.61,
+      "text": "Saya Novinaldi, terima kasih sudah belajar bersama, terus praktikkan langsung dengan profil Anda sendiri, dan sampai jumpa pada modul Go berikutnya!",
+      "words": [
+        {
+          "index": 0,
+          "word": "Saya",
+          "startMs": 220,
+          "endMs": 488
+        },
+        {
+          "index": 1,
+          "word": "Novinaldi,",
+          "startMs": 488,
+          "endMs": 1108
+        },
+        {
+          "index": 2,
+          "word": "terima",
+          "startMs": 1108,
+          "endMs": 1473
+        },
+        {
+          "index": 3,
+          "word": "kasih",
+          "startMs": 1473,
+          "endMs": 1790
+        },
+        {
+          "index": 4,
+          "word": "sudah",
+          "startMs": 1790,
+          "endMs": 2107
+        },
+        {
+          "index": 5,
+          "word": "belajar",
+          "startMs": 2107,
+          "endMs": 2522
+        },
+        {
+          "index": 6,
+          "word": "bersama,",
+          "startMs": 2522,
+          "endMs": 3044
+        },
+        {
+          "index": 7,
+          "word": "terus",
+          "startMs": 3044,
+          "endMs": 3361
+        },
+        {
+          "index": 8,
+          "word": "praktikkan",
+          "startMs": 3361,
+          "endMs": 3921
+        },
+        {
+          "index": 9,
+          "word": "langsung",
+          "startMs": 3921,
+          "endMs": 4385
+        },
+        {
+          "index": 10,
+          "word": "dengan",
+          "startMs": 4385,
+          "endMs": 4750
+        },
+        {
+          "index": 11,
+          "word": "profil",
+          "startMs": 4750,
+          "endMs": 5116
+        },
+        {
+          "index": 12,
+          "word": "Anda",
+          "startMs": 5116,
+          "endMs": 5384
+        },
+        {
+          "index": 13,
+          "word": "sendiri,",
+          "startMs": 5384,
+          "endMs": 5906
+        },
+        {
+          "index": 14,
+          "word": "dan",
+          "startMs": 5906,
+          "endMs": 6126
+        },
+        {
+          "index": 15,
+          "word": "sampai",
+          "startMs": 6126,
+          "endMs": 6491
+        },
+        {
+          "index": 16,
+          "word": "jumpa",
+          "startMs": 6491,
+          "endMs": 6808
+        },
+        {
+          "index": 17,
+          "word": "pada",
+          "startMs": 6808,
+          "endMs": 7077
+        },
+        {
+          "index": 18,
+          "word": "modul",
+          "startMs": 7077,
+          "endMs": 7394
+        },
+        {
+          "index": 19,
+          "word": "Go",
+          "startMs": 7394,
+          "endMs": 7564
+        },
+        {
+          "index": 20,
+          "word": "berikutnya!",
+          "startMs": 7564,
+          "endMs": 8330
+        }
+      ]
+    }
+  }
+}

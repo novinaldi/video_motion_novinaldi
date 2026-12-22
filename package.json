@@ -18,7 +18,12 @@
     "prepare:golang-audio": "python scripts/prepare_golang_modul01_audio.py",
     "dev:golang-modul01": "remotion studio src/golangModul01/index.tsx",
     "render:golang-modul01": "npm run check:golang-audio && remotion render src/golangModul01/index.tsx GolangModul01Tutorial out/golang-modul01.mp4",
-    "still:golang-modul01": "remotion still src/golangModul01/index.tsx GolangModul01Tutorial out/golang-modul01-preview.png --frame=90"
+    "still:golang-modul01": "remotion still src/golangModul01/index.tsx GolangModul01Tutorial out/golang-modul01-preview.png --frame=90",
+    "prepare:golang-reels": "python scripts/prepare_golang_reels_audio.py",
+    "render:golang-reels": "remotion render src/golangModul01/index.tsx GolangModul01Reels out/golang-modul01-reels-9x16.mp4",
+    "still:golang-reels": "remotion still src/golangModul01/index.tsx GolangModul01Reels out/golang-modul01-reels-preview.png --frame=90",
+    "thumbnail:golang-modul01": "remotion still src/golangModul01/index.tsx GolangModul01Thumbnail out/thumbnail-golang-modul01-16x9.png --frame=0",
+    "thumbnail:golang-reels": "remotion still src/golangModul01/index.tsx GolangModul01Thumbnail9x16 out/thumbnail-golang-modul01-9x16.png --frame=0"
   },
   "keywords": [
     "remotion",
