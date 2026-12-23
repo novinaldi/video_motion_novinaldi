@@ -300,6 +300,15 @@ import {
   defaultM2Props,
   m2TotalFrames,
 } from "./golangModul02/metadata";
+import { GolangModul02ReelsVideo } from "./golangModul02/reels/GolangModul02ReelsVideo";
+import {
+  M2_REELS_FPS,
+  M2_REELS_HEIGHT,
+  M2_REELS_WIDTH,
+  calculateM2ReelsMetadata,
+  defaultM2ReelsProps,
+  m2ReelsTotalFrames,
+} from "./golangModul02/reels/reelsMetadata";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -313,6 +322,16 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={m2TotalFrames(defaultM2Props)}
         defaultProps={defaultM2Props}
         calculateMetadata={calculateM2Metadata}
+      />
+      <Composition
+        id="GolangModul02Reels"
+        component={GolangModul02ReelsVideo}
+        width={M2_REELS_WIDTH}
+        height={M2_REELS_HEIGHT}
+        fps={M2_REELS_FPS}
+        durationInFrames={m2ReelsTotalFrames(defaultM2ReelsProps)}
+        defaultProps={defaultM2ReelsProps}
+        calculateMetadata={calculateM2ReelsMetadata}
       />
       <Composition
         id="GolangModul01Tutorial"

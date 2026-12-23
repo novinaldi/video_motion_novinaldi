@@ -1,0 +1,753 @@
+{
+  "totalAudioSeconds": 50.16,
+  "scenes": {
+    "1": {
+      "id": 1,
+      "audioFile": "audio/golang_modul02/reels/reels_1.mp3",
+      "durationSeconds": 8.95,
+      "text": "Halo, ketemu kembali bersama saya Novinaldi. Sekarang di Modul 02, kita masuk ke fondasi inti bahasa pemrograman Go.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Halo,",
+          "startMs": 200,
+          "endMs": 685
+        },
+        {
+          "index": 1,
+          "word": "ketemu",
+          "startMs": 685,
+          "endMs": 1157
+        },
+        {
+          "index": 2,
+          "word": "kembali",
+          "startMs": 1157,
+          "endMs": 1693
+        },
+        {
+          "index": 3,
+          "word": "bersama",
+          "startMs": 1693,
+          "endMs": 2228
+        },
+        {
+          "index": 4,
+          "word": "saya",
+          "startMs": 2228,
+          "endMs": 2574
+        },
+        {
+          "index": 5,
+          "word": "Novinaldi.",
+          "startMs": 2574,
+          "endMs": 3500
+        },
+        {
+          "index": 6,
+          "word": "Sekarang",
+          "startMs": 3500,
+          "endMs": 4099
+        },
+        {
+          "index": 7,
+          "word": "di",
+          "startMs": 4099,
+          "endMs": 4319
+        },
+        {
+          "index": 8,
+          "word": "Modul",
+          "startMs": 4319,
+          "endMs": 4728
+        },
+        {
+          "index": 9,
+          "word": "02,",
+          "startMs": 4728,
+          "endMs": 5087
+        },
+        {
+          "index": 10,
+          "word": "kita",
+          "startMs": 5087,
+          "endMs": 5434
+        },
+        {
+          "index": 11,
+          "word": "masuk",
+          "startMs": 5434,
+          "endMs": 5843
+        },
+        {
+          "index": 12,
+          "word": "ke",
+          "startMs": 5843,
+          "endMs": 6064
+        },
+        {
+          "index": 13,
+          "word": "fondasi",
+          "startMs": 6064,
+          "endMs": 6599
+        },
+        {
+          "index": 14,
+          "word": "inti",
+          "startMs": 6599,
+          "endMs": 6945
+        },
+        {
+          "index": 15,
+          "word": "bahasa",
+          "startMs": 6945,
+          "endMs": 7418
+        },
+        {
+          "index": 16,
+          "word": "pemrograman",
+          "startMs": 7418,
+          "endMs": 8205
+        },
+        {
+          "index": 17,
+          "word": "Go.",
+          "startMs": 8205,
+          "endMs": 8690
+        }
+      ]
+    },
+    "2": {
+      "id": 2,
+      "audioFile": "audio/golang_modul02/reels/reels_2.mp3",
+      "durationSeconds": 11.3,
+      "text": "Dua perbedaan visual yang langsung terasa saat pindah dari PHP ke Go adalah Go tidak memakai simbol dolar di depan nama variabel, dan tidak memakai titik koma di akhir baris.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Dua",
+          "startMs": 200,
+          "endMs": 451
+        },
+        {
+          "index": 1,
+          "word": "perbedaan",
+          "startMs": 451,
+          "endMs": 1036
+        },
+        {
+          "index": 2,
+          "word": "visual",
+          "startMs": 1036,
+          "endMs": 1455
+        },
+        {
+          "index": 3,
+          "word": "yang",
+          "startMs": 1455,
+          "endMs": 1761
+        },
+        {
+          "index": 4,
+          "word": "langsung",
+          "startMs": 1761,
+          "endMs": 2291
+        },
+        {
+          "index": 5,
+          "word": "terasa",
+          "startMs": 2291,
+          "endMs": 2709
+        },
+        {
+          "index": 6,
+          "word": "saat",
+          "startMs": 2709,
+          "endMs": 3016
+        },
+        {
+          "index": 7,
+          "word": "pindah",
+          "startMs": 3016,
+          "endMs": 3434
+        },
+        {
+          "index": 8,
+          "word": "dari",
+          "startMs": 3434,
+          "endMs": 3741
+        },
+        {
+          "index": 9,
+          "word": "PHP",
+          "startMs": 3741,
+          "endMs": 3992
+        },
+        {
+          "index": 10,
+          "word": "ke",
+          "startMs": 3992,
+          "endMs": 4187
+        },
+        {
+          "index": 11,
+          "word": "Go",
+          "startMs": 4187,
+          "endMs": 4382
+        },
+        {
+          "index": 12,
+          "word": "adalah",
+          "startMs": 4382,
+          "endMs": 4800
+        },
+        {
+          "index": 13,
+          "word": "Go",
+          "startMs": 4800,
+          "endMs": 4995
+        },
+        {
+          "index": 14,
+          "word": "tidak",
+          "startMs": 4995,
+          "endMs": 5358
+        },
+        {
+          "index": 15,
+          "word": "memakai",
+          "startMs": 5358,
+          "endMs": 5832
+        },
+        {
+          "index": 16,
+          "word": "simbol",
+          "startMs": 5832,
+          "endMs": 6250
+        },
+        {
+          "index": 17,
+          "word": "dolar",
+          "startMs": 6250,
+          "endMs": 6613
+        },
+        {
+          "index": 18,
+          "word": "di",
+          "startMs": 6613,
+          "endMs": 6808
+        },
+        {
+          "index": 19,
+          "word": "depan",
+          "startMs": 6808,
+          "endMs": 7170
+        },
+        {
+          "index": 20,
+          "word": "nama",
+          "startMs": 7170,
+          "endMs": 7477
+        },
+        {
+          "index": 21,
+          "word": "variabel,",
+          "startMs": 7477,
+          "endMs": 8129
+        },
+        {
+          "index": 22,
+          "word": "dan",
+          "startMs": 8129,
+          "endMs": 8380
+        },
+        {
+          "index": 23,
+          "word": "tidak",
+          "startMs": 8380,
+          "endMs": 8743
+        },
+        {
+          "index": 24,
+          "word": "memakai",
+          "startMs": 8743,
+          "endMs": 9217
+        },
+        {
+          "index": 25,
+          "word": "titik",
+          "startMs": 9217,
+          "endMs": 9579
+        },
+        {
+          "index": 26,
+          "word": "koma",
+          "startMs": 9579,
+          "endMs": 9886
+        },
+        {
+          "index": 27,
+          "word": "di",
+          "startMs": 9886,
+          "endMs": 10081
+        },
+        {
+          "index": 28,
+          "word": "akhir",
+          "startMs": 10081,
+          "endMs": 10443
+        },
+        {
+          "index": 29,
+          "word": "baris.",
+          "startMs": 10443,
+          "endMs": 11040
+        }
+      ]
+    },
+    "3": {
+      "id": 3,
+      "audioFile": "audio/golang_modul02/reels/reels_3.mp3",
+      "durationSeconds": 9.85,
+      "text": "Ini hal menarik lainnya: Go tidak memiliki keyword while maupun foreach. Semua kebutuhan perulangan hanya memakai satu keyword, yaitu for.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Ini",
+          "startMs": 200,
+          "endMs": 468
+        },
+        {
+          "index": 1,
+          "word": "hal",
+          "startMs": 468,
+          "endMs": 736
+        },
+        {
+          "index": 2,
+          "word": "menarik",
+          "startMs": 736,
+          "endMs": 1241
+        },
+        {
+          "index": 3,
+          "word": "lainnya:",
+          "startMs": 1241,
+          "endMs": 1878
+        },
+        {
+          "index": 4,
+          "word": "Go",
+          "startMs": 1878,
+          "endMs": 2086
+        },
+        {
+          "index": 5,
+          "word": "tidak",
+          "startMs": 2086,
+          "endMs": 2473
+        },
+        {
+          "index": 6,
+          "word": "memiliki",
+          "startMs": 2473,
+          "endMs": 3038
+        },
+        {
+          "index": 7,
+          "word": "keyword",
+          "startMs": 3038,
+          "endMs": 3544
+        },
+        {
+          "index": 8,
+          "word": "while",
+          "startMs": 3544,
+          "endMs": 3931
+        },
+        {
+          "index": 9,
+          "word": "maupun",
+          "startMs": 3931,
+          "endMs": 4377
+        },
+        {
+          "index": 10,
+          "word": "foreach.",
+          "startMs": 4377,
+          "endMs": 5133
+        },
+        {
+          "index": 11,
+          "word": "Semua",
+          "startMs": 5133,
+          "endMs": 5520
+        },
+        {
+          "index": 12,
+          "word": "kebutuhan",
+          "startMs": 5520,
+          "endMs": 6145
+        },
+        {
+          "index": 13,
+          "word": "perulangan",
+          "startMs": 6145,
+          "endMs": 6829
+        },
+        {
+          "index": 14,
+          "word": "hanya",
+          "startMs": 6829,
+          "endMs": 7216
+        },
+        {
+          "index": 15,
+          "word": "memakai",
+          "startMs": 7216,
+          "endMs": 7722
+        },
+        {
+          "index": 16,
+          "word": "satu",
+          "startMs": 7722,
+          "endMs": 8049
+        },
+        {
+          "index": 17,
+          "word": "keyword,",
+          "startMs": 8049,
+          "endMs": 8686
+        },
+        {
+          "index": 18,
+          "word": "yaitu",
+          "startMs": 8686,
+          "endMs": 9072
+        },
+        {
+          "index": 19,
+          "word": "for.",
+          "startMs": 9072,
+          "endMs": 9590
+        }
+      ]
+    },
+    "4": {
+      "id": 4,
+      "audioFile": "audio/golang_modul02/reels/reels_4.mp3",
+      "durationSeconds": 11.15,
+      "text": "Berbeda dengan PHP yang memakai try-catch-finally dan melemparkan exception, di Go error diperlakukan sebagai nilai biasa dan diperiksa secara eksplisit memakai pola if err tidak sama dengan nil.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Berbeda",
+          "startMs": 200,
+          "endMs": 628
+        },
+        {
+          "index": 1,
+          "word": "dengan",
+          "startMs": 628,
+          "endMs": 1005
+        },
+        {
+          "index": 2,
+          "word": "PHP",
+          "startMs": 1005,
+          "endMs": 1232
+        },
+        {
+          "index": 3,
+          "word": "yang",
+          "startMs": 1232,
+          "endMs": 1509
+        },
+        {
+          "index": 4,
+          "word": "memakai",
+          "startMs": 1509,
+          "endMs": 1936
+        },
+        {
+          "index": 5,
+          "word": "try-catch-finally",
+          "startMs": 1936,
+          "endMs": 2767
+        },
+        {
+          "index": 6,
+          "word": "dan",
+          "startMs": 2767,
+          "endMs": 2993
+        },
+        {
+          "index": 7,
+          "word": "melemparkan",
+          "startMs": 2993,
+          "endMs": 3622
+        },
+        {
+          "index": 8,
+          "word": "exception,",
+          "startMs": 3622,
+          "endMs": 4262
+        },
+        {
+          "index": 9,
+          "word": "di",
+          "startMs": 4262,
+          "endMs": 4438
+        },
+        {
+          "index": 10,
+          "word": "Go",
+          "startMs": 4438,
+          "endMs": 4614
+        },
+        {
+          "index": 11,
+          "word": "error",
+          "startMs": 4614,
+          "endMs": 4941
+        },
+        {
+          "index": 12,
+          "word": "diperlakukan",
+          "startMs": 4941,
+          "endMs": 5620
+        },
+        {
+          "index": 13,
+          "word": "sebagai",
+          "startMs": 5620,
+          "endMs": 6048
+        },
+        {
+          "index": 14,
+          "word": "nilai",
+          "startMs": 6048,
+          "endMs": 6375
+        },
+        {
+          "index": 15,
+          "word": "biasa",
+          "startMs": 6375,
+          "endMs": 6703
+        },
+        {
+          "index": 16,
+          "word": "dan",
+          "startMs": 6703,
+          "endMs": 6929
+        },
+        {
+          "index": 17,
+          "word": "diperiksa",
+          "startMs": 6929,
+          "endMs": 7458
+        },
+        {
+          "index": 18,
+          "word": "secara",
+          "startMs": 7458,
+          "endMs": 7835
+        },
+        {
+          "index": 19,
+          "word": "eksplisit",
+          "startMs": 7835,
+          "endMs": 8363
+        },
+        {
+          "index": 20,
+          "word": "memakai",
+          "startMs": 8363,
+          "endMs": 8791
+        },
+        {
+          "index": 21,
+          "word": "pola",
+          "startMs": 8791,
+          "endMs": 9068
+        },
+        {
+          "index": 22,
+          "word": "if",
+          "startMs": 9068,
+          "endMs": 9244
+        },
+        {
+          "index": 23,
+          "word": "err",
+          "startMs": 9244,
+          "endMs": 9471
+        },
+        {
+          "index": 24,
+          "word": "tidak",
+          "startMs": 9471,
+          "endMs": 9798
+        },
+        {
+          "index": 25,
+          "word": "sama",
+          "startMs": 9798,
+          "endMs": 10075
+        },
+        {
+          "index": 26,
+          "word": "dengan",
+          "startMs": 10075,
+          "endMs": 10452
+        },
+        {
+          "index": 27,
+          "word": "nil.",
+          "startMs": 10452,
+          "endMs": 10890
+        }
+      ]
+    },
+    "5": {
+      "id": 5,
+      "audioFile": "audio/golang_modul02/reels/reels_5.mp3",
+      "durationSeconds": 8.91,
+      "text": "Saya Novinaldi, terima kasih sudah belajar bersama, terus praktikkan langsung, dan sampai jumpa di Modul 03: Dari OOP PHP ke Cara Go!",
+      "words": [
+        {
+          "index": 0,
+          "word": "Saya",
+          "startMs": 200,
+          "endMs": 504
+        },
+        {
+          "index": 1,
+          "word": "Novinaldi,",
+          "startMs": 504,
+          "endMs": 1205
+        },
+        {
+          "index": 2,
+          "word": "terima",
+          "startMs": 1205,
+          "endMs": 1619
+        },
+        {
+          "index": 3,
+          "word": "kasih",
+          "startMs": 1619,
+          "endMs": 1978
+        },
+        {
+          "index": 4,
+          "word": "sudah",
+          "startMs": 1978,
+          "endMs": 2337
+        },
+        {
+          "index": 5,
+          "word": "belajar",
+          "startMs": 2337,
+          "endMs": 2807
+        },
+        {
+          "index": 6,
+          "word": "bersama,",
+          "startMs": 2807,
+          "endMs": 3398
+        },
+        {
+          "index": 7,
+          "word": "terus",
+          "startMs": 3398,
+          "endMs": 3757
+        },
+        {
+          "index": 8,
+          "word": "praktikkan",
+          "startMs": 3757,
+          "endMs": 4392
+        },
+        {
+          "index": 9,
+          "word": "langsung,",
+          "startMs": 4392,
+          "endMs": 5038
+        },
+        {
+          "index": 10,
+          "word": "dan",
+          "startMs": 5038,
+          "endMs": 5287
+        },
+        {
+          "index": 11,
+          "word": "sampai",
+          "startMs": 5287,
+          "endMs": 5701
+        },
+        {
+          "index": 12,
+          "word": "jumpa",
+          "startMs": 5701,
+          "endMs": 6060
+        },
+        {
+          "index": 13,
+          "word": "di",
+          "startMs": 6060,
+          "endMs": 6253
+        },
+        {
+          "index": 14,
+          "word": "Modul",
+          "startMs": 6253,
+          "endMs": 6612
+        },
+        {
+          "index": 15,
+          "word": "03:",
+          "startMs": 6612,
+          "endMs": 6927
+        },
+        {
+          "index": 16,
+          "word": "Dari",
+          "startMs": 6927,
+          "endMs": 7231
+        },
+        {
+          "index": 17,
+          "word": "OOP",
+          "startMs": 7231,
+          "endMs": 7479
+        },
+        {
+          "index": 18,
+          "word": "PHP",
+          "startMs": 7479,
+          "endMs": 7728
+        },
+        {
+          "index": 19,
+          "word": "ke",
+          "startMs": 7728,
+          "endMs": 7921
+        },
+        {
+          "index": 20,
+          "word": "Cara",
+          "startMs": 7921,
+          "endMs": 8225
+        },
+        {
+          "index": 21,
+          "word": "Go!",
+          "startMs": 8225,
+          "endMs": 8650
+        }
+      ]
+    }
+  }
+}
