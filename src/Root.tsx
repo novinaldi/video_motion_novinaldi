@@ -293,10 +293,27 @@ import {
 } from "./golangModul01/reels/reelsMetadata";
 import { GolangModul01Thumbnail } from "./golangModul01/thumbnail/GolangModul01Thumbnail";
 import { GolangModul01Thumbnail9x16 } from "./golangModul01/thumbnail/GolangModul01Thumbnail9x16";
+import { GolangModul02Video } from "./golangModul02/GolangModul02Video";
+import {
+  M2_FPS,
+  calculateM2Metadata,
+  defaultM2Props,
+  m2TotalFrames,
+} from "./golangModul02/metadata";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="GolangModul02Tutorial"
+        component={GolangModul02Video}
+        width={1920}
+        height={1080}
+        fps={M2_FPS}
+        durationInFrames={m2TotalFrames(defaultM2Props)}
+        defaultProps={defaultM2Props}
+        calculateMetadata={calculateM2Metadata}
+      />
       <Composition
         id="GolangModul01Tutorial"
         component={GolangModul01Video}

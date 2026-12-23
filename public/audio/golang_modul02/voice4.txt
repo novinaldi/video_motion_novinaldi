@@ -1,0 +1,7 @@
+Lanjut ke bagian ketiga: Control Flow. Sintaks alur logika di Go sangat bersih dan rapi. Kita tidak perlu lagi menulis tanda kurung biasa di sekitar kondisi, namun kurung kurawal pembuka dan penutup wajib selalu ada.
+
+Mari kita lihat langsung di editor Zed. Pertama, percabangan if dengan short statement, pola yang sangat sering dipakai di kode Go modern. Kita bisa menulis if nilai titik dua sama dengan 85, titik koma, nilai lebih besar atau sama dengan 80. Variabel nilai hanya hidup di dalam blok if, else if, dan else ini saja, sehingga tidak mengotori scope luar.
+
+Kedua, pernyataan switch. Di Go, setiap case sudah otomatis melakukan break di akhir blok, jadi kita tidak perlu menulis break berulang kali seperti di PHP. Bahkan kita bisa menggabungkan beberapa nilai sekaligus dalam satu baris, misalnya case admin koma superadmin, lalu case editor, dan default untuk akses terbatas.
+
+Ketiga, perulangan for. Ini hal menarik lainnya: Go tidak memiliki keyword while maupun foreach. Semua kebutuhan perulangan hanya memakai satu keyword, yaitu for. Kita punya tiga gaya: gaya klasik for i titik dua sama dengan 0, i kurang dari 3, i plus plus; gaya modern Go 1.22 ke atas yaitu for i titik dua sama dengan range 3 yang menghasilkan 0, 1, 2; serta gaya pengganti while, cukup tulis for counter kurang dari 3. Ringkas, konsisten, dan mudah dibaca!

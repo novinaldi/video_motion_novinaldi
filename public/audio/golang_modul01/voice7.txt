@@ -1,7 +1,0 @@
-Sebelum masuk ke kode program, mari kenali enam perintah CLI dasar Go yang menjadi teman kerja harian kita, supaya alurnya terasa akrab seperti memakai Composer dan Artisan di Laravel.
-
-Pertama, go mod init diikuti nama modul untuk membuat file go.mod baru, mirip dengan composer init. Kedua, go run titik atau go run main.go untuk mengompilasi sementara dan langsung menjalankan program selama proses belajar. Ketiga, go build untuk mengompilasi proyek menjadi file executable mandiri .exe di Windows.
-
-Keempat, go mod tidy untuk merapikan daftar dependensi, mengunduh yang kurang dan menghapus yang tidak lagi terpakai. Kelima, go fmt titik slash titik tiga untuk memformat kode secara otomatis sesuai standar resmi Go. Keenam, go vet titik slash titik tiga untuk menganalisis kode dan mendeteksi potensi bug sebelum program dijalankan.
-
-Sekarang kita mulai Praktikum Terbimbing 01 Langkah A: menyiapkan folder dan inisialisasi modul. Buka terminal bawaan Zed dengan Ctrl + backtick atau gunakan PowerShell, masuk ke folder latihan-01-hello di dalam direktori Belajar Golang Anda, lalu jalankan perintah go mod init latihan-hello. Jika file go.mod sudah pernah dibuat sebelumnya, lewati perintah ini agar tidak menimpa konfigurasi yang ada.

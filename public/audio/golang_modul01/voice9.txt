@@ -1,7 +1,0 @@
-Sebelum mengakhiri Modul 01, mari tuntaskan empat checklist Tugas Mandiri Mahasiswa di perangkat masing-masing. Pertama, pastikan perintah go version dan gopls version sama-sama berhasil dijalankan di terminal tanpa pesan error.
-
-Kedua, jalankan ulang kode Praktikum 01 dan cocokan hasilnya dengan tampilan output terminal yang diharapkan. Ketiga, lakukan eksperimen modifikasi pada main.go: tambahkan satu variabel bertipe angka, misalnya tahunPengalaman titik dua sama dengan 3, lalu cetak menggunakan fmt.Printf dengan placeholder persen d untuk angka bulat.
-
-Keempat, uji langsung fitur strict compiler Go yang menjaga kebersihan kode. Buat satu variabel lokal baru di dalam fungsi main tanpa pernah dipakai atau dicetak, lalu jalankan go run titik. Amati bagaimana compiler Go langsung menolak build dengan pesan declared and not used. Setelah memahami mekanismenya, hapus atau gunakan variabel tersebut, lalu rapikan kembali proyek dengan go fmt dan go vet.
-
-Selamat, fondasi lingkungan kerja Golang dan pola pikir transisi dari PHP ke Go sudah berhasil dibangun. Saya Novinaldi, terima kasih sudah belajar bersama, terus praktikkan langsung dengan profil Anda sendiri, dan sampai jumpa pada modul Go berikutnya!

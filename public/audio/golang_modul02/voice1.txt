@@ -1,0 +1,7 @@
+Halo, ketemu kembali bersama saya Novinaldi. Di Modul 01 sebelumnya, kita sudah berhasil memasang Go 1.27 secara mandiri di Windows, menyiapkan editor Zed atau VS Code, dan menjalankan program pertama kita sampai menjadi file executable.
+
+Sekarang di Modul 02, kita masuk ke fondasi inti bahasa pemrograman Go. Kita akan membedah blok bangunan dasar Go dengan pendekatan yang sangat ramah bagi developer PHP dan Laravel, karena setiap konsep akan langsung kita bandingkan dengan sintaks PHP yang sudah akrab di kepala teman-teman.
+
+Ada enam bagian besar yang akan kita bahas sekaligus praktikkan secara nyata: mulai dari variabel, konstanta, dan zero values; empat tipe data utama di Go; control flow if, switch, dan satu-satunya loop for; function dengan multiple return values; penanganan error eksplisit tanpa try-catch lengkap dengan keyword defer; hingga Praktikum 02 membangun Kalkulator Diskon dan Error Handling.
+
+Siapkan Zed IDE atau VS Code bersama PowerShell di komputer Anda. Ikuti perlahan, perhatikan baik-baik setiap baris kode yang kita ketik di layar, dan jeda video kapan saja bila ingin langsung mencoba. Yuk kita mulai dari materi pertama: variabel, konstanta, dan zero values!

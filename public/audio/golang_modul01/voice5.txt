@@ -1,7 +1,0 @@
-Setelah melihat output go env, mari pahami empat istilah lingkungan kerja Go agar tidak tertukar saat membaca dokumentasi maupun memperbaiki kendala. Keempat komponen itu adalah PATH, GOROOT, GOPATH, dan GOBIN.
-
-Pertama, PATH adalah daftar direktori milik sistem operasi Windows untuk mencari file program setiap kali kita mengetik perintah di terminal. Kedua, GOROOT menunjuk langsung ke lokasi pemasangan toolchain utama Go, biasanya terisi otomatis ke C:\Program Files\Go.
-
-Ketiga, GOPATH berfungsi sebagai lokasi workspace dan cache modul yang diunduh. Pada Go modern berbasis Go Modules, Anda tidak lagi wajib menaruh folder proyek di dalam GOPATH/src. Kita bebas menyimpan kode di mana saja, misalnya di E:\Novinaldi\Belajar Golang.
-
-Keempat, GOBIN menentukan tempat menyimpan file executable tool pihak ketiga hasil perintah go install. Jika GOBIN kosong, secara default Go memakai folder bin di dalam GOPATH, yaitu %USERPROFILE%\go\bin. Pastikan folder bin tersebut masuk ke User Path Windows melalui menu Edit environment variables for your account, agar nanti tool seperti gopls, debugger dlv, hingga installer Goravel bisa dipanggil langsung dari PowerShell.

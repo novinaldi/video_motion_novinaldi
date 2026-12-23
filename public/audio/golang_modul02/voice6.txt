@@ -1,0 +1,7 @@
+Waktunya mempraktikkan seluruh teori tadi dalam Praktikum Terbimbing 02: membangun Kalkulator Diskon dan Error Handling.
+
+Langkah A, buka terminal bawaan Zed atau PowerShell, masuk ke direktori latihan-02-dasar di dalam folder Belajar Golang Anda, lalu jalankan go mod init latihan-dasar untuk membuat file identitas modul go.mod baru.
+
+Langkah B, buat file main.go di dalam folder latihan-02-dasar. Kita awali dengan deklarasi package main, lalu impor dua paket pustaka standar sekaligus dalam tanda kurung: errors untuk membuat pesan kesalahan dan fmt untuk menampilkan output ke terminal.
+
+Sekarang kita ketik fungsi hitungDiskon yang menerima dua parameter float64, yaitu harga dan persen, lalu mengembalikan dua nilai: float64 sebagai harga akhir dan error. Di dalamnya kita pasang dua penjaga validasi eksplisit. Pertama, jika harga kurang dari 0, kembalikan 0 dan errors.New dengan pesan harga tidak boleh negatif. Kedua, jika persen kurang dari 0 atau persen lebih besar dari 100, kembalikan 0 dan errors.New dengan pesan persen diskon harus antara 0 sampai 100. Bila keduanya valid, hitung potongan sama dengan harga dikali persen dibagi 100, lalu kembalikan harga dikurangi potongan koma nil. Perhatikan bagaimana alur kode menjadi sangat mudah dibaca dari atas ke bawah!

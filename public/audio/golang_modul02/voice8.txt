@@ -1,0 +1,9 @@
+Sebelum kita tutup Modul 02, ada tiga poin Tugas Mandiri Mahasiswa yang wajib Anda selesaikan langsung di komputer masing-masing agar pemahaman ini benar-benar menempel.
+
+Pertama, jalankan kode Praktikum 02 tadi dan pastikan seluruh baris output di terminal Anda cocok seratus persen dengan tampilan hasil yang diharapkan.
+
+Kedua, lakukan eksperimen modifikasi dengan menambahkan Skenario 4 menggunakan harga negatif, misalnya memanggil hitungDiskon(-10000, 10), lalu pastikan pesan error harga tidak boleh negatif berhasil terdeteksi dan tercetak dengan rapi.
+
+Ketiga, tambahkan perintah defer fmt.Println dengan teks Program selesai dijalankan tepat di baris pertama di dalam fungsi main, lalu jalankan ulang programnya. Amati di posisi mana teks tersebut dicetak di terminal—meski ditulis paling atas, Go menundanya hingga seluruh proses selesai di baris paling akhir!
+
+Luar biasa, fondasi variabel, tipe data, control flow, multiple return values, error eksplisit, dan defer kini sudah Anda kuasai. Saya Novinaldi, terima kasih sudah belajar bersama, terus praktikkan langsung, dan sampai jumpa di Modul 03: Dari OOP PHP ke Cara Go!

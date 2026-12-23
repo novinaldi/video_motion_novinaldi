@@ -1,9 +1,0 @@
-Masuk ke Langkah B: membuat file main.go di dalam folder latihan-01-hello. Setiap program Go yang ingin dieksekusi langsung wajib diawali deklarasi package main, mengimpor paket pustaka standar "fmt", dan memiliki satu fungsi utama bernama func main().
-
-Di dalam fungsi main, kita buat tiga variabel menggunakan deklarasi singkat titik dua sama dengan, yaitu nama berisi "Novinaldi", pengalaman berisi "PHP & Laravel", dan target berisi "Membangun aplikasi web dengan Goravel". Hati-hati bila menyalin dari PDF; pastikan operatornya benar-benar titik dua sama dengan dan komentar satu baris ditulis memakai dua garis miring.
-
-Selanjutnya, gunakan fungsi fmt.Println untuk mencetak header Profil Developer Golang beserta nilai ketiga variabel tadi. Sama seperti echo ditambah pergantian baris di PHP, Println otomatis menambahkan baris baru di akhir. Lalu di bagian bawah, tambahkan fmt.Printf dengan placeholder persen s dan karakter baris baru backslash n untuk mencetak sapaan personal: Halo Novinaldi! Selamat datang di dunia Golang.
-
-Sekarang Langkah C: simpan file main.go lalu jalankan perintah go run titik di terminal. Perintah ini mengompilasi kode secara sementara dan langsung mencetak seluruh output profil ke terminal tanpa meninggalkan file executable.
-
-Terakhir, coba kompilasi menjadi aplikasi mandiri dengan mengetik go build, lalu jalankan hasilnya menggunakan perintah titik backslash latihan-hello.exe. Kini kita sudah memiliki file executable native yang berdiri sendiri. Ingat kebiasaan penting: setiap kali kode sumber diubah, jalankan go build ulang agar file executable ikut diperbarui.

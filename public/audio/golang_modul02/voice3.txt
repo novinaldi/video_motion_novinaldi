@@ -1,0 +1,9 @@
+Sekarang kita kenali empat tipe data utama yang paling sering Anda temui sehari-hari di Go.
+
+Pertama, bilangan bulat: int, int64, dan uint. Gunakan int untuk kebutuhan angka bulat umum seperti penghitung atau stok. Sementara uint adalah bilangan bulat tanpa tanda negatif, dan sangat sering dipakai sebagai tipe ID primary key di ORM seperti Goravel.
+
+Kedua, bilangan desimal menggunakan float64. Ini adalah standar default untuk angka pecahan di Go, seperti 3.14, 99.5, atau perhitungan persentase dan harga.
+
+Ketiga, tipe string untuk teks UTF-8 yang bersifat immutable. Kita bisa menulis string normal memakai tanda kutip ganda seperti Halo, atau memakai tanda backtick untuk raw string multi baris tanpa perlu escape sequence seperti backslash n.
+
+Keempat, tipe bool yang hanya memiliki dua nilai: true atau false. Ini jebakan klasik bagi developer PHP! Di Go tidak ada konsep truthy maupun falsy. Anda tidak bisa menulis if angka atau if teks seperti di PHP; setiap kondisi di dalam pernyataan if wajib menghasilkan nilai bertipe bool murni, misalnya if umur lebih besar dari 17 atau if nama tidak sama dengan string kosong.

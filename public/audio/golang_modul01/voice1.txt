@@ -1,7 +1,0 @@
-Halo, ketemu kembali bersama saya Novinaldi. Kita coba belajar yuk bahasa pemrograman Go di Modul 01, mulai dari instalasi mandiri di Windows, setup editor, sampai memahami mindset transisi dari PHP ke Go.
-
-Sesuai kesepakatan belajar kita, Go tidak diinstal otomatis oleh sistem. Kita memasangnya sendiri langkah demi langkah agar teman-teman benar-benar memahami cara kerja toolchain Go, lokasi binary, serta bagaimana program dikompilasi.
-
-Ada tiga target utama yang kita capai pada modul ini. Pertama, Go versi stabil 1.27 terinstal mandiri di Windows. Kedua, editor seperti Zed atau VS Code siap lengkap dengan autocomplete dan format otomatis. Ketiga, program Go pertama kita berjalan hingga menjadi file executable.
-
-Siapkan Windows, koneksi internet, browser, dan PowerShell. Untuk menulis kode Go dan file JSON, kita gunakan editor, bukan terminal. Silakan jeda video kapan saja saat mempraktikkan setiap langkah. Yuk kita mulai dari alasan mengapa developer Laravel sangat cocok belajar Go.

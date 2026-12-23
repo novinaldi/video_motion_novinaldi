@@ -1,0 +1,9 @@
+Sekarang kita lanjut mengetik fungsi main untuk menguji hitungDiskon dalam tiga skenario sekaligus ditambah satu perulangan modern.
+
+Pertama, Skenario 1: diskon normal 20 persen dari harga 100.000. Kita panggil hasil1 koma err titik dua sama dengan hitungDiskon(100000, 20), lalu cek if err tidak sama dengan nil. Karena valid, blok else akan mencetak harga akhir menggunakan fmt.Printf dengan format Rp persen titik 0 f agar tampil bulat tanpa koma desimal.
+
+Kedua, Skenario 2: diskon 0 persen dari 50.000. Perhatikan bagian string format pada fmt.Printf: kita menulis 0 persen persen karena di Go, simbol persen tunggal dianggap placeholder, sehingga untuk mencetak tanda persen literal kita harus menuliskannya dua kali.
+
+Ketiga, Skenario 3: menguji input tidak valid dengan persen diskon 150. Karena kita hanya peduli pada nilai error dan tidak memakai harga akhirnya, gunakan blank identifier underscore pada posisi pertama, lalu tanda sama dengan biasa karena variabel err sudah pernah dideklarasikan sebelumnya. Di bawahnya, kita tambahkan blok Daftar Antrean memakai loop modern for i titik dua sama dengan range 5 yang mencetak Antrean nomor 1 sampai 5.
+
+Terakhir, Langkah C: simpan file main.go lalu jalankan go run titik di PowerShell. Lihat hasilnya di terminal: harga akhir normal Rp80000, harga akhir nol persen Rp50000, error terdeteksi persen diskon harus antara 0 sampai 100, diikuti Daftar Antrean dari #1 hingga #5. Semua cocok seratus persen!
