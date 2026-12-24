@@ -1,0 +1,9 @@
+Mari kita mulai dari bagian pertama: Struct, Constructor Convention, dan Method.
+
+Perhatikan perbandingan langsung di layar antara PHP dan Go. Di PHP, kita menulis class User dengan properti public string dolar name dan private string dolar email, lalu function construct untuk mengisi nilai awalnya, serta method greet yang mengembalikan Halo digabung dolar this panah name.
+
+Di Go, tidak ada keyword class. Kita cukup menulis type User struct yang berisi field Name bertipe string dan field email bertipe string. Perhatikan huruf awalnya! Name dimulai huruf kapital sehingga bersifat exported atau public dan bisa diakses dari package lain. Sebaliknya, email dimulai huruf kecil sehingga bersifat unexported atau private khusus di dalam satu package saja.
+
+Untuk menggantikan construct, Go memiliki konvensi fungsi pembuat bernama NewUser yang menerima name dan email bertipe string, lalu mengembalikan pointer bintang User dengan perintah return dan User kurung kurawal.
+
+Lalu untuk membuat method milik User, kita menulis fungsi di luar struct dengan menempelkan receiver tepat sebelum nama method: func dalam kurung u User, diikuti Greet yang mengembalikan string. Tidak ada lagi dolar this panah name; kita cukup menulis u titik Name. Sangat ringkas dan jelas!

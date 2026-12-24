@@ -309,10 +309,29 @@ import {
   defaultM2ReelsProps,
   m2ReelsTotalFrames,
 } from "./golangModul02/reels/reelsMetadata";
+import { GolangModul02Thumbnail } from "./golangModul02/thumbnail/GolangModul02Thumbnail";
+import { GolangModul02Thumbnail9x16 } from "./golangModul02/thumbnail/GolangModul02Thumbnail9x16";
+import { GolangModul03Video } from "./golangModul03/GolangModul03Video";
+import {
+  M3_FPS,
+  calculateM3Metadata,
+  defaultM3Props,
+  m3TotalFrames,
+} from "./golangModul03/metadata";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="GolangModul03Tutorial"
+        component={GolangModul03Video}
+        width={1920}
+        height={1080}
+        fps={M3_FPS}
+        durationInFrames={m3TotalFrames(defaultM3Props)}
+        defaultProps={defaultM3Props}
+        calculateMetadata={calculateM3Metadata}
+      />
       <Composition
         id="GolangModul02Tutorial"
         component={GolangModul02Video}
@@ -332,6 +351,22 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={m2ReelsTotalFrames(defaultM2ReelsProps)}
         defaultProps={defaultM2ReelsProps}
         calculateMetadata={calculateM2ReelsMetadata}
+      />
+      <Composition
+        id="GolangModul02Thumbnail"
+        component={GolangModul02Thumbnail}
+        width={1920}
+        height={1080}
+        fps={30}
+        durationInFrames={1}
+      />
+      <Composition
+        id="GolangModul02Thumbnail9x16"
+        component={GolangModul02Thumbnail9x16}
+        width={1080}
+        height={1920}
+        fps={30}
+        durationInFrames={1}
       />
       <Composition
         id="GolangModul01Tutorial"

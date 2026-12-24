@@ -1,0 +1,9 @@
+Sebelum kita akhiri Modul 03, ada tiga Tugas Mandiri Mahasiswa yang sangat disarankan untuk langsung Anda coba di komputer masing-masing.
+
+Pertama, jalankan Praktikum 03 dan pastikan keempat baris output terminal Anda persis sama dengan hasil yang sudah kita uji.
+
+Kedua, lakukan eksperimen Pointer! Coba hapus tanda bintang pada method func dalam kurung o bintang Order TandaiLunas sehingga menjadi value receiver biasa. Jalankan kembali go run titik dan amati apa yang terjadi pada Status order: ia akan tetap PENDING karena yang diubah hanyalah salinan sementara! Setelah paham perbedaannya, jangan lupa kembalikan lagi tanda bintangnya.
+
+Ketiga, lakukan eksperimen Interface! Tambahkan implementasi ketiga bernama SMSNotifier dengan output awalan kurung siku SMS, lalu gunakan untuk menyelesaikan order3 di dalam fungsi main tanpa mengubah satu baris pun fungsi SelesaikanOrder.
+
+Selamat, sekarang Anda sudah resmi menguasai paradigma OOP gaya Go: Struct, Method, Pointer, Embedding, dan Implicit Interface sebagai bekal utama menuju Goravel. Saya Novinaldi, terima kasih sudah belajar bersama, terus praktikkan langsung, dan sampai jumpa di modul berikutnya!

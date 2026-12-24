@@ -1,0 +1,9 @@
+Sekarang masuk ke fitur favorit Go untuk polimorfisme: Implicit Interface.
+
+Di PHP dan Laravel, kita terbiasa menulis implements PaymentInterface pada setiap class. Di Go, keyword implements tidak ada sama sekali. Sebuah struct otomatis dianggap memenuhi sebuah interface selama ia memiliki seluruh method dengan tanda tangan yang diminta oleh interface tersebut.
+
+Perhatikan kode di editor Zed. Pertama, kita definisikan kontrak bernama PaymentGateway bertipe interface yang meminta satu method: Bayar dengan parameter jumlah bertipe int dan nilai kembalian string.
+
+Kedua, kita buat struct kosong bernama Midtrans lalu tempelkan method Bayar yang mengembalikan Bayar Rp sekian via Midtrans. Ketiga, kita buat struct kosong Xendit dengan method Bayar yang mengembalikan Bayar Rp sekian via Xendit. Keduanya tidak pernah menulis kata implements, namun secara otomatis sudah sah sebagai PaymentGateway!
+
+Sekarang lihat fungsi ProsesCheckout yang menerima parameter pg bertipe PaymentGateway dan total bertipe int. Pola Dependency Injection sederhana seperti ini sangat mirip dengan Service Container di Laravel, memudahkan kita mengganti penyedia pembayaran atau membuat mock saat pengujian tanpa mengubah kode pemanggil!

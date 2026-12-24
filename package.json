@@ -31,7 +31,14 @@
     "render:golang-modul02": "npm run check:golang-modul02-audio && remotion render src/golangModul02/index.tsx GolangModul02Tutorial out/golang-modul02.mp4",
     "prepare:golang-modul02-reels": "python scripts/prepare_golang_modul02_reels_audio.py",
     "still:golang-modul02-reels": "remotion still src/golangModul02/index.tsx GolangModul02Reels out/golang-modul02-reels-preview.png --frame=90",
-    "render:golang-modul02-reels": "remotion render src/golangModul02/index.tsx GolangModul02Reels out/golang-modul02-reels-9x16.mp4"
+    "render:golang-modul02-reels": "remotion render src/golangModul02/index.tsx GolangModul02Reels out/golang-modul02-reels-9x16.mp4",
+    "thumbnail:golang-modul02": "remotion still src/golangModul02/index.tsx GolangModul02Thumbnail out/thumbnail-golang-modul02-16x9.png --frame=0",
+    "thumbnail:golang-modul02-reels": "remotion still src/golangModul02/index.tsx GolangModul02Thumbnail9x16 out/thumbnail-golang-modul02-9x16.png --frame=0",
+    "check:golang-modul03-audio": "node scripts/check_golang_modul03_audio.cjs",
+    "prepare:golang-modul03": "python scripts/prepare_golang_modul03_audio.py",
+    "dev:golang-modul03": "remotion studio src/golangModul03/index.tsx",
+    "still:golang-modul03": "remotion still src/golangModul03/index.tsx GolangModul03Tutorial out/golang-modul03-preview.png --frame=120",
+    "render:golang-modul03": "npm run check:golang-modul03-audio && remotion render src/golangModul03/index.tsx GolangModul03Tutorial out/golang-modul03.mp4"
   },
   "keywords": [
     "remotion",

@@ -1,0 +1,11 @@
+Sekarang kita masuk ke topik yang sering ditanyakan pemula, tetapi sebenarnya sangat sederhana jika dipahami dengan tepat: Pointer dengan simbol ampersand dan bintang.
+
+Di PHP, objek secara default dikirim sebagai referensi saat Anda memodifikasi propertinya. Berbeda dengan Go: semua argumen dikirim sebagai salinan atau pass by value, kecuali Anda secara eksplisit memakai Pointer.
+
+Ingat dua simbol utama ini. Pertama, ampersand x atau address-of mengambil alamat memori dari variabel x. Kedua, bintang p atau dereference mengakses atau mengubah nilai asli yang ditunjuk oleh pointer p.
+
+Aturan receiver-nya pun sangat jelas. Value Receiver func dalam kurung u User hanya membaca salinan data sehingga tidak mengubah struct asli. Sebaliknya, Pointer Receiver func dalam kurung u bintang User wajib dipakai jika method mengubah field struct asli, sekaligus lebih hemat memori untuk struct berukuran besar.
+
+Perhatikan contoh live coding UbahNama di layar. Kita memakai pointer receiver u bintang User agar u titik Name sama dengan namaBaru benar-benar mengubah data asli dari Budi menjadi Novinaldi.
+
+Ada juga bonus fitur baru di Go 1.26 ke atas: perintah new dengan ekspresi langsung, misalnya umur titik dua sama dengan new dalam kurung 28. Ini langsung menghasilkan pointer bintang int bernilai 28, sangat praktis untuk field JSON atau ORM yang opsional dan nullable!

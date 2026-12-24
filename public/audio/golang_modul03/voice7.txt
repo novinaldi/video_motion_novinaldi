@@ -1,0 +1,9 @@
+Sekarang kita lanjutkan penulisan file main.go untuk bagian Interface, Dependency Injection, fungsi main, dan pengujian di terminal.
+
+Pertama, kita buat kontrak interface Notifier yang memiliki satu method Kirim dengan parameter pesan bertipe string dan return string. Tanpa keyword implements, kita buat dua struct kosong: EmailNotifier yang mengembalikan awalan kurung siku EMAIL, serta WhatsAppNotifier yang mengembalikan awalan kurung siku WHATSAPP.
+
+Kedua, kita ketik fungsi SelesaikanOrder yang menerima pointer o bintang Order dan interface n bertipe Notifier. Di dalamnya, pertama kita panggil o titik TandaiLunas untuk mengubah status dari PENDING menjadi PAID. Lalu kita rangkai teks memakai fmt.Sprintf dengan placeholder persen d untuk angka dan persen s untuk teks, mencetak status order lewat fmt.Printf, dan memanggil fmt.Println n titik Kirim pesan.
+
+Ketiga, di fungsi main, kita buat order1 nomor 101 atas nama Novinaldi sebesar 250000 lalu selesaikan memakai EmailNotifier. Berikutnya kita buat order2 nomor 102 atas nama Budi sebesar 150000 lalu selesaikan memakai WhatsAppNotifier.
+
+Terakhir, Langkah C: simpan file lalu jalankan go run titik di PowerShell. Lihat keempat baris output di layar: Order #101 Novinaldi berstatus PAID lewat EMAIL, dan Order #102 Budi berstatus PAID lewat WHATSAPP. Seluruhnya cocok seratus persen!

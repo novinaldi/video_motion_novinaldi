@@ -1,0 +1,9 @@
+Halo, ketemu kembali bersama saya Novinaldi. Di Modul 01 kita sudah memasang Go 1.27 dan menyiapkan editor, lalu di Modul 02 kita sudah menguasai variabel, tipe data, control flow, serta penanganan error eksplisit.
+
+Sekarang kita masuk ke modul paling krusial bagi developer PHP dan Laravel: Modul 03, Dari OOP PHP ke Cara Go. Di sini kita akan menerjemahkan konsep Class, Inheritance, dan Interface ke gaya idiomatik Go yang bertumpu pada prinsip Composition over Inheritance.
+
+Lihat peta konsep di layar. Go tidak memiliki keyword class, extends, implements, public, maupun private. Namun Go tetap mendukung enkapsulasi, polimorfisme, dan komposisi dengan cara yang sangat elegan.
+
+Pertama, class User di PHP menjadi type User struct di Go. Kedua, method di dalam class menjadi method dengan receiver yang ditempelkan ke struct. Ketiga, construct digantikan oleh fungsi konvensi seperti NewUser. Keempat, visibilitas public dan private cukup diatur oleh huruf kapital atau huruf kecil. Kelima, extends digantikan oleh struct embedding. Dan keenam, implements digantikan oleh implicit interface.
+
+Siapkan Zed IDE atau VS Code bersama PowerShell Anda. Mari kita bedah satu per satu sekaligus mempraktikkannya langsung!

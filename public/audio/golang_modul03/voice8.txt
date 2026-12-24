@@ -1,0 +1,7 @@
+Agar pemahaman Anda benar-benar matang, mari kita bedah alur eksekusi Latihan 03 sekaligus membandingkannya dengan versi lengkap PHP 8 OOP.
+
+Ada empat tahap utama saat program berjalan. Pertama, main memanggil NewOrder untuk membuat objek order di memori dengan status awal PENDING. Kedua, SelesaikanOrder menerima alamat memori order berupa pointer bintang Order serta objek notifier. Ketiga, o titik TandaiLunas langsung mengubah data asli menjadi PAID berkat pointer receiver. Keempat, n titik Kirim mengeksekusi EmailNotifier atau WhatsAppNotifier sesuai tipe yang disuntikkan.
+
+Sekarang perhatikan konversi lengkap ke PHP 8 OOP di sebelah layar. Alurnya dan keempat baris output-nya persis sama, namun ada empat perbedaan kunci yang wajib diingat.
+
+Satu, extends BaseEntity di PHP digantikan Struct Embedding cukup menuliskan BaseEntity di dalam Order. Dua, implements Notifier di PHP digantikan Implicit Interface tanpa kata implements. Tiga, dolar this panah status di PHP menjadi o titik Status lewat pointer receiver o bintang Order. Empat, objek PHP otomatis dikirim sebagai referensi, sedangkan di Go argumen disalin secara default sehingga wajib memakai pointer bintang Order dan ampersand Order agar perubahan status menempel ke data asli!

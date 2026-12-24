@@ -1,0 +1,9 @@
+Lanjut ke bagian keempat: Composition melalui Struct Embedding sebagai pengganti Inheritance di PHP.
+
+Di Laravel, setiap Model Anda mewarisi class induk dengan menulis extends Model. Di Go dan Goravel nanti, tidak ada keyword extends. Sebagai gantinya, kita menyematkan sebuah struct langsung ke dalam struct lain. Teknik inilah yang disebut Struct Embedding atau Composition.
+
+Lihat contoh kode di layar. Kita mendefinisikan type BaseModel struct yang memiliki ID bertipe uint dan CreatedAt bertipe string. Lalu di dalam type Product struct, kita cukup menuliskan BaseModel tanpa nama field di depannya.
+
+Perhatikan juga bagian backtick di sebelah kanan Title dan Price: json titik dua kutip title dan json titik dua kutip price. Itulah yang disebut Struct Tag, metadata penting untuk memetakan nama field saat serialisasi JSON API maupun kolom database di Goravel ORM.
+
+Keajaibannya ada di baris penggunaan! Karena BaseModel disematkan langsung, seluruh field miliknya otomatis dipromosikan ke Product. Jadi Anda tidak perlu repot menulis p titik BaseModel titik ID; cukup akses langsung dengan p titik ID dan p titik Title. Bersih, datar, dan bebas hierarki inheritance yang rumit!

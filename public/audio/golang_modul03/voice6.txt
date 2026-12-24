@@ -1,0 +1,9 @@
+Waktunya praktik langsung! Kita masuk ke Praktikum Terbimbing 03: membangun Sistem Order lengkap dengan Struct Embedding, Constructor Convention, Pointer Receiver, dan Implicit Interface.
+
+Langkah A: buka terminal PowerShell atau terminal bawaan Zed, arahkan ke folder latihan-03-struct-interface di dalam direktori Belajar Golang Anda, lalu jalankan go mod init latihan-oop-go untuk membuat identitas modul baru.
+
+Langkah B: buat file main.go. Kita mulai dengan package main dan import fmt. Pertama, buat type BaseEntity struct berisi ID bertipe uint, mirip BaseModel di Laravel. Lalu buat type Order struct yang menyematkan BaseEntity, ditambah field publik Customer bertipe string, Total bertipe int, dan Status bertipe string. Karena huruf awal kapital, semua field ini bersifat exported.
+
+Berikutnya, kita ketik fungsi constructor konvensi NewOrder yang menerima id, customer, dan total, lalu mengembalikan pointer bintang Order. Di dalamnya kita gunakan return ampersand Order untuk langsung mengambil alamat memori struct baru, mengisi BaseEntity dengan ID id, mengisi Customer dan Total, serta memberi nilai default Status sama dengan PENDING.
+
+Terakhir pada bagian ini, kita tambahkan method TandaiLunas memakai pointer receiver o bintang Order agar perintah o titik Status sama dengan PAID benar-benar mengubah data Order asli di memori!
