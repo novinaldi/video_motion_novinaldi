@@ -42,6 +42,7 @@ function useStepTyping(
   baseDurationInFrames: number,
 ): number {
   const frame = useCurrentFrame();
+  if (targetIdx < 0 || targetIdx >= scene.steps.length) return 0;
   if (activeStepIdx < targetIdx) return 0;
   if (activeStepIdx > targetIdx) return 1;
   const { startFrame, endFrame } = getM3StepFrameRange(
@@ -50,8 +51,9 @@ function useStepTyping(
     scene.steps.length,
     baseDurationInFrames,
   );
-  const finish = startFrame + Math.max(24, (endFrame - startFrame) * 0.72);
-  return interpolate(frame, [startFrame + 10, finish], [0, 1], {
+  const inStart = startFrame + 10;
+  const inEnd = Math.max(inStart + 1, startFrame + Math.max(24, (endFrame - startFrame) * 0.72));
+  return interpolate(frame, [inStart, inEnd], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
@@ -65,11 +67,15 @@ function useRangeTyping(
   baseDurationInFrames: number,
 ): number {
   const frame = useCurrentFrame();
+  if (fromIdx < 0 || fromIdx >= scene.steps.length) return 0;
+  const safeToIdx = Math.max(fromIdx, Math.min(scene.steps.length - 1, toIdx));
   if (activeStepIdx < fromIdx) return 0;
-  if (activeStepIdx > toIdx) return 1;
+  if (activeStepIdx > safeToIdx) return 1;
   const s = getM3StepFrameRange(scene.id, fromIdx, scene.steps.length, baseDurationInFrames);
-  const e = getM3StepFrameRange(scene.id, toIdx, scene.steps.length, baseDurationInFrames);
-  return interpolate(frame, [s.startFrame + 8, e.endFrame - 18], [0, 1], {
+  const e = getM3StepFrameRange(scene.id, safeToIdx, scene.steps.length, baseDurationInFrames);
+  const inStart = s.startFrame + 8;
+  const inEnd = Math.max(inStart + 1, e.endFrame - 18);
+  return interpolate(frame, [inStart, inEnd], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });

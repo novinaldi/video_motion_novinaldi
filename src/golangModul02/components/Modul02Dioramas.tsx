@@ -45,6 +45,7 @@ function useStepTypingProgress(
   baseDurationInFrames: number,
 ): number {
   const frame = useCurrentFrame();
+  if (targetStepIdx < 0 || targetStepIdx >= scene.steps.length) return 0;
   if (activeStepIdx < targetStepIdx) return 0;
   if (activeStepIdx > targetStepIdx) return 1;
   const { startFrame, endFrame } = getStepFrameRange(
@@ -53,9 +54,9 @@ function useStepTypingProgress(
     scene.steps.length,
     baseDurationInFrames,
   );
-  // Finish typing cleanly within 76% of the step so viewers can read the result comfortably
-  const typingEnd = startFrame + Math.max(24, (endFrame - startFrame) * 0.76);
-  return interpolate(frame, [startFrame + 8, typingEnd], [0, 1], {
+  const inStart = startFrame + 8;
+  const typingEnd = Math.max(inStart + 1, startFrame + Math.max(24, (endFrame - startFrame) * 0.76));
+  return interpolate(frame, [inStart, typingEnd], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
@@ -69,11 +70,15 @@ function useRangeProgress(
   baseDurationInFrames: number,
 ): number {
   const frame = useCurrentFrame();
+  if (fromStepIdx < 0 || fromStepIdx >= scene.steps.length) return 0;
+  const safeToIdx = Math.max(fromStepIdx, Math.min(scene.steps.length - 1, toStepIdx));
   if (activeStepIdx < fromStepIdx) return 0;
-  if (activeStepIdx > toStepIdx) return 1;
+  if (activeStepIdx > safeToIdx) return 1;
   const startR = getStepFrameRange(scene.id, fromStepIdx, scene.steps.length, baseDurationInFrames);
-  const endR = getStepFrameRange(scene.id, toStepIdx, scene.steps.length, baseDurationInFrames);
-  return interpolate(frame, [startR.startFrame + 6, endR.endFrame - 12], [0, 1], {
+  const endR = getStepFrameRange(scene.id, safeToIdx, scene.steps.length, baseDurationInFrames);
+  const inStart = startR.startFrame + 6;
+  const inEnd = Math.max(inStart + 1, endR.endFrame - 12);
+  return interpolate(frame, [inStart, inEnd], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });

@@ -56,23 +56,28 @@ export function getStepFrameRange(
   baseDurationInFrames: number,
 ): { startFrame: number; endFrame: number; localProgress: number } {
   const safeCount = Math.max(1, stepCount);
+  const safeIdx = Math.max(0, Math.min(safeCount - 1, Math.floor(stepIdx)));
+  const safeDur = Math.max(1, Number.isFinite(baseDurationInFrames) ? baseDurationInFrames : 1);
   const weights = M2_SUBTITLES[String(sceneId)]?.stepWeights;
+
   if (!weights || weights.length !== safeCount) {
-    const startFrame = Math.floor((stepIdx / safeCount) * baseDurationInFrames);
-    const endFrame = Math.floor(((stepIdx + 1) / safeCount) * baseDurationInFrames);
+    const startFrame = Math.floor((safeIdx / safeCount) * safeDur);
+    const endFrame = Math.max(
+      startFrame + 1,
+      Math.floor(((safeIdx + 1) / safeCount) * safeDur),
+    );
     return { startFrame, endFrame, localProgress: 0 };
   }
 
   let startPct = 0;
-  for (let i = 0; i < stepIdx; i++) {
-    startPct += weights[i];
+  for (let i = 0; i < safeIdx; i++) {
+    startPct += Number.isFinite(weights[i]) ? weights[i] : 0;
   }
-  const endPct = startPct + weights[stepIdx];
-  return {
-    startFrame: Math.floor(startPct * baseDurationInFrames),
-    endFrame: Math.floor(endPct * baseDurationInFrames),
-    localProgress: 0,
-  };
+  const w = Number.isFinite(weights[safeIdx]) ? weights[safeIdx] : 1 / safeCount;
+  const endPct = Math.min(1, startPct + w);
+  const startFrame = Math.floor(startPct * safeDur);
+  const endFrame = Math.max(startFrame + 1, Math.floor(endPct * safeDur));
+  return { startFrame, endFrame, localProgress: 0 };
 }
 
 export function getEstimatedM2SceneFrames(sceneId: number, isLast: boolean): number {
