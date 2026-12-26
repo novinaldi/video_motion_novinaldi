@@ -1,0 +1,1 @@
+Fondasi OOP gaya Go — Struct, Pointer, Embedding, dan Implicit Interface — sudah siap Anda kuasai! Yuk, untuk selengkapnya silahkan kunjungi channel saya: Novinaldi!

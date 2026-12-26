@@ -38,7 +38,12 @@
     "prepare:golang-modul03": "python scripts/prepare_golang_modul03_audio.py",
     "dev:golang-modul03": "remotion studio src/golangModul03/index.tsx",
     "still:golang-modul03": "remotion still src/golangModul03/index.tsx GolangModul03Tutorial out/golang-modul03-preview.png --frame=120",
-    "render:golang-modul03": "npm run check:golang-modul03-audio && remotion render src/golangModul03/index.tsx GolangModul03Tutorial out/golang-modul03.mp4"
+    "render:golang-modul03": "npm run check:golang-modul03-audio && remotion render src/golangModul03/index.tsx GolangModul03Tutorial out/golang-modul03.mp4",
+    "thumbnail:golang-modul03": "remotion still src/golangModul03/index.tsx GolangModul03Thumbnail out/thumbnail-golang-modul03-16x9.png --frame=0",
+    "check:golang-modul03-reels-audio": "node scripts/check_golang_modul03_reels_audio.cjs",
+    "prepare:golang-modul03-reels": "python scripts/prepare_golang_modul03_reels_audio.py",
+    "still:golang-modul03-reels": "remotion still src/golangModul03/index.tsx GolangModul03Reels out/golang-modul03-reels-preview.png --frame=90",
+    "render:golang-modul03-reels": "npm run check:golang-modul03-reels-audio && remotion render src/golangModul03/index.tsx GolangModul03Reels out/golang-modul03-reels-9x16.mp4"
   },
   "keywords": [
     "remotion",

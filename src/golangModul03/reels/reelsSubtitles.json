@@ -1,0 +1,716 @@
+{
+  "totalAudioSeconds": 56.01,
+  "scenes": {
+    "1": {
+      "id": 1,
+      "hasAudio": true,
+      "audioFile": "audio/golang_modul03/reels/reels_1.mp3",
+      "durationSeconds": 12.5,
+      "text": "Halo, ketemu kembali bersama saya Novinaldi. Sekarang kita masuk ke modul paling krusial bagi developer PHP dan Laravel: Modul 03, Dari OOP PHP ke Cara Go.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Halo,",
+          "startMs": 200,
+          "endMs": 718
+        },
+        {
+          "index": 1,
+          "word": "ketemu",
+          "startMs": 718,
+          "endMs": 1222
+        },
+        {
+          "index": 2,
+          "word": "kembali",
+          "startMs": 1222,
+          "endMs": 1794
+        },
+        {
+          "index": 3,
+          "word": "bersama",
+          "startMs": 1794,
+          "endMs": 2366
+        },
+        {
+          "index": 4,
+          "word": "saya",
+          "startMs": 2366,
+          "endMs": 2736
+        },
+        {
+          "index": 5,
+          "word": "Novinaldi.",
+          "startMs": 2736,
+          "endMs": 3725
+        },
+        {
+          "index": 6,
+          "word": "Sekarang",
+          "startMs": 3725,
+          "endMs": 4364
+        },
+        {
+          "index": 7,
+          "word": "kita",
+          "startMs": 4364,
+          "endMs": 4733
+        },
+        {
+          "index": 8,
+          "word": "masuk",
+          "startMs": 4733,
+          "endMs": 5171
+        },
+        {
+          "index": 9,
+          "word": "ke",
+          "startMs": 5171,
+          "endMs": 5406
+        },
+        {
+          "index": 10,
+          "word": "modul",
+          "startMs": 5406,
+          "endMs": 5843
+        },
+        {
+          "index": 11,
+          "word": "paling",
+          "startMs": 5843,
+          "endMs": 6348
+        },
+        {
+          "index": 12,
+          "word": "krusial",
+          "startMs": 6348,
+          "endMs": 6920
+        },
+        {
+          "index": 13,
+          "word": "bagi",
+          "startMs": 6920,
+          "endMs": 7289
+        },
+        {
+          "index": 14,
+          "word": "developer",
+          "startMs": 7289,
+          "endMs": 7996
+        },
+        {
+          "index": 15,
+          "word": "PHP",
+          "startMs": 7996,
+          "endMs": 8298
+        },
+        {
+          "index": 16,
+          "word": "dan",
+          "startMs": 8298,
+          "endMs": 8601
+        },
+        {
+          "index": 17,
+          "word": "Laravel:",
+          "startMs": 8601,
+          "endMs": 9321
+        },
+        {
+          "index": 18,
+          "word": "Modul",
+          "startMs": 9321,
+          "endMs": 9758
+        },
+        {
+          "index": 19,
+          "word": "03,",
+          "startMs": 9758,
+          "endMs": 10141
+        },
+        {
+          "index": 20,
+          "word": "Dari",
+          "startMs": 10141,
+          "endMs": 10511
+        },
+        {
+          "index": 21,
+          "word": "OOP",
+          "startMs": 10511,
+          "endMs": 10814
+        },
+        {
+          "index": 22,
+          "word": "PHP",
+          "startMs": 10814,
+          "endMs": 11117
+        },
+        {
+          "index": 23,
+          "word": "ke",
+          "startMs": 11117,
+          "endMs": 11352
+        },
+        {
+          "index": 24,
+          "word": "Cara",
+          "startMs": 11352,
+          "endMs": 11722
+        },
+        {
+          "index": 25,
+          "word": "Go.",
+          "startMs": 11722,
+          "endMs": 12240
+        }
+      ]
+    },
+    "2": {
+      "id": 2,
+      "hasAudio": true,
+      "audioFile": "audio/golang_modul03/reels/reels_2.mp3",
+      "durationSeconds": 11.15,
+      "text": "Di Go, tidak ada keyword class. Kita cukup menulis type User struct yang berisi field Name bertipe string dan field email bertipe string.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Di",
+          "startMs": 200,
+          "endMs": 438
+        },
+        {
+          "index": 1,
+          "word": "Go,",
+          "startMs": 438,
+          "endMs": 826
+        },
+        {
+          "index": 2,
+          "word": "tidak",
+          "startMs": 826,
+          "endMs": 1268
+        },
+        {
+          "index": 3,
+          "word": "ada",
+          "startMs": 1268,
+          "endMs": 1575
+        },
+        {
+          "index": 4,
+          "word": "keyword",
+          "startMs": 1575,
+          "endMs": 2153
+        },
+        {
+          "index": 5,
+          "word": "class.",
+          "startMs": 2153,
+          "endMs": 2881
+        },
+        {
+          "index": 6,
+          "word": "Kita",
+          "startMs": 2881,
+          "endMs": 3255
+        },
+        {
+          "index": 7,
+          "word": "cukup",
+          "startMs": 3255,
+          "endMs": 3698
+        },
+        {
+          "index": 8,
+          "word": "menulis",
+          "startMs": 3698,
+          "endMs": 4276
+        },
+        {
+          "index": 9,
+          "word": "type",
+          "startMs": 4276,
+          "endMs": 4650
+        },
+        {
+          "index": 10,
+          "word": "User",
+          "startMs": 4650,
+          "endMs": 5024
+        },
+        {
+          "index": 11,
+          "word": "struct",
+          "startMs": 5024,
+          "endMs": 5535
+        },
+        {
+          "index": 12,
+          "word": "yang",
+          "startMs": 5535,
+          "endMs": 5909
+        },
+        {
+          "index": 13,
+          "word": "berisi",
+          "startMs": 5909,
+          "endMs": 6419
+        },
+        {
+          "index": 14,
+          "word": "field",
+          "startMs": 6419,
+          "endMs": 6862
+        },
+        {
+          "index": 15,
+          "word": "Name",
+          "startMs": 6862,
+          "endMs": 7236
+        },
+        {
+          "index": 16,
+          "word": "bertipe",
+          "startMs": 7236,
+          "endMs": 7814
+        },
+        {
+          "index": 17,
+          "word": "string",
+          "startMs": 7814,
+          "endMs": 8325
+        },
+        {
+          "index": 18,
+          "word": "dan",
+          "startMs": 8325,
+          "endMs": 8631
+        },
+        {
+          "index": 19,
+          "word": "field",
+          "startMs": 8631,
+          "endMs": 9073
+        },
+        {
+          "index": 20,
+          "word": "email",
+          "startMs": 9073,
+          "endMs": 9515
+        },
+        {
+          "index": 21,
+          "word": "bertipe",
+          "startMs": 9515,
+          "endMs": 10094
+        },
+        {
+          "index": 22,
+          "word": "string.",
+          "startMs": 10094,
+          "endMs": 10890
+        }
+      ]
+    },
+    "3": {
+      "id": 3,
+      "hasAudio": true,
+      "audioFile": "audio/golang_modul03/reels/reels_3.mp3",
+      "durationSeconds": 8.1,
+      "text": "Berbeda dengan Go: semua argumen dikirim sebagai salinan atau pass by value, kecuali Anda secara eksplisit memakai Pointer.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Berbeda",
+          "startMs": 200,
+          "endMs": 669
+        },
+        {
+          "index": 1,
+          "word": "dengan",
+          "startMs": 669,
+          "endMs": 1082
+        },
+        {
+          "index": 2,
+          "word": "Go:",
+          "startMs": 1082,
+          "endMs": 1396
+        },
+        {
+          "index": 3,
+          "word": "semua",
+          "startMs": 1396,
+          "endMs": 1754
+        },
+        {
+          "index": 4,
+          "word": "argumen",
+          "startMs": 1754,
+          "endMs": 2223
+        },
+        {
+          "index": 5,
+          "word": "dikirim",
+          "startMs": 2223,
+          "endMs": 2692
+        },
+        {
+          "index": 6,
+          "word": "sebagai",
+          "startMs": 2692,
+          "endMs": 3160
+        },
+        {
+          "index": 7,
+          "word": "salinan",
+          "startMs": 3160,
+          "endMs": 3629
+        },
+        {
+          "index": 8,
+          "word": "atau",
+          "startMs": 3629,
+          "endMs": 3932
+        },
+        {
+          "index": 9,
+          "word": "pass",
+          "startMs": 3932,
+          "endMs": 4235
+        },
+        {
+          "index": 10,
+          "word": "by",
+          "startMs": 4235,
+          "endMs": 4428
+        },
+        {
+          "index": 11,
+          "word": "value,",
+          "startMs": 4428,
+          "endMs": 4907
+        },
+        {
+          "index": 12,
+          "word": "kecuali",
+          "startMs": 4907,
+          "endMs": 5376
+        },
+        {
+          "index": 13,
+          "word": "Anda",
+          "startMs": 5376,
+          "endMs": 5679
+        },
+        {
+          "index": 14,
+          "word": "secara",
+          "startMs": 5679,
+          "endMs": 6093
+        },
+        {
+          "index": 15,
+          "word": "eksplisit",
+          "startMs": 6093,
+          "endMs": 6671
+        },
+        {
+          "index": 16,
+          "word": "memakai",
+          "startMs": 6671,
+          "endMs": 7140
+        },
+        {
+          "index": 17,
+          "word": "Pointer.",
+          "startMs": 7140,
+          "endMs": 7840
+        }
+      ]
+    },
+    "4": {
+      "id": 4,
+      "hasAudio": true,
+      "audioFile": "audio/golang_modul03/reels/reels_4.mp3",
+      "durationSeconds": 11.95,
+      "text": "Di PHP dan Laravel, kita terbiasa menulis implements PaymentInterface pada setiap class. Di Go, keyword implements tidak ada sama sekali.",
+      "words": [
+        {
+          "index": 0,
+          "word": "Di",
+          "startMs": 200,
+          "endMs": 456
+        },
+        {
+          "index": 1,
+          "word": "PHP",
+          "startMs": 456,
+          "endMs": 786
+        },
+        {
+          "index": 2,
+          "word": "dan",
+          "startMs": 786,
+          "endMs": 1116
+        },
+        {
+          "index": 3,
+          "word": "Laravel,",
+          "startMs": 1116,
+          "endMs": 1900
+        },
+        {
+          "index": 4,
+          "word": "kita",
+          "startMs": 1900,
+          "endMs": 2303
+        },
+        {
+          "index": 5,
+          "word": "terbiasa",
+          "startMs": 2303,
+          "endMs": 2999
+        },
+        {
+          "index": 6,
+          "word": "menulis",
+          "startMs": 2999,
+          "endMs": 3622
+        },
+        {
+          "index": 7,
+          "word": "implements",
+          "startMs": 3622,
+          "endMs": 4465
+        },
+        {
+          "index": 8,
+          "word": "PaymentInterface",
+          "startMs": 4465,
+          "endMs": 5747
+        },
+        {
+          "index": 9,
+          "word": "pada",
+          "startMs": 5747,
+          "endMs": 6150
+        },
+        {
+          "index": 10,
+          "word": "setiap",
+          "startMs": 6150,
+          "endMs": 6700
+        },
+        {
+          "index": 11,
+          "word": "class.",
+          "startMs": 6700,
+          "endMs": 7484
+        },
+        {
+          "index": 12,
+          "word": "Di",
+          "startMs": 7484,
+          "endMs": 7740
+        },
+        {
+          "index": 13,
+          "word": "Go,",
+          "startMs": 7740,
+          "endMs": 8158
+        },
+        {
+          "index": 14,
+          "word": "keyword",
+          "startMs": 8158,
+          "endMs": 8781
+        },
+        {
+          "index": 15,
+          "word": "implements",
+          "startMs": 8781,
+          "endMs": 9624
+        },
+        {
+          "index": 16,
+          "word": "tidak",
+          "startMs": 9624,
+          "endMs": 10100
+        },
+        {
+          "index": 17,
+          "word": "ada",
+          "startMs": 10100,
+          "endMs": 10430
+        },
+        {
+          "index": 18,
+          "word": "sama",
+          "startMs": 10430,
+          "endMs": 10833
+        },
+        {
+          "index": 19,
+          "word": "sekali.",
+          "startMs": 10833,
+          "endMs": 11690
+        }
+      ]
+    },
+    "5": {
+      "id": 5,
+      "hasAudio": true,
+      "audioFile": "audio/golang_modul03/reels/reels_cta.mp3",
+      "durationSeconds": 12.312,
+      "text": "Fondasi OOP gaya Go — Struct, Pointer, Embedding, dan Implicit Interface — sudah siap Anda kuasai! Yuk, untuk selengkapnya silahkan kunjungi channel saya: Novinaldi!",
+      "words": [
+        {
+          "index": 0,
+          "word": "Fondasi",
+          "startMs": 200,
+          "endMs": 712
+        },
+        {
+          "index": 1,
+          "word": "OOP",
+          "startMs": 712,
+          "endMs": 983
+        },
+        {
+          "index": 2,
+          "word": "gaya",
+          "startMs": 983,
+          "endMs": 1314
+        },
+        {
+          "index": 3,
+          "word": "Go",
+          "startMs": 1314,
+          "endMs": 1525
+        },
+        {
+          "index": 4,
+          "word": "—",
+          "startMs": 1525,
+          "endMs": 1868
+        },
+        {
+          "index": 5,
+          "word": "Struct,",
+          "startMs": 1868,
+          "endMs": 2452
+        },
+        {
+          "index": 6,
+          "word": "Pointer,",
+          "startMs": 2452,
+          "endMs": 3097
+        },
+        {
+          "index": 7,
+          "word": "Embedding,",
+          "startMs": 3097,
+          "endMs": 3862
+        },
+        {
+          "index": 8,
+          "word": "dan",
+          "startMs": 3862,
+          "endMs": 4133
+        },
+        {
+          "index": 9,
+          "word": "Implicit",
+          "startMs": 4133,
+          "endMs": 4705
+        },
+        {
+          "index": 10,
+          "word": "Interface",
+          "startMs": 4705,
+          "endMs": 5337
+        },
+        {
+          "index": 11,
+          "word": "—",
+          "startMs": 5337,
+          "endMs": 5680
+        },
+        {
+          "index": 12,
+          "word": "sudah",
+          "startMs": 5680,
+          "endMs": 6072
+        },
+        {
+          "index": 13,
+          "word": "siap",
+          "startMs": 6072,
+          "endMs": 6403
+        },
+        {
+          "index": 14,
+          "word": "Anda",
+          "startMs": 6403,
+          "endMs": 6734
+        },
+        {
+          "index": 15,
+          "word": "kuasai!",
+          "startMs": 6734,
+          "endMs": 7439
+        },
+        {
+          "index": 16,
+          "word": "Yuk,",
+          "startMs": 7439,
+          "endMs": 7842
+        },
+        {
+          "index": 17,
+          "word": "untuk",
+          "startMs": 7842,
+          "endMs": 8234
+        },
+        {
+          "index": 18,
+          "word": "selengkapnya",
+          "startMs": 8234,
+          "endMs": 9047
+        },
+        {
+          "index": 19,
+          "word": "silahkan",
+          "startMs": 9047,
+          "endMs": 9619
+        },
+        {
+          "index": 20,
+          "word": "kunjungi",
+          "startMs": 9619,
+          "endMs": 10191
+        },
+        {
+          "index": 21,
+          "word": "channel",
+          "startMs": 10191,
+          "endMs": 10703
+        },
+        {
+          "index": 22,
+          "word": "saya:",
+          "startMs": 10703,
+          "endMs": 11167
+        },
+        {
+          "index": 23,
+          "word": "Novinaldi!",
+          "startMs": 11167,
+          "endMs": 12052
+        }
+      ]
+    }
+  }
+}
